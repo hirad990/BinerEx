@@ -1,18 +1,6 @@
 # graphic.py
 """
 graphic.py — یک کتابخانه گرافیکی مینیمال ولی قدرتمند روی Tkinter.
-
-ویژگی‌ها:
-  • API ساده و زنجیره‌ای (fluent)
-  • چیدمان خودکار (auto-pack) با فاصله‌گذاری هوشمند
-  • سیستم رویداد (on_click, on_change, on_enter, on_key)
-  • تم‌بندی (light / dark / custom)
-  • اعتبارسنجی Entry
-  • ویجت‌ها: Label, Button, Entry, Text, Checkbox, Radio, Slider,
-             Dropdown, Progress, Separator, Frame, Tabs, Listbox
-  • دیالوگ‌ها: alert, confirm, prompt, choose
-  • منوی راست‌کلیک
-  • میان‌بر کیبورد
 """
 
 import tkinter as tk
@@ -58,7 +46,7 @@ class Widget:
 
     def __init__(self, parent, theme, **kwargs):
         self.parent = parent
-        self.theme = theme
+        self.theme = theme          # FIX: همیشه ست شود
         self._tk = None
         self._build(**kwargs)
 
@@ -97,10 +85,18 @@ class Widget:
         return self
 
     def visible(self, show=True):
+        # FIX: پشتیبانی از pack / grid / place
         if show:
-            self._tk.pack()
+            if self._tk.winfo_manager() == "grid":
+                self._tk.grid()
+            elif self._tk.winfo_manager() == "place":
+                self._tk.place()
+            else:
+                self._tk.pack()
         else:
             self._tk.pack_forget()
+            self._tk.grid_forget()
+            self._tk.place_forget()
         return self
 
     def destroy(self):
@@ -112,6 +108,9 @@ class Widget:
 
     def context_menu(self, items):
         """items: list of (label, callback) یا None برای جداکننده"""
+        # FIX: ذخیره منو برای جلوگیری از ساخت مکرر
+        if getattr(self, "_ctx_menu", None) is not None:
+            self._ctx_menu.destroy()
         menu = tk.Menu(self._tk, tearoff=0)
         for item in items:
             if item is None:
@@ -119,6 +118,7 @@ class Widget:
             else:
                 label, cb = item
                 menu.add_command(label=label, command=cb)
+        self._ctx_menu = menu
         self._tk.bind("<Button-3>", lambda e: menu.tk_popup(e.x_root, e.y_root))
         return self
 
@@ -157,8 +157,17 @@ class Button(Widget):
             cursor="hand2",
             command=self._invoke, **kw
         )
-        self._tk.bind("<Enter>", lambda e: self._tk.config(bg=self.theme["btn_active"]))
-        self._tk.bind("<Leave>", lambda e: self._tk.config(bg=self.theme["btn_bg"]))
+        self._tk.bind("<Enter>", self._on_enter)
+        self._tk.bind("<Leave>", self._on_leave)
+
+    def _on_enter(self, e=None):
+        # FIX: وقتی disable است رنگ عوض نشود
+        if str(self._tk.cget("state")) != "disabled":
+            self._tk.config(bg=self.theme["btn_active"])
+
+    def _on_leave(self, e=None):
+        if str(self._tk.cget("state")) != "disabled":
+            self._tk.config(bg=self.theme["btn_bg"])
 
     def _invoke(self):
         if self._cb:
@@ -179,6 +188,8 @@ class Entry(Widget):
         self._validate = validate
         self._on_change = on_change
         self._placeholder = placeholder
+        self._placeholder_active = False   # FIX
+        self._on_enter = None
         self._tk = tk.Entry(
             self.parent._root, textvariable=self._var,
             font=self.theme["font"],
@@ -190,23 +201,33 @@ class Entry(Widget):
         )
         self._tk.bind("<KeyRelease>", self._on_key)
         self._tk.bind("<Return>", lambda e: self._fire_enter())
-        self._on_enter = None
+        self._tk.bind("<FocusIn>", self._clear_placeholder)   # FIX
+        self._tk.bind("<FocusOut>", self._restore_placeholder)  # FIX
 
-        if placeholder:
+        if placeholder and not value:
             self._show_placeholder()
 
     def _show_placeholder(self):
         if not self._var.get():
+            self._placeholder_active = True
             self._tk.config(fg=self.theme["border"])
             self._var.set(self._placeholder)
-            self._tk.bind("<FocusIn>", self._clear_placeholder)
+
+    def _restore_placeholder(self, e=None):
+        # FIX: اگه خالی شد دوباره placeholder نشون بده
+        if not self._var.get() and self._placeholder:
+            self._show_placeholder()
 
     def _clear_placeholder(self, e=None):
-        if self._var.get() == self._placeholder:
+        if self._placeholder_active:
+            self._placeholder_active = False
             self._var.set("")
             self._tk.config(fg=self.theme["entry_fg"])
 
     def _on_key(self, e=None):
+        if self._placeholder_active:
+            # FIX: اولین تایپ placeholder را پاک کن
+            self._clear_placeholder()
         v = self._var.get()
         if self._validate and not self._validate(v):
             self._tk.config(highlightbackground="red", highlightcolor="red")
@@ -230,12 +251,14 @@ class Entry(Widget):
 
     @property
     def value(self):
-        v = self._var.get()
-        return "" if v == self._placeholder else v
+        return "" if self._placeholder_active else self._var.get()
 
     @value.setter
     def value(self, v):
+        self._clear_placeholder()
         self._var.set(v)
+        if not v:
+            self._restore_placeholder()
 
     def clear(self):
         self._var.set("")
@@ -250,6 +273,8 @@ class Text(Widget):
             self.parent._root, font=self.theme["font"],
             bg=self.theme["entry_bg"], fg=self.theme["entry_fg"],
             insertbackground=self.theme["fg"],
+            selectbackground=self.theme["select_bg"],   # FIX
+            selectforeground=self.theme["select_fg"],   # FIX
             relief="flat", bd=1, highlightthickness=1,
             highlightbackground=self.theme["border"],
             highlightcolor=self.theme["accent"], **kw
@@ -299,7 +324,9 @@ class Checkbox(Widget):
 
 class Radio(Widget):
     def __init__(self, parent, theme, options=None, value=None, command=None, **kw):
-        self._parent_theme = theme
+        # FIX: نبود self.theme باعث خطا می‌شد
+        self.parent = parent
+        self.theme = theme
         self._options = options or []
         self._var = tk.StringVar(value=value or (self._options[0] if self._options else ""))
         self._cb = command
@@ -387,8 +414,18 @@ class Dropdown(Widget):
 
 class Progress(Widget):
     def _build(self, value=0, **kw):
+        # FIX: استایل تم dark
+        style = ttk.Style()
+        style.theme_use("default")
+        style.configure(
+            "Graphic.Horizontal.TProgressbar",
+            troughcolor=self.theme["border"],
+            background=self.theme["accent"],
+            bordercolor=self.theme["border"],
+        )
         self._tk = ttk.Progressbar(
-            self.parent._root, maximum=100, value=value, **kw
+            self.parent._root, maximum=100, value=value,
+            style="Graphic.Horizontal.TProgressbar", **kw
         )
 
     @property
@@ -446,17 +483,52 @@ class Listbox(Widget):
 
 
 class Frame(Widget):
+    """FIX: حالا می‌تواند parent ویجت‌های فرزند باشد."""
     def _build(self, **kw):
         self._tk = tk.Frame(
             self.parent._root,
             bg=self.theme["bg"], **kw
         )
-        # فریم می‌تواند parent باشد
-        class _P:
-            pass
-        self._child_parent = _P()
-        self._child_parent._root = self._tk
-        self._child_parent._theme = self.theme
+        # این فریم خودش به‌عنوان parent قابل استفاده است
+        self._root = self._tk
+
+    # متدهای ساخت ویجت داخل فریم
+    def label(self, text="", bold=False, **kw):
+        return Label(self, self.theme, text=text, bold=bold, **kw)
+
+    def button(self, text="", command=None, **kw):
+        return Button(self, self.theme, text=text, command=command, **kw)
+
+    def entry(self, value="", placeholder="", validate=None, on_change=None, **kw):
+        return Entry(self, self.theme, value=value, placeholder=placeholder,
+                     validate=validate, on_change=on_change, **kw)
+
+    def text(self, value="", **kw):
+        return Text(self, self.theme, value=value, **kw)
+
+    def checkbox(self, text="", value=False, command=None, **kw):
+        return Checkbox(self, self.theme, text=text, value=value, command=command, **kw)
+
+    def radio(self, options=None, value=None, command=None, **kw):
+        return Radio(self, self.theme, options=options, value=value, command=command, **kw)
+
+    def slider(self, from_=0, to=100, value=0, command=None, **kw):
+        return Slider(self, self.theme, from_=from_, to=to, value=value, command=command, **kw)
+
+    def dropdown(self, options=None, value=None, command=None, **kw):
+        return Dropdown(self, self.theme, options=options, value=value, command=command, **kw)
+
+    def progress(self, value=0, **kw):
+        return Progress(self, self.theme, value=value, **kw)
+
+    def separator(self, **kw):
+        return Separator(self, self.theme, **kw)
+
+    def listbox(self, items=None, command=None, **kw):
+        return Listbox(self, self.theme, items=items, command=command, **kw)
+
+    def frame(self, **kw):
+        return Frame(self, self.theme, **kw)
 
 
 # ============================================================
@@ -524,7 +596,9 @@ class Dialogs:
         choice = [None]
         dlg = tk.Toplevel(self._win._root)
         dlg.title(title)
-        dlg.geometry("300x" + str(80 + 30 * len(options)))
+        # FIX: ارتفاع پویا + غیرقابل‌تغییر
+        dlg.geometry(f"320x{100 + 34 * len(options)}")
+        dlg.resizable(False, False)
         dlg.configure(bg=self._win.theme["bg"])
         dlg.transient(self._win._root)
         dlg.grab_set()
@@ -605,8 +679,7 @@ class Window:
         return Listbox(self, self.theme, items=items, command=command, **kw)
 
     def frame(self, **kw):
-        f = Frame(self, self.theme, **kw)
-        return f
+        return Frame(self, self.theme, **kw)
 
     def menubar(self):
         return MenuBar(self)
@@ -648,6 +721,7 @@ class _Tooltip:
     def __init__(self, widget, text, theme):
         self.widget = widget
         self.text = text
+        self.theme = theme          # FIX: استفاده از تم
         self.tip = None
         widget.bind("<Enter>", self._show)
         widget.bind("<Leave>", self._hide)
@@ -659,9 +733,12 @@ class _Tooltip:
         self.tip = tk.Toplevel(self.widget)
         self.tip.wm_overrideredirect(True)
         self.tip.wm_geometry(f"+{x}+{y}")
+        # FIX: رنگ از تم
         tk.Label(
-            self.tip, text=self.text, bg="#ffffcc", fg="#000",
-            relief="solid", borderwidth=1, font=("Segoe UI", 9), padx=4, pady=2
+            self.tip, text=self.text,
+            bg=self.theme["entry_bg"], fg=self.theme["entry_fg"],
+            relief="solid", borderwidth=1,
+            font=("Segoe UI", 9), padx=4, pady=2
         ).pack()
 
     def _hide(self, e=None):
