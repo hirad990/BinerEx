@@ -1,4 +1,7 @@
-./BinerEx/__pycache/
-
+./BinerEx/__pycache__/
+./__pycache__/
+antelope.py
 main.py
 another-test.py
+BinerEx/math/__pycache__/shapes.cpython-313.pyc
+BinerEx/__pycache__/__init__.cpython-313.pyc
