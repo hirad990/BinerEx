@@ -1,50 +1,44 @@
-# __init__.py
+"""BinerEx — a compact, batteries-included Python utility toolkit.
+
+The original helper API remains available. Feature modules are loaded lazily,
+so importing BinerEx does not require Tkinter or optional desktop components.
 """
-__init__.py — ابزارهای عمومی + میان‌برهای سبک جاوااسکریپت + ClassMaker
-"""
+from __future__ import annotations
 
-__version__ = "Dev 0.2.0"
+from copy import deepcopy
+from importlib import import_module
+from inspect import signature
 
+__version__ = "1.0.0"
+__version_info__ = (1, 0, 0)
 
-# ============================================================
-#  توابع پایه
-# ============================================================
 
 def parse(*args):
-    for i in args:
-        print(i, end=" ")
+    """Print values separated by a single space (legacy convenience helper)."""
+    print(*args, end="")
 
-
-# ============================================================
-#  foreach — پیمایش هر چیز قابل‌پیمایش
-# ============================================================
 
 def foreach(iterable, callback):
-    """
-    مثل Array.forEach در جاوااسکریپت.
-
-    callback می‌تواند ۱ یا ۲ آرگومان بگیرد:
-        foreach(items, lambda x: ...)
-        foreach(items, lambda x, i: ...)
-    """
-    for i, item in enumerate(iterable):
+    """Run callback for each item; callbacks may accept (item) or (item, index)."""
+    try:
+        callback_signature = signature(callback)
+        accepts_index = True
         try:
-            callback(item, i)
+            callback_signature.bind(None, None)
         except TypeError:
+            accepts_index = False
+    except (TypeError, ValueError):
+        accepts_index = False
+
+    for index, item in enumerate(iterable):
+        if accepts_index:
+            callback(item, index)
+        else:
             callback(item)
 
 
-# ============================================================
-#  do-while — حداقل یک بار اجرا
-# ============================================================
-
 def do_while(body, condition):
-    """
-    بدنه حداقل یک بار اجرا می‌شود، سپس تا وقتی condition True است ادامه می‌دهد.
-
-        count = 0
-        do_while(lambda: ..., lambda: count < 5)
-    """
+    """Execute body at least once, then repeat while condition() is true."""
     while True:
         body()
         if not condition():
@@ -52,11 +46,7 @@ def do_while(body, condition):
 
 
 def do_while_val(body, condition):
-    """
-    نسخه‌ای که مقدار برگشتی body را نگه می‌دارد و در پایان برمی‌گرداند.
-
-        result = do_while_val(lambda: get_next(), lambda: not done())
-    """
+    """do_while variant returning the last value produced by body()."""
     last = None
     while True:
         last = body()
@@ -65,91 +55,84 @@ def do_while_val(body, condition):
     return last
 
 
-# ============================================================
-#  ابزارهای ضروری از JS
-# ============================================================
-
 def map_(iterable, fn):
-    """Array.map"""
-    return [fn(x) for x in iterable]
+    """JavaScript-style Array.map."""
+    return [fn(item) for item in iterable]
 
 
 def filter_(iterable, fn):
-    """Array.filter"""
-    return [x for x in iterable if fn(x)]
+    """JavaScript-style Array.filter."""
+    return [item for item in iterable if fn(item)]
 
 
-def reduce_(iterable, fn, initial=None):
-    """Array.reduce"""
-    it = iter(iterable)
-    if initial is None:
+_MISSING = object()
+
+
+def reduce_(iterable, fn, initial=_MISSING):
+    """Reduce an iterable; explicit None is supported as an initial value."""
+    iterator = iter(iterable)
+    if initial is _MISSING:
         try:
-            acc = next(it)
-        except StopIteration:
-            raise TypeError("reduce() of empty iterable with no initial value")
+            accumulator = next(iterator)
+        except StopIteration as exc:
+            raise TypeError("reduce() of empty iterable with no initial value") from exc
     else:
-        acc = initial
-    for x in it:
-        acc = fn(acc, x)
-    return acc
+        accumulator = initial
+    for item in iterator:
+        accumulator = fn(accumulator, item)
+    return accumulator
 
 
 def find_(iterable, fn, default=None):
-    """Array.find"""
-    for x in iterable:
-        if fn(x):
-            return x
+    """Return the first item matching fn, or default."""
+    for item in iterable:
+        if fn(item):
+            return item
     return default
 
 
 def some_(iterable, fn):
-    """Array.some"""
-    return any(fn(x) for x in iterable)
+    return any(fn(item) for item in iterable)
 
 
 def every_(iterable, fn):
-    """Array.every"""
-    return all(fn(x) for x in iterable)
+    return all(fn(item) for item in iterable)
 
 
 def includes(iterable, value):
-    """Array.includes"""
     return value in iterable
 
 
 def keys(obj):
-    """Object.keys"""
     return list(obj.keys())
 
 
 def values(obj):
-    """Object.values"""
     return list(obj.values())
 
 
 def entries(obj):
-    """Object.entries"""
     return list(obj.items())
 
 
 def assign(target, *sources):
-    """Object.assign — ادغام سطحی دیکشنری‌ها"""
-    for src in sources:
-        target.update(src)
+    """Shallow-merge mappings into target and return target."""
+    for source in sources:
+        target.update(source)
     return target
 
 
 def typeof(value):
-    """typeof سبک JS"""
+    """Return a JavaScript-like type label for common Python values."""
     if value is None:
         return "null"
     if isinstance(value, bool):
         return "boolean"
-    if isinstance(value, (int, float)):
+    if isinstance(value, (int, float, complex)):
         return "number"
     if isinstance(value, str):
         return "string"
-    if isinstance(value, (list, tuple)):
+    if isinstance(value, (list, tuple, set, frozenset)):
         return "array"
     if isinstance(value, dict):
         return "object"
@@ -159,60 +142,38 @@ def typeof(value):
 
 
 def is_nullish(value):
-    """null یا undefined معادل None در پایتون"""
     return value is None
 
 
-def coalesce(*values):
-    """?? عملگر — اولین مقدار غیر None"""
-    for v in values:
-        if v is not None:
-            return v
+def coalesce(*items):
+    """Return the first value that is not None."""
+    for item in items:
+        if item is not None:
+            return item
     return None
 
 
 def ternary(condition, if_true, if_false):
-    """condition ? a : b"""
     return if_true if condition else if_false
 
 
 def range_(start, stop=None, step=1):
-    """range سبک JS — list برمی‌گرداند"""
+    """Return a list produced by range(); accepts one or two bounds."""
     if stop is None:
         start, stop = 0, start
     return list(range(start, stop, step))
 
 
-# ============================================================
-#  ClassMaker — ساخت کلاس ساده‌تر
-# ============================================================
-
 class ClassMaker:
-    """
-    ساخت کلاس به‌صورت داینامیک و ساده.
+    """Build a lightweight class from fields, methods, properties and bases.
 
-    مثال:
+    Example:
         Person = ClassMaker(
             name="Person",
             fields={"name": "", "age": 0},
-            methods={
-                "greet": lambda self: f"سلام {self.name}",
-            },
+            methods={"greet": lambda self: f"Hello {self.name}"},
         )
-        p = Person(name="علی", age=30)
-        p.greet()          # "سلام علی"
-        p.name = "رضا"
-        p.to_dict()        # {"name": "رضا", "age": 30}
-
-    ویژگی‌ها:
-      • fields: فیلدهای نمونه با مقدار پیش‌فرض
-      • methods: متدهای کلاس (اولین آرگومان self)
-      • class_methods: متدهای کلاس (اولین آرگومان cls)
-      • static_methods: متدهای استاتیک
-      • properties: پراپرتی‌ها (getter/setter)
-      • init: سازنده سفارشی (اختیاری)
-      • __repr__ خودکار
-      • to_dict / from_dict خودکار
+        person = Person(name="Hirad", age=14)
     """
 
     def __init__(self, name="MyClass", fields=None, methods=None,
@@ -226,110 +187,88 @@ class ClassMaker:
         self._properties = dict(properties or {})
         self._init = init
         self._bases = bases
-
         self._cls = self._build()
 
     def _build(self):
         fields = self._fields
         custom_init = self._init
 
-        def __init__(self, **kwargs):
-            for k, v in fields.items():
-                setattr(self, k, kwargs.get(k, v))
-            for k, v in kwargs.items():
-                if k not in fields:
-                    setattr(self, k, v)
+        def __init__(instance, **kwargs):
+            for key, default in fields.items():
+                setattr(instance, key, deepcopy(kwargs.get(key, default)))
+            for key, value in kwargs.items():
+                if key not in fields:
+                    setattr(instance, key, value)
             if custom_init:
-                custom_init(self, **kwargs)
+                custom_init(instance, **kwargs)
 
-        def __repr__(self):
-            items = ", ".join(f"{k}={getattr(self, k, None)!r}" for k in fields)
-            return f"{self.__class__.__name__}({items})"
+        def __repr__(instance):
+            items = ", ".join(f"{key}={getattr(instance, key, None)!r}" for key in fields)
+            return f"{instance.__class__.__name__}({items})"
 
-        def to_dict(self):
-            return {k: getattr(self, k) for k in fields}
+        def to_dict(instance):
+            return {key: getattr(instance, key) for key in fields}
 
         @classmethod
         def from_dict(cls, data):
-            return cls(**{k: data.get(k, fields.get(k)) for k in fields})
+            return cls(**{key: data.get(key, fields.get(key)) for key in fields})
 
         namespace = {
             "__init__": __init__,
             "__repr__": __repr__,
             "to_dict": to_dict,
             "from_dict": from_dict,
-            "__doc__": f"کلاس ساخته‌شده با ClassMaker: {self._name}",
+            "__doc__": f"Class generated by BinerEx ClassMaker: {self._name}",
         }
+        namespace.update(self._methods)
+        namespace.update({key: classmethod(value) for key, value in self._class_methods.items()})
+        namespace.update({key: staticmethod(value) for key, value in self._static_methods.items()})
 
-        # متدها
-        for mname, mfunc in self._methods.items():
-            namespace[mname] = mfunc
-
-        # متدهای کلاس
-        for mname, mfunc in self._class_methods.items():
-            namespace[mname] = classmethod(mfunc)
-
-        # متدهای استاتیک
-        for mname, mfunc in self._static_methods.items():
-            namespace[mname] = staticmethod(mfunc)
-
-        # پراپرتی‌ها: هر مقدار می‌تواند تابع یا (getter, setter) باشد
-        for pname, pspec in self._properties.items():
-            if callable(pspec):
-                namespace[pname] = property(pspec)
+        for key, spec in self._properties.items():
+            if callable(spec):
+                namespace[key] = property(spec)
             else:
-                getter, setter = pspec
-                namespace[pname] = property(getter, setter)
+                getter, setter = spec
+                namespace[key] = property(getter, setter)
 
-        cls = type(self._name, self._bases or (object,), namespace)
-        return cls
+        return type(self._name, self._bases or (object,), namespace)
 
     def __call__(self, *args, **kwargs):
         return self._cls(*args, **kwargs)
 
     @property
     def cls(self):
+        """Return the generated Python class."""
         return self._cls
 
     def __repr__(self):
         return f"<ClassMaker {self._name}>"
 
 
-# ============================================================
-#  مثال استفاده (در صورت اجرای مستقیم)
-# ============================================================
+_MODULES = {
+    "color", "db", "font", "graphic", "system",
+    "text", "collections", "validators", "crypto", "timing",
+    "decorators", "filesystem", "console", "config", "math", "cli",
+}
 
-if __name__ == "__main__":
-    # foreach
-    foreach(["a", "b", "c"], lambda x, i: print(f"{i}: {x}"))
 
-    # do-while
-    count = [0]
-    def body():
-        count[0] += 1
-        print("اجرا", count[0])
-    do_while(body, lambda: count[0] < 3)
+def __getattr__(name: str):
+    """Load feature modules on first access."""
+    if name not in _MODULES:
+        raise AttributeError(f"module {__name__!r} has no attribute {name!r}")
+    module = import_module(f".{name}", __name__)
+    globals()[name] = module
+    return module
 
-    # ClassMaker
-    Person = ClassMaker(
-        name="Person",
-        fields={"name": "", "age": 0},
-        methods={
-            "greet": lambda self: f"سلام {self.name}",
-        },
-        class_methods={
-            "from_string": lambda cls, s: cls(name=s, age=0),
-        },
-        static_methods={
-            "kind": lambda: "انسان",
-        },
-        properties={
-            "upper_name": lambda self: self.name.upper(),
-        },
-    )
 
-    p = Person(name="علی", age=30)
-    print(p, "->", p.greet(), "->", p.upper_name)
-    print(Person.kind())
-    p2 = Person.from_string("سارا")
-    print(p2.to_dict())
+def __dir__():
+    return sorted(set(globals()) | _MODULES)
+
+
+__all__ = [
+    "__version__", "__version_info__", "parse", "foreach", "do_while",
+    "do_while_val", "map_", "filter_", "reduce_", "find_", "some_",
+    "every_", "includes", "keys", "values", "entries", "assign",
+    "typeof", "is_nullish", "coalesce", "ternary", "range_", "ClassMaker",
+    *_MODULES,
+]
