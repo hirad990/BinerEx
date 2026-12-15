@@ -207,20 +207,6 @@ python -m pytest
 
 The GitHub Actions test workflow checks Python 3.10, 3.11, 3.12 and 3.13.
 
-## 📤 Publishing
-
-Releases are built as a wheel and source distribution, tested, and checked with Twine before the PyPI publishing job. The publishing workflow uses **PyPI Trusted Publishing (OIDC)** rather than a long-lived API token.
-
-To publish a first release, the maintainer must configure a pending GitHub Actions publisher in their PyPI account:
-
-- PyPI project name: `binerex`
-- GitHub owner: `hirad990`
-- GitHub repository: `BinerEx`
-- Workflow filename: `release.yml`
-- GitHub environment: `pypi`
-
-Then run the `Release to PyPI` workflow from GitHub Actions or push a version tag such as `v1.0.0`. PyPI creates the project on the first successful trusted publish. A pending publisher does not reserve the project name until that first publish.
-
 ## 🧭 Project
 
 - **Repository:** https://github.com/hirad990/BinerEx
