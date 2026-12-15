@@ -7,6 +7,7 @@ on:
     paths:
       - "docs-site/**"
       - ".github/workflows/docs.yml"
+      - "image.png"
   workflow_dispatch:
 
 permissions:
@@ -30,6 +31,9 @@ jobs:
 
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
+
+      - name: Use repository logo as favicon
+        run: cp image.png docs-site/assets/favicon.png
 
       - name: Upload static documentation
         uses: actions/upload-pages-artifact@v4

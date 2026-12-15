@@ -6,7 +6,7 @@
 <meta name="description" content="Install BinerEx 2.0.0, configure Python 3.10+, verify the 200-module catalogue, and use the BinerEx command-line interface.">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <link rel="canonical" href="https://hirad990.github.io/BinerEx/getting-started.html">
-<link rel="stylesheet" href="./assets/styles.css">
+<link rel="stylesheet" href="./assets/styles.css"><link rel="icon" type="image/png" href="./assets/favicon.png"><link rel="shortcut icon" href="./assets/favicon.png"><link rel="apple-touch-icon" href="./assets/favicon.png"><link rel="alternate" hreflang="en" href="https://hirad990.github.io/BinerEx/getting-started.html"><link rel="alternate" hreflang="fa" href="https://hirad990.github.io/BinerEx/fa/getting-started.html"><link rel="alternate" hreflang="x-default" href="https://hirad990.github.io/BinerEx/getting-started.html"><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"><script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/highlight.min.js" defer></script>
 <meta name="theme-color" content="#090b14">
 <meta property="og:type" content="article"><meta property="og:site_name" content="BinerEx Documentation"><meta property="og:title" content="Getting Started | BinerEx"><meta property="og:description" content="Install BinerEx 2.0.0, configure Python 3.10+, verify the 200-module catalogue, and use the BinerEx command-line interface."><meta property="og:url" content="https://hirad990.github.io/BinerEx/getting-started.html">
 <meta name="twitter:card" content="summary"><meta name="twitter:title" content="Getting Started | BinerEx"><meta name="twitter:description" content="Install BinerEx 2.0.0, configure Python 3.10+, verify the 200-module catalogue, and use the BinerEx command-line interface.">
@@ -14,13 +14,7 @@
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
-<header class="site-header">
-<a class="brand" href="./index.html"><span class="brand-mark">B</span><span>BinerEx <small>DOCUMENTATION</small></span></a>
-<button class="nav-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false">☰</button>
-<nav class="primary-nav" aria-label="Primary navigation">
-<a href="./getting-started.html">Get started</a><a href="./core.html">Core API</a><a href="./frontend.html">Frontend</a><a href="./backend.html">Backend</a><a href="./math.html">Mathematics</a><a href="./data-security-networking.html">Data & security</a><a href="./devtools.html">Dev tools</a><a href="./modules.html">All 200 modules</a>
-</nav>
-<a class="github-link" href="https://github.com/hirad990/BinerEx" target="_blank" rel="noopener">GitHub ↗</a></header>
+<header class="site-header"><a class="brand" href="./index.html"><span class="brand-mark">B</span><span>BinerEx <small>DOCUMENTATION</small></span></a><button class="nav-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false">☰</button><nav class="primary-nav" aria-label="Primary navigation"><a href="./getting-started.html">Get started</a><a href="./core.html">Core API</a><a href="./frontend.html">Frontend</a><a href="./backend.html">Backend</a><a href="./math.html">Mathematics</a><a href="./data-security-networking.html">Data & security</a><a href="./devtools.html">Dev tools</a><a href="./modules.html">Modules</a><a href="./playground.html">Try it</a><a href="./ai-guide.html">AI guide</a></nav><div class="header-actions"><button class="smart-search-trigger" id="smart-search-open" type="button" aria-label="Smart Search (Ctrl+K)"><i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i><span class="search-label">Smart Search</span><kbd>Ctrl K</kbd></button><button class="icon-button" id="theme-toggle" type="button" aria-label="Change theme"><i class="fa-solid fa-sun" aria-hidden="true"></i></button><a class="language-switch" href="./fa/getting-started.html">فارسی</a><a class="github-link" href="https://github.com/hirad990/BinerEx" target="_blank" rel="noopener"><i class="fa-brands fa-github" aria-hidden="true"></i> GitHub</a></div></header>
 <div class="page-frame">
 <aside class="sidebar" aria-label="Documentation sections"><div class="side-label">DOCUMENTATION</div>
 <a href="./getting-started.html">Getting started</a><a href="./core.html">Core utilities</a><a href="./frontend.html">Web frontend</a><a href="./backend.html">Web backend</a><a href="./math.html">Mathematics</a><a href="./data-security-networking.html">Data, security & network</a><a href="./devtools.html">Developer tools</a><a href="./modules.html">Module reference</a>
@@ -31,8 +25,8 @@
 
 <header class="page-title"><span class="eyebrow">START HERE</span><h1>Getting started with BinerEx</h1><p>Install BinerEx 2.0.0, confirm that it works, and learn the import and command-line conventions.</p></header>
 <section class="doc-section"><h2>1. Requirements</h2><p>BinerEx 2.0.0 requires <strong>Python 3.10 or newer</strong>. The package declares no mandatory third-party runtime dependencies; its core functionality is built on the Python standard library. Development and test dependencies are optional.</p><p>It is designed to work cross-platform anywhere a supported Python interpreter is available.</p></section>
-<section class="doc-section"><h2>2. Install from PyPI</h2><p>The PyPI distribution name is lowercase <code>binerex</code>.</p><div class="code-card"><div class="code-head"><span>Terminal</span></div><pre><code>python -m pip install --upgrade binerex</code></pre><button class="copy-button" data-copy="python -m pip install --upgrade binerex">Copy</button></div><p>On systems where the Python launcher is used, <code>py -m pip install --upgrade binerex</code> is also suitable.</p></section>
-<section class="doc-section"><h2>3. Import the Python package</h2><p>The import package is case-sensitive and named <code>BinerEx</code>, not <code>binerex</code>.</p><div class="code-card"><div class="code-head"><span>Python</span></div><pre><code>import BinerEx
+<section class="doc-section"><h2>2. Install from PyPI</h2><p>The PyPI distribution name is lowercase <code>binerex</code>.</p><div class="code-card"><div class="code-head"><span>Terminal</span></div><pre><code class="language-bash">python -m pip install --upgrade binerex</code></pre><button class="copy-button" data-copy="python -m pip install --upgrade binerex">Copy</button></div><p>On systems where the Python launcher is used, <code>py -m pip install --upgrade binerex</code> is also suitable.</p></section>
+<section class="doc-section"><h2>3. Import the Python package</h2><p>The import package is case-sensitive and named <code>BinerEx</code>, not <code>binerex</code>.</p><div class="code-card"><div class="code-head"><span>Python</span></div><pre><code class="language-python">import BinerEx
 
 print(BinerEx.__version__)  # 2.0.0
 
@@ -51,7 +45,7 @@ print(text.slugify("Hello BinerEx"))
 print(collections.chunk([1, 2, 3, 4, 5], 2))
 stored = crypto.hash_password("use-a-unique-secret")
 assert crypto.verify_password("use-a-unique-secret", stored)'>Copy code</button></div></section>
-<section class="doc-section"><h2>4. Verify the installation</h2><p>Use the registry to list and import feature modules. <code>verify_modules()</code> attempts to import every registered module and returns a summary.</p><div class="code-card"><div class="code-head"><span>Python</span></div><pre><code>from BinerEx.module_registry import list_modules, load_module, verify_modules
+<section class="doc-section"><h2>4. Verify the installation</h2><p>Use the registry to list and import feature modules. <code>verify_modules()</code> attempts to import every registered module and returns a summary.</p><div class="code-card"><div class="code-head"><span>Python</span></div><pre><code class="language-python">from BinerEx.module_registry import list_modules, load_module, verify_modules
 
 names = list_modules()
 print(len(names))          # 200
@@ -68,21 +62,21 @@ html_tools = load_module("BinerEx.web.frontend.html")
 print(html_tools.describe())
 print(verify_modules())'>Copy code</button></div><p>For a command-line check, run <code>binerex check</code>.</p></section>
 <section class="doc-section"><h2>5. Virtual environment (recommended)</h2><div class="code-grid">
-<div class="code-card"><div class="code-head"><span>Windows CMD</span></div><pre><code>py -m venv .venv
+<div class="code-card"><div class="code-head"><span>Windows CMD</span></div><pre><code class="language-bash">py -m venv .venv
 .venv\Scripts\activate
 python -m pip install --upgrade binerex</code></pre><button class="copy-button" data-copy="py -m venv .venv
 .venv\Scripts\activate
 python -m pip install --upgrade binerex">Copy</button></div>
-<div class="code-card"><div class="code-head"><span>Linux / macOS</span></div><pre><code>python3 -m venv .venv
+<div class="code-card"><div class="code-head"><span>Linux / macOS</span></div><pre><code class="language-bash">python3 -m venv .venv
 source .venv/bin/activate
 python -m pip install --upgrade binerex</code></pre><button class="copy-button" data-copy="python3 -m venv .venv
 source .venv/bin/activate
 python -m pip install --upgrade binerex">Copy</button></div>
 </div></section>
-<section class="doc-section"><h2>6. Install development tools</h2><p>For contributing or running the project's development checks, install the optional development extra:</p><pre><code>python -m pip install -e ".[dev]"</code></pre><p>The project uses pytest for tests, build for distribution artifacts, and twine for package metadata checks. These are development tools—not runtime requirements for users of the package.</p></section>
+<section class="doc-section"><h2>6. Install development tools</h2><p>For contributing or running the project's development checks, install the optional development extra:</p><pre><code class="language-bash">python -m pip install -e ".[dev]"</code></pre><p>The project uses pytest for tests, build for distribution artifacts, and twine for package metadata checks. These are development tools—not runtime requirements for users of the package.</p></section>
 <section class="doc-section"><h2>7. CLI commands</h2><p>Installing the package provides the <code>binerex</code> command.</p><table><thead><tr><th>Command</th><th>Purpose</th></tr></thead><tbody><tr><td><code>binerex --version</code></td><td>Print installed version.</td></tr><tr><td><code>binerex info</code></td><td>Print package, Python, platform, and module-count information as JSON.</td></tr><tr><td><code>binerex modules</code></td><td>Print all registered feature-module import paths.</td></tr><tr><td><code>binerex check</code></td><td>Import and verify the feature-module catalogue.</td></tr><tr><td><code>binerex slugify "A Beautiful Project"</code></td><td>Convert text into a URL-friendly slug.</td></tr></tbody></table></section>
 <section class="doc-section"><h2>Next steps</h2><p>Continue with the <a href="./core.html">Core API</a>, build a page with the <a href="./frontend.html">frontend helpers</a>, or create a small WSGI service with the <a href="./backend.html">backend guide</a>.</p></section>
 <footer class="site-footer"><p><strong>BinerEx 2.0.0</strong> · HERE'S THE FUTURE.</p><p>Documentation for the published Python package. <a href="https://github.com/hirad990/BinerEx">View source</a> · <a href="https://pypi.org/project/binerex/">Install from PyPI</a></p><p class="muted">© BinerEx · Built with semantic HTML, CSS and vanilla JavaScript.</p></footer>
 </main></div>
-<script src="./assets/app.js" defer></script>
+<div class="search-overlay" id="smart-search" hidden><section class="search-panel" role="dialog" aria-modal="true" aria-labelledby="smart-search-title"><div class="search-top"><i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i><label class="sr-only" id="smart-search-title" for="smart-search-input">Smart Search</label><input id="smart-search-input" type="search" autocomplete="off" placeholder="Search guides, concepts and all 200 modules…"><button class="icon-button" data-close-search type="button" aria-label="Close search"><i class="fa-solid fa-xmark"></i></button></div><div class="search-results" id="smart-search-results"></div><div class="search-hint"><span>↑ ↓ Navigate · Enter Open</span><span>ESC Close</span></div></section></div><script src="./assets/app.js" defer></script>
 </body></html>

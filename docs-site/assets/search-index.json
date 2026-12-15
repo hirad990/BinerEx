@@ -1,0 +1,3575 @@
+[
+  {
+    "kind": "guide",
+    "title": "Getting started",
+    "title_fa": "شروع سریع",
+    "description": "Install BinerEx 2.0.0, Python requirements, package import, command line and verification.",
+    "description_fa": "نصب BinerEx 2.0.0، پیش‌نیازهای پایتون، واردکردن پکیج، خط فرمان و بررسی نصب.",
+    "href": "getting-started.html",
+    "href_fa": "getting-started.html",
+    "keywords": [
+      "install",
+      "pip",
+      "python",
+      "نصب",
+      "شروع"
+    ]
+  },
+  {
+    "kind": "guide",
+    "title": "Core API",
+    "title_fa": "رابط هسته",
+    "description": "Original helper functions, text, collections, validators, cryptography and lazy imports.",
+    "description_fa": "توابع اصلی، متن، مجموعه‌ها، اعتبارسنجی، رمزنگاری و بارگذاری تنبل.",
+    "href": "core.html",
+    "href_fa": "core.html",
+    "keywords": [
+      "core",
+      "text",
+      "crypto",
+      "هسته",
+      "رمزنگاری"
+    ]
+  },
+  {
+    "kind": "guide",
+    "title": "Frontend utilities",
+    "title_fa": "ابزارهای فرانت‌اند",
+    "description": "HTML generation, escaping, CSS, templates, forms and browser interface modules.",
+    "description_fa": "تولید HTML، escape متن، CSS، قالب‌ها، فرم‌ها و ابزارهای رابط مرورگر.",
+    "href": "frontend.html",
+    "href_fa": "frontend.html",
+    "keywords": [
+      "html",
+      "css",
+      "frontend",
+      "فرانت‌اند",
+      "قالب"
+    ]
+  },
+  {
+    "kind": "guide",
+    "title": "Backend and WSGI",
+    "title_fa": "بک‌اند و WSGI",
+    "description": "Application, Router, Request, Response, middleware, auth, sessions, CSRF, CORS and SQLite.",
+    "description_fa": "Application، Router، Request، Response، میان‌افزار، نشست، CSRF، CORS و SQLite.",
+    "href": "backend.html",
+    "href_fa": "backend.html",
+    "keywords": [
+      "backend",
+      "wsgi",
+      "router",
+      "بک‌اند",
+      "درخواست"
+    ]
+  },
+  {
+    "kind": "guide",
+    "title": "Mathematics",
+    "title_fa": "ریاضیات",
+    "description": "Algebra, calculus, integration, matrices, statistics and numerical methods.",
+    "description_fa": "جبر، حسابان، انتگرال، ماتریس، آمار و روش‌های عددی.",
+    "href": "math.html",
+    "href_fa": "math.html",
+    "keywords": [
+      "math",
+      "calculus",
+      "matrix",
+      "statistics",
+      "ریاضی"
+    ]
+  },
+  {
+    "kind": "guide",
+    "title": "Data, security and networking",
+    "title_fa": "داده، امنیت و شبکه",
+    "description": "Data formats, security building blocks, networking modules and safety boundaries.",
+    "description_fa": "قالب‌های داده، ابزارهای امنیتی، ماژول‌های شبکه و محدودیت‌های امنیتی.",
+    "href": "data-security-networking.html",
+    "href_fa": "data-security-networking.html",
+    "keywords": [
+      "data",
+      "security",
+      "network",
+      "داده",
+      "امنیت",
+      "شبکه"
+    ]
+  },
+  {
+    "kind": "guide",
+    "title": "Developer tools",
+    "title_fa": "ابزارهای توسعه",
+    "description": "Developer modules, CLI commands, tests, packaging and contribution workflow.",
+    "description_fa": "ماژول‌های توسعه، دستورهای CLI، تست، بسته‌بندی و مشارکت.",
+    "href": "devtools.html",
+    "href_fa": "devtools.html",
+    "keywords": [
+      "devtools",
+      "cli",
+      "testing",
+      "ابزار توسعه"
+    ]
+  },
+  {
+    "kind": "guide",
+    "title": "Examples and recipes",
+    "title_fa": "مثال‌ها و دستورالعمل‌ها",
+    "description": "Practical code samples for HTML, templates, WSGI, mathematics and module discovery.",
+    "description_fa": "نمونه‌کدهای کاربردی HTML، قالب، WSGI، ریاضی و کشف ماژول‌ها.",
+    "href": "examples.html",
+    "href_fa": "examples.html",
+    "keywords": [
+      "examples",
+      "نمونه",
+      "مثال"
+    ]
+  },
+  {
+    "kind": "guide",
+    "title": "AI-friendly guide",
+    "title_fa": "راهنمای سازگار با هوش مصنوعی",
+    "description": "Source hierarchy, verified project facts, API limitations, citations and AI retrieval.",
+    "description_fa": "منابع معتبر، اطلاعات پروژه، محدودیت API، استناد و بازیابی برای هوش مصنوعی.",
+    "href": "ai-guide.html",
+    "href_fa": "ai-guide.html",
+    "keywords": [
+      "ai",
+      "llm",
+      "agents",
+      "هوش مصنوعی",
+      "مدل زبانی"
+    ]
+  },
+  {
+    "kind": "guide",
+    "title": "Try BinerEx online",
+    "title_fa": "اجرای آنلاین BinerEx",
+    "description": "Browser-based Python WebAssembly playground for running BinerEx examples with Pyodide.",
+    "description_fa": "محیط پایتون WebAssembly برای اجرای آنلاین نمونه‌های BinerEx با Pyodide.",
+    "href": "playground.html",
+    "href_fa": "playground.html",
+    "keywords": [
+      "playground",
+      "tryit",
+      "run",
+      "اجرا"
+    ]
+  },
+  {
+    "kind": "guide",
+    "title": "All 200 modules",
+    "title_fa": "فهرست کامل ۲۰۰ ماژول",
+    "description": "Individually described registered modules, actual describe metadata and direct source links.",
+    "description_fa": "توضیح مجزای ماژول‌های ثبت‌شده، خروجی واقعی describe و پیوند مستقیم منبع.",
+    "href": "modules.html",
+    "href_fa": "modules.html",
+    "keywords": [
+      "modules",
+      "registry",
+      "describe",
+      "ماژول",
+      "رجیستری"
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "accessibility — Web frontend",
+    "title_fa": "accessibility — فرانت‌اند وب",
+    "description": "accessibility is a registered web frontend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «accessibility» در بخش فرانت‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-web-frontend-accessibility",
+    "href_fa": "modules.html#mod-binerex-web-frontend-accessibility",
+    "keywords": [
+      "BinerEx.web.frontend.accessibility",
+      "accessibility",
+      "Web frontend",
+      "فرانت‌اند وب",
+      "accessibility is a registered web frontend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «accessibility» در بخش فرانت‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "animations — Web frontend",
+    "title_fa": "animations — فرانت‌اند وب",
+    "description": "animations is a registered web frontend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «animations» در بخش فرانت‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-web-frontend-animations",
+    "href_fa": "modules.html#mod-binerex-web-frontend-animations",
+    "keywords": [
+      "BinerEx.web.frontend.animations",
+      "animations",
+      "Web frontend",
+      "فرانت‌اند وب",
+      "animations is a registered web frontend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «animations» در بخش فرانت‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "assets — Web frontend",
+    "title_fa": "assets — فرانت‌اند وب",
+    "description": "assets is a registered web frontend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «assets» در بخش فرانت‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-web-frontend-assets",
+    "href_fa": "modules.html#mod-binerex-web-frontend-assets",
+    "keywords": [
+      "BinerEx.web.frontend.assets",
+      "assets",
+      "Web frontend",
+      "فرانت‌اند وب",
+      "assets is a registered web frontend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «assets» در بخش فرانت‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "attributes — Web frontend",
+    "title_fa": "attributes — فرانت‌اند وب",
+    "description": "attributes is a registered web frontend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «attributes» در بخش فرانت‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-web-frontend-attributes",
+    "href_fa": "modules.html#mod-binerex-web-frontend-attributes",
+    "keywords": [
+      "BinerEx.web.frontend.attributes",
+      "attributes",
+      "Web frontend",
+      "فرانت‌اند وب",
+      "attributes is a registered web frontend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «attributes» در بخش فرانت‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "breakpoints — Web frontend",
+    "title_fa": "breakpoints — فرانت‌اند وب",
+    "description": "breakpoints is a registered web frontend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «breakpoints» در بخش فرانت‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-web-frontend-breakpoints",
+    "href_fa": "modules.html#mod-binerex-web-frontend-breakpoints",
+    "keywords": [
+      "BinerEx.web.frontend.breakpoints",
+      "breakpoints",
+      "Web frontend",
+      "فرانت‌اند وب",
+      "breakpoints is a registered web frontend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «breakpoints» در بخش فرانت‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "bundler — Web frontend",
+    "title_fa": "bundler — فرانت‌اند وب",
+    "description": "bundler is a registered web frontend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «bundler» در بخش فرانت‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-web-frontend-bundler",
+    "href_fa": "modules.html#mod-binerex-web-frontend-bundler",
+    "keywords": [
+      "BinerEx.web.frontend.bundler",
+      "bundler",
+      "Web frontend",
+      "فرانت‌اند وب",
+      "bundler is a registered web frontend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «bundler» در بخش فرانت‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "cache — Web frontend",
+    "title_fa": "cache — فرانت‌اند وب",
+    "description": "cache is a registered web frontend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «cache» در بخش فرانت‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-web-frontend-cache",
+    "href_fa": "modules.html#mod-binerex-web-frontend-cache",
+    "keywords": [
+      "BinerEx.web.frontend.cache",
+      "cache",
+      "Web frontend",
+      "فرانت‌اند وب",
+      "cache is a registered web frontend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «cache» در بخش فرانت‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "charts — Web frontend",
+    "title_fa": "charts — فرانت‌اند وب",
+    "description": "charts is a registered web frontend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «charts» در بخش فرانت‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-web-frontend-charts",
+    "href_fa": "modules.html#mod-binerex-web-frontend-charts",
+    "keywords": [
+      "BinerEx.web.frontend.charts",
+      "charts",
+      "Web frontend",
+      "فرانت‌اند وب",
+      "charts is a registered web frontend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «charts» در بخش فرانت‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "colors — Web frontend",
+    "title_fa": "colors — فرانت‌اند وب",
+    "description": "colors is a registered web frontend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «colors» در بخش فرانت‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-web-frontend-colors",
+    "href_fa": "modules.html#mod-binerex-web-frontend-colors",
+    "keywords": [
+      "BinerEx.web.frontend.colors",
+      "colors",
+      "Web frontend",
+      "فرانت‌اند وب",
+      "colors is a registered web frontend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «colors» در بخش فرانت‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "components — Web frontend",
+    "title_fa": "components — فرانت‌اند وب",
+    "description": "components is a registered web frontend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «components» در بخش فرانت‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-web-frontend-components",
+    "href_fa": "modules.html#mod-binerex-web-frontend-components",
+    "keywords": [
+      "BinerEx.web.frontend.components",
+      "components",
+      "Web frontend",
+      "فرانت‌اند وب",
+      "components is a registered web frontend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «components» در بخش فرانت‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "cookies — Web frontend",
+    "title_fa": "cookies — فرانت‌اند وب",
+    "description": "cookies is a registered web frontend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «cookies» در بخش فرانت‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-web-frontend-cookies",
+    "href_fa": "modules.html#mod-binerex-web-frontend-cookies",
+    "keywords": [
+      "BinerEx.web.frontend.cookies",
+      "cookies",
+      "Web frontend",
+      "فرانت‌اند وب",
+      "cookies is a registered web frontend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «cookies» در بخش فرانت‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "css — Web frontend",
+    "title_fa": "css — فرانت‌اند وب",
+    "description": "css is a registered web frontend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «css» در بخش فرانت‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-web-frontend-css",
+    "href_fa": "modules.html#mod-binerex-web-frontend-css",
+    "keywords": [
+      "BinerEx.web.frontend.css",
+      "css",
+      "Web frontend",
+      "فرانت‌اند وب",
+      "css is a registered web frontend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «css» در بخش فرانت‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "csp — Web frontend",
+    "title_fa": "csp — فرانت‌اند وب",
+    "description": "csp is a registered web frontend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «csp» در بخش فرانت‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-web-frontend-csp",
+    "href_fa": "modules.html#mod-binerex-web-frontend-csp",
+    "keywords": [
+      "BinerEx.web.frontend.csp",
+      "csp",
+      "Web frontend",
+      "فرانت‌اند وب",
+      "csp is a registered web frontend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «csp» در بخش فرانت‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "data — Web frontend",
+    "title_fa": "data — فرانت‌اند وب",
+    "description": "data is a registered web frontend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «data» در بخش فرانت‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-web-frontend-data",
+    "href_fa": "modules.html#mod-binerex-web-frontend-data",
+    "keywords": [
+      "BinerEx.web.frontend.data",
+      "data",
+      "Web frontend",
+      "فرانت‌اند وب",
+      "data is a registered web frontend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «data» در بخش فرانت‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "dialogs — Web frontend",
+    "title_fa": "dialogs — فرانت‌اند وب",
+    "description": "dialogs is a registered web frontend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «dialogs» در بخش فرانت‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-web-frontend-dialogs",
+    "href_fa": "modules.html#mod-binerex-web-frontend-dialogs",
+    "keywords": [
+      "BinerEx.web.frontend.dialogs",
+      "dialogs",
+      "Web frontend",
+      "فرانت‌اند وب",
+      "dialogs is a registered web frontend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «dialogs» در بخش فرانت‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "dom — Web frontend",
+    "title_fa": "dom — فرانت‌اند وب",
+    "description": "dom is a registered web frontend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «dom» در بخش فرانت‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-web-frontend-dom",
+    "href_fa": "modules.html#mod-binerex-web-frontend-dom",
+    "keywords": [
+      "BinerEx.web.frontend.dom",
+      "dom",
+      "Web frontend",
+      "فرانت‌اند وب",
+      "dom is a registered web frontend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «dom» در بخش فرانت‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "events — Web frontend",
+    "title_fa": "events — فرانت‌اند وب",
+    "description": "events is a registered web frontend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «events» در بخش فرانت‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-web-frontend-events",
+    "href_fa": "modules.html#mod-binerex-web-frontend-events",
+    "keywords": [
+      "BinerEx.web.frontend.events",
+      "events",
+      "Web frontend",
+      "فرانت‌اند وب",
+      "events is a registered web frontend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «events» در بخش فرانت‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "forms — Web frontend",
+    "title_fa": "forms — فرانت‌اند وب",
+    "description": "forms is a registered web frontend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «forms» در بخش فرانت‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-web-frontend-forms",
+    "href_fa": "modules.html#mod-binerex-web-frontend-forms",
+    "keywords": [
+      "BinerEx.web.frontend.forms",
+      "forms",
+      "Web frontend",
+      "فرانت‌اند وب",
+      "forms is a registered web frontend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «forms» در بخش فرانت‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "html — Web frontend",
+    "title_fa": "html — فرانت‌اند وب",
+    "description": "html is a registered web frontend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «html» در بخش فرانت‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-web-frontend-html",
+    "href_fa": "modules.html#mod-binerex-web-frontend-html",
+    "keywords": [
+      "BinerEx.web.frontend.html",
+      "html",
+      "Web frontend",
+      "فرانت‌اند وب",
+      "html is a registered web frontend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «html» در بخش فرانت‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "icons — Web frontend",
+    "title_fa": "icons — فرانت‌اند وب",
+    "description": "icons is a registered web frontend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «icons» در بخش فرانت‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-web-frontend-icons",
+    "href_fa": "modules.html#mod-binerex-web-frontend-icons",
+    "keywords": [
+      "BinerEx.web.frontend.icons",
+      "icons",
+      "Web frontend",
+      "فرانت‌اند وب",
+      "icons is a registered web frontend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «icons» در بخش فرانت‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "images — Web frontend",
+    "title_fa": "images — فرانت‌اند وب",
+    "description": "images is a registered web frontend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «images» در بخش فرانت‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-web-frontend-images",
+    "href_fa": "modules.html#mod-binerex-web-frontend-images",
+    "keywords": [
+      "BinerEx.web.frontend.images",
+      "images",
+      "Web frontend",
+      "فرانت‌اند وب",
+      "images is a registered web frontend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «images» در بخش فرانت‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "inputs — Web frontend",
+    "title_fa": "inputs — فرانت‌اند وب",
+    "description": "inputs is a registered web frontend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «inputs» در بخش فرانت‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-web-frontend-inputs",
+    "href_fa": "modules.html#mod-binerex-web-frontend-inputs",
+    "keywords": [
+      "BinerEx.web.frontend.inputs",
+      "inputs",
+      "Web frontend",
+      "فرانت‌اند وب",
+      "inputs is a registered web frontend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «inputs» در بخش فرانت‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "layouts — Web frontend",
+    "title_fa": "layouts — فرانت‌اند وب",
+    "description": "layouts is a registered web frontend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «layouts» در بخش فرانت‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-web-frontend-layouts",
+    "href_fa": "modules.html#mod-binerex-web-frontend-layouts",
+    "keywords": [
+      "BinerEx.web.frontend.layouts",
+      "layouts",
+      "Web frontend",
+      "فرانت‌اند وب",
+      "layouts is a registered web frontend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «layouts» در بخش فرانت‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "links — Web frontend",
+    "title_fa": "links — فرانت‌اند وب",
+    "description": "links is a registered web frontend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «links» در بخش فرانت‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-web-frontend-links",
+    "href_fa": "modules.html#mod-binerex-web-frontend-links",
+    "keywords": [
+      "BinerEx.web.frontend.links",
+      "links",
+      "Web frontend",
+      "فرانت‌اند وب",
+      "links is a registered web frontend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «links» در بخش فرانت‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "localization — Web frontend",
+    "title_fa": "localization — فرانت‌اند وب",
+    "description": "localization is a registered web frontend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «localization» در بخش فرانت‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-web-frontend-localization",
+    "href_fa": "modules.html#mod-binerex-web-frontend-localization",
+    "keywords": [
+      "BinerEx.web.frontend.localization",
+      "localization",
+      "Web frontend",
+      "فرانت‌اند وب",
+      "localization is a registered web frontend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «localization» در بخش فرانت‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "markdown — Web frontend",
+    "title_fa": "markdown — فرانت‌اند وب",
+    "description": "markdown is a registered web frontend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «markdown» در بخش فرانت‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-web-frontend-markdown",
+    "href_fa": "modules.html#mod-binerex-web-frontend-markdown",
+    "keywords": [
+      "BinerEx.web.frontend.markdown",
+      "markdown",
+      "Web frontend",
+      "فرانت‌اند وب",
+      "markdown is a registered web frontend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «markdown» در بخش فرانت‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "manifest — Web frontend",
+    "title_fa": "manifest — فرانت‌اند وب",
+    "description": "manifest is a registered web frontend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «manifest» در بخش فرانت‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-web-frontend-manifest",
+    "href_fa": "modules.html#mod-binerex-web-frontend-manifest",
+    "keywords": [
+      "BinerEx.web.frontend.manifest",
+      "manifest",
+      "Web frontend",
+      "فرانت‌اند وب",
+      "manifest is a registered web frontend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «manifest» در بخش فرانت‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "metadata — Web frontend",
+    "title_fa": "metadata — فرانت‌اند وب",
+    "description": "metadata is a registered web frontend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «metadata» در بخش فرانت‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-web-frontend-metadata",
+    "href_fa": "modules.html#mod-binerex-web-frontend-metadata",
+    "keywords": [
+      "BinerEx.web.frontend.metadata",
+      "metadata",
+      "Web frontend",
+      "فرانت‌اند وب",
+      "metadata is a registered web frontend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «metadata» در بخش فرانت‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "navigation — Web frontend",
+    "title_fa": "navigation — فرانت‌اند وب",
+    "description": "navigation is a registered web frontend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «navigation» در بخش فرانت‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-web-frontend-navigation",
+    "href_fa": "modules.html#mod-binerex-web-frontend-navigation",
+    "keywords": [
+      "BinerEx.web.frontend.navigation",
+      "navigation",
+      "Web frontend",
+      "فرانت‌اند وب",
+      "navigation is a registered web frontend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «navigation» در بخش فرانت‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "notifications — Web frontend",
+    "title_fa": "notifications — فرانت‌اند وب",
+    "description": "notifications is a registered web frontend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «notifications» در بخش فرانت‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-web-frontend-notifications",
+    "href_fa": "modules.html#mod-binerex-web-frontend-notifications",
+    "keywords": [
+      "BinerEx.web.frontend.notifications",
+      "notifications",
+      "Web frontend",
+      "فرانت‌اند وب",
+      "notifications is a registered web frontend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «notifications» در بخش فرانت‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "pagination — Web frontend",
+    "title_fa": "pagination — فرانت‌اند وب",
+    "description": "pagination is a registered web frontend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «pagination» در بخش فرانت‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-web-frontend-pagination",
+    "href_fa": "modules.html#mod-binerex-web-frontend-pagination",
+    "keywords": [
+      "BinerEx.web.frontend.pagination",
+      "pagination",
+      "Web frontend",
+      "فرانت‌اند وب",
+      "pagination is a registered web frontend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «pagination» در بخش فرانت‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "performance — Web frontend",
+    "title_fa": "performance — فرانت‌اند وب",
+    "description": "performance is a registered web frontend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «performance» در بخش فرانت‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-web-frontend-performance",
+    "href_fa": "modules.html#mod-binerex-web-frontend-performance",
+    "keywords": [
+      "BinerEx.web.frontend.performance",
+      "performance",
+      "Web frontend",
+      "فرانت‌اند وب",
+      "performance is a registered web frontend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «performance» در بخش فرانت‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "prefetch — Web frontend",
+    "title_fa": "prefetch — فرانت‌اند وب",
+    "description": "prefetch is a registered web frontend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «prefetch» در بخش فرانت‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-web-frontend-prefetch",
+    "href_fa": "modules.html#mod-binerex-web-frontend-prefetch",
+    "keywords": [
+      "BinerEx.web.frontend.prefetch",
+      "prefetch",
+      "Web frontend",
+      "فرانت‌اند وب",
+      "prefetch is a registered web frontend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «prefetch» در بخش فرانت‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "responsive — Web frontend",
+    "title_fa": "responsive — فرانت‌اند وب",
+    "description": "responsive is a registered web frontend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «responsive» در بخش فرانت‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-web-frontend-responsive",
+    "href_fa": "modules.html#mod-binerex-web-frontend-responsive",
+    "keywords": [
+      "BinerEx.web.frontend.responsive",
+      "responsive",
+      "Web frontend",
+      "فرانت‌اند وب",
+      "responsive is a registered web frontend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «responsive» در بخش فرانت‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "routing — Web frontend",
+    "title_fa": "routing — فرانت‌اند وب",
+    "description": "routing is a registered web frontend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «routing» در بخش فرانت‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-web-frontend-routing",
+    "href_fa": "modules.html#mod-binerex-web-frontend-routing",
+    "keywords": [
+      "BinerEx.web.frontend.routing",
+      "routing",
+      "Web frontend",
+      "فرانت‌اند وب",
+      "routing is a registered web frontend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «routing» در بخش فرانت‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "seo — Web frontend",
+    "title_fa": "seo — فرانت‌اند وب",
+    "description": "seo is a registered web frontend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «seo» در بخش فرانت‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-web-frontend-seo",
+    "href_fa": "modules.html#mod-binerex-web-frontend-seo",
+    "keywords": [
+      "BinerEx.web.frontend.seo",
+      "seo",
+      "Web frontend",
+      "فرانت‌اند وب",
+      "seo is a registered web frontend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «seo» در بخش فرانت‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "snippets — Web frontend",
+    "title_fa": "snippets — فرانت‌اند وب",
+    "description": "snippets is a registered web frontend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «snippets» در بخش فرانت‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-web-frontend-snippets",
+    "href_fa": "modules.html#mod-binerex-web-frontend-snippets",
+    "keywords": [
+      "BinerEx.web.frontend.snippets",
+      "snippets",
+      "Web frontend",
+      "فرانت‌اند وب",
+      "snippets is a registered web frontend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «snippets» در بخش فرانت‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "spa — Web frontend",
+    "title_fa": "spa — فرانت‌اند وب",
+    "description": "spa is a registered web frontend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «spa» در بخش فرانت‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-web-frontend-spa",
+    "href_fa": "modules.html#mod-binerex-web-frontend-spa",
+    "keywords": [
+      "BinerEx.web.frontend.spa",
+      "spa",
+      "Web frontend",
+      "فرانت‌اند وب",
+      "spa is a registered web frontend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «spa» در بخش فرانت‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "state — Web frontend",
+    "title_fa": "state — فرانت‌اند وب",
+    "description": "state is a registered web frontend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «state» در بخش فرانت‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-web-frontend-state",
+    "href_fa": "modules.html#mod-binerex-web-frontend-state",
+    "keywords": [
+      "BinerEx.web.frontend.state",
+      "state",
+      "Web frontend",
+      "فرانت‌اند وب",
+      "state is a registered web frontend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «state» در بخش فرانت‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "storage — Web frontend",
+    "title_fa": "storage — فرانت‌اند وب",
+    "description": "storage is a registered web frontend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «storage» در بخش فرانت‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-web-frontend-storage",
+    "href_fa": "modules.html#mod-binerex-web-frontend-storage",
+    "keywords": [
+      "BinerEx.web.frontend.storage",
+      "storage",
+      "Web frontend",
+      "فرانت‌اند وب",
+      "storage is a registered web frontend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «storage» در بخش فرانت‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "styles — Web frontend",
+    "title_fa": "styles — فرانت‌اند وب",
+    "description": "styles is a registered web frontend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «styles» در بخش فرانت‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-web-frontend-styles",
+    "href_fa": "modules.html#mod-binerex-web-frontend-styles",
+    "keywords": [
+      "BinerEx.web.frontend.styles",
+      "styles",
+      "Web frontend",
+      "فرانت‌اند وب",
+      "styles is a registered web frontend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «styles» در بخش فرانت‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "svg — Web frontend",
+    "title_fa": "svg — فرانت‌اند وب",
+    "description": "svg is a registered web frontend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «svg» در بخش فرانت‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-web-frontend-svg",
+    "href_fa": "modules.html#mod-binerex-web-frontend-svg",
+    "keywords": [
+      "BinerEx.web.frontend.svg",
+      "svg",
+      "Web frontend",
+      "فرانت‌اند وب",
+      "svg is a registered web frontend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «svg» در بخش فرانت‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "tables — Web frontend",
+    "title_fa": "tables — فرانت‌اند وب",
+    "description": "tables is a registered web frontend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «tables» در بخش فرانت‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-web-frontend-tables",
+    "href_fa": "modules.html#mod-binerex-web-frontend-tables",
+    "keywords": [
+      "BinerEx.web.frontend.tables",
+      "tables",
+      "Web frontend",
+      "فرانت‌اند وب",
+      "tables is a registered web frontend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «tables» در بخش فرانت‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "templates — Web frontend",
+    "title_fa": "templates — فرانت‌اند وب",
+    "description": "templates is a registered web frontend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «templates» در بخش فرانت‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-web-frontend-templates",
+    "href_fa": "modules.html#mod-binerex-web-frontend-templates",
+    "keywords": [
+      "BinerEx.web.frontend.templates",
+      "templates",
+      "Web frontend",
+      "فرانت‌اند وب",
+      "templates is a registered web frontend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «templates» در بخش فرانت‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "themes — Web frontend",
+    "title_fa": "themes — فرانت‌اند وب",
+    "description": "themes is a registered web frontend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «themes» در بخش فرانت‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-web-frontend-themes",
+    "href_fa": "modules.html#mod-binerex-web-frontend-themes",
+    "keywords": [
+      "BinerEx.web.frontend.themes",
+      "themes",
+      "Web frontend",
+      "فرانت‌اند وب",
+      "themes is a registered web frontend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «themes» در بخش فرانت‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "typography — Web frontend",
+    "title_fa": "typography — فرانت‌اند وب",
+    "description": "typography is a registered web frontend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «typography» در بخش فرانت‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-web-frontend-typography",
+    "href_fa": "modules.html#mod-binerex-web-frontend-typography",
+    "keywords": [
+      "BinerEx.web.frontend.typography",
+      "typography",
+      "Web frontend",
+      "فرانت‌اند وب",
+      "typography is a registered web frontend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «typography» در بخش فرانت‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "urls — Web frontend",
+    "title_fa": "urls — فرانت‌اند وب",
+    "description": "urls is a registered web frontend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «urls» در بخش فرانت‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-web-frontend-urls",
+    "href_fa": "modules.html#mod-binerex-web-frontend-urls",
+    "keywords": [
+      "BinerEx.web.frontend.urls",
+      "urls",
+      "Web frontend",
+      "فرانت‌اند وب",
+      "urls is a registered web frontend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «urls» در بخش فرانت‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "validation — Web frontend",
+    "title_fa": "validation — فرانت‌اند وب",
+    "description": "validation is a registered web frontend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «validation» در بخش فرانت‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-web-frontend-validation",
+    "href_fa": "modules.html#mod-binerex-web-frontend-validation",
+    "keywords": [
+      "BinerEx.web.frontend.validation",
+      "validation",
+      "Web frontend",
+      "فرانت‌اند وب",
+      "validation is a registered web frontend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «validation» در بخش فرانت‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "versioning — Web frontend",
+    "title_fa": "versioning — فرانت‌اند وب",
+    "description": "versioning is a registered web frontend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «versioning» در بخش فرانت‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-web-frontend-versioning",
+    "href_fa": "modules.html#mod-binerex-web-frontend-versioning",
+    "keywords": [
+      "BinerEx.web.frontend.versioning",
+      "versioning",
+      "Web frontend",
+      "فرانت‌اند وب",
+      "versioning is a registered web frontend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «versioning» در بخش فرانت‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "widgets — Web frontend",
+    "title_fa": "widgets — فرانت‌اند وب",
+    "description": "widgets is a registered web frontend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «widgets» در بخش فرانت‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-web-frontend-widgets",
+    "href_fa": "modules.html#mod-binerex-web-frontend-widgets",
+    "keywords": [
+      "BinerEx.web.frontend.widgets",
+      "widgets",
+      "Web frontend",
+      "فرانت‌اند وب",
+      "widgets is a registered web frontend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «widgets» در بخش فرانت‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "api — Web backend",
+    "title_fa": "api — بک‌اند وب",
+    "description": "api is a registered web backend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «api» در بخش بک‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-web-backend-api",
+    "href_fa": "modules.html#mod-binerex-web-backend-api",
+    "keywords": [
+      "BinerEx.web.backend.api",
+      "api",
+      "Web backend",
+      "بک‌اند وب",
+      "api is a registered web backend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «api» در بخش بک‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "app — Web backend",
+    "title_fa": "app — بک‌اند وب",
+    "description": "app is a registered web backend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «app» در بخش بک‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-web-backend-app",
+    "href_fa": "modules.html#mod-binerex-web-backend-app",
+    "keywords": [
+      "BinerEx.web.backend.app",
+      "app",
+      "Web backend",
+      "بک‌اند وب",
+      "app is a registered web backend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «app» در بخش بک‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "auth — Web backend",
+    "title_fa": "auth — بک‌اند وب",
+    "description": "auth is a registered web backend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «auth» در بخش بک‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-web-backend-auth",
+    "href_fa": "modules.html#mod-binerex-web-backend-auth",
+    "keywords": [
+      "BinerEx.web.backend.auth",
+      "auth",
+      "Web backend",
+      "بک‌اند وب",
+      "auth is a registered web backend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «auth» در بخش بک‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "cache — Web backend",
+    "title_fa": "cache — بک‌اند وب",
+    "description": "cache is a registered web backend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «cache» در بخش بک‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-web-backend-cache",
+    "href_fa": "modules.html#mod-binerex-web-backend-cache",
+    "keywords": [
+      "BinerEx.web.backend.cache",
+      "cache",
+      "Web backend",
+      "بک‌اند وب",
+      "cache is a registered web backend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «cache» در بخش بک‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "configuration — Web backend",
+    "title_fa": "configuration — بک‌اند وب",
+    "description": "configuration is a registered web backend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «configuration» در بخش بک‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-web-backend-configuration",
+    "href_fa": "modules.html#mod-binerex-web-backend-configuration",
+    "keywords": [
+      "BinerEx.web.backend.configuration",
+      "configuration",
+      "Web backend",
+      "بک‌اند وب",
+      "configuration is a registered web backend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «configuration» در بخش بک‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "cors — Web backend",
+    "title_fa": "cors — بک‌اند وب",
+    "description": "cors is a registered web backend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «cors» در بخش بک‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-web-backend-cors",
+    "href_fa": "modules.html#mod-binerex-web-backend-cors",
+    "keywords": [
+      "BinerEx.web.backend.cors",
+      "cors",
+      "Web backend",
+      "بک‌اند وب",
+      "cors is a registered web backend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «cors» در بخش بک‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "csrf — Web backend",
+    "title_fa": "csrf — بک‌اند وب",
+    "description": "csrf is a registered web backend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «csrf» در بخش بک‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-web-backend-csrf",
+    "href_fa": "modules.html#mod-binerex-web-backend-csrf",
+    "keywords": [
+      "BinerEx.web.backend.csrf",
+      "csrf",
+      "Web backend",
+      "بک‌اند وب",
+      "csrf is a registered web backend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «csrf» در بخش بک‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "database — Web backend",
+    "title_fa": "database — بک‌اند وب",
+    "description": "database is a registered web backend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «database» در بخش بک‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-web-backend-database",
+    "href_fa": "modules.html#mod-binerex-web-backend-database",
+    "keywords": [
+      "BinerEx.web.backend.database",
+      "database",
+      "Web backend",
+      "بک‌اند وب",
+      "database is a registered web backend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «database» در بخش بک‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "dependencies — Web backend",
+    "title_fa": "dependencies — بک‌اند وب",
+    "description": "dependencies is a registered web backend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «dependencies» در بخش بک‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-web-backend-dependencies",
+    "href_fa": "modules.html#mod-binerex-web-backend-dependencies",
+    "keywords": [
+      "BinerEx.web.backend.dependencies",
+      "dependencies",
+      "Web backend",
+      "بک‌اند وب",
+      "dependencies is a registered web backend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «dependencies» در بخش بک‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "email — Web backend",
+    "title_fa": "email — بک‌اند وب",
+    "description": "email is a registered web backend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «email» در بخش بک‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-web-backend-email",
+    "href_fa": "modules.html#mod-binerex-web-backend-email",
+    "keywords": [
+      "BinerEx.web.backend.email",
+      "email",
+      "Web backend",
+      "بک‌اند وب",
+      "email is a registered web backend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «email» در بخش بک‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "endpoints — Web backend",
+    "title_fa": "endpoints — بک‌اند وب",
+    "description": "endpoints is a registered web backend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «endpoints» در بخش بک‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-web-backend-endpoints",
+    "href_fa": "modules.html#mod-binerex-web-backend-endpoints",
+    "keywords": [
+      "BinerEx.web.backend.endpoints",
+      "endpoints",
+      "Web backend",
+      "بک‌اند وب",
+      "endpoints is a registered web backend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «endpoints» در بخش بک‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "errors — Web backend",
+    "title_fa": "errors — بک‌اند وب",
+    "description": "errors is a registered web backend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «errors» در بخش بک‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-web-backend-errors",
+    "href_fa": "modules.html#mod-binerex-web-backend-errors",
+    "keywords": [
+      "BinerEx.web.backend.errors",
+      "errors",
+      "Web backend",
+      "بک‌اند وب",
+      "errors is a registered web backend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «errors» در بخش بک‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "events — Web backend",
+    "title_fa": "events — بک‌اند وب",
+    "description": "events is a registered web backend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «events» در بخش بک‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-web-backend-events",
+    "href_fa": "modules.html#mod-binerex-web-backend-events",
+    "keywords": [
+      "BinerEx.web.backend.events",
+      "events",
+      "Web backend",
+      "بک‌اند وب",
+      "events is a registered web backend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «events» در بخش بک‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "files — Web backend",
+    "title_fa": "files — بک‌اند وب",
+    "description": "files is a registered web backend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «files» در بخش بک‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-web-backend-files",
+    "href_fa": "modules.html#mod-binerex-web-backend-files",
+    "keywords": [
+      "BinerEx.web.backend.files",
+      "files",
+      "Web backend",
+      "بک‌اند وب",
+      "files is a registered web backend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «files» در بخش بک‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "filters — Web backend",
+    "title_fa": "filters — بک‌اند وب",
+    "description": "filters is a registered web backend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «filters» در بخش بک‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-web-backend-filters",
+    "href_fa": "modules.html#mod-binerex-web-backend-filters",
+    "keywords": [
+      "BinerEx.web.backend.filters",
+      "filters",
+      "Web backend",
+      "بک‌اند وب",
+      "filters is a registered web backend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «filters» در بخش بک‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "health — Web backend",
+    "title_fa": "health — بک‌اند وب",
+    "description": "health is a registered web backend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «health» در بخش بک‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-web-backend-health",
+    "href_fa": "modules.html#mod-binerex-web-backend-health",
+    "keywords": [
+      "BinerEx.web.backend.health",
+      "health",
+      "Web backend",
+      "بک‌اند وب",
+      "health is a registered web backend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «health» در بخش بک‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "headers — Web backend",
+    "title_fa": "headers — بک‌اند وب",
+    "description": "headers is a registered web backend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «headers» در بخش بک‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-web-backend-headers",
+    "href_fa": "modules.html#mod-binerex-web-backend-headers",
+    "keywords": [
+      "BinerEx.web.backend.headers",
+      "headers",
+      "Web backend",
+      "بک‌اند وب",
+      "headers is a registered web backend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «headers» در بخش بک‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "http — Web backend",
+    "title_fa": "http — بک‌اند وب",
+    "description": "http is a registered web backend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «http» در بخش بک‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-web-backend-http",
+    "href_fa": "modules.html#mod-binerex-web-backend-http",
+    "keywords": [
+      "BinerEx.web.backend.http",
+      "http",
+      "Web backend",
+      "بک‌اند وب",
+      "http is a registered web backend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «http» در بخش بک‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "i18n — Web backend",
+    "title_fa": "i18n — بک‌اند وب",
+    "description": "i18n is a registered web backend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «i18n» در بخش بک‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-web-backend-i18n",
+    "href_fa": "modules.html#mod-binerex-web-backend-i18n",
+    "keywords": [
+      "BinerEx.web.backend.i18n",
+      "i18n",
+      "Web backend",
+      "بک‌اند وب",
+      "i18n is a registered web backend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «i18n» در بخش بک‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "jobs — Web backend",
+    "title_fa": "jobs — بک‌اند وب",
+    "description": "jobs is a registered web backend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «jobs» در بخش بک‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-web-backend-jobs",
+    "href_fa": "modules.html#mod-binerex-web-backend-jobs",
+    "keywords": [
+      "BinerEx.web.backend.jobs",
+      "jobs",
+      "Web backend",
+      "بک‌اند وب",
+      "jobs is a registered web backend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «jobs» در بخش بک‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "jsonrpc — Web backend",
+    "title_fa": "jsonrpc — بک‌اند وب",
+    "description": "jsonrpc is a registered web backend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «jsonrpc» در بخش بک‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-web-backend-jsonrpc",
+    "href_fa": "modules.html#mod-binerex-web-backend-jsonrpc",
+    "keywords": [
+      "BinerEx.web.backend.jsonrpc",
+      "jsonrpc",
+      "Web backend",
+      "بک‌اند وب",
+      "jsonrpc is a registered web backend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «jsonrpc» در بخش بک‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "logging — Web backend",
+    "title_fa": "logging — بک‌اند وب",
+    "description": "logging is a registered web backend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «logging» در بخش بک‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-web-backend-logging",
+    "href_fa": "modules.html#mod-binerex-web-backend-logging",
+    "keywords": [
+      "BinerEx.web.backend.logging",
+      "logging",
+      "Web backend",
+      "بک‌اند وب",
+      "logging is a registered web backend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «logging» در بخش بک‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "middleware — Web backend",
+    "title_fa": "middleware — بک‌اند وب",
+    "description": "middleware is a registered web backend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «middleware» در بخش بک‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-web-backend-middleware",
+    "href_fa": "modules.html#mod-binerex-web-backend-middleware",
+    "keywords": [
+      "BinerEx.web.backend.middleware",
+      "middleware",
+      "Web backend",
+      "بک‌اند وب",
+      "middleware is a registered web backend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «middleware» در بخش بک‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "migrations — Web backend",
+    "title_fa": "migrations — بک‌اند وب",
+    "description": "migrations is a registered web backend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «migrations» در بخش بک‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-web-backend-migrations",
+    "href_fa": "modules.html#mod-binerex-web-backend-migrations",
+    "keywords": [
+      "BinerEx.web.backend.migrations",
+      "migrations",
+      "Web backend",
+      "بک‌اند وب",
+      "migrations is a registered web backend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «migrations» در بخش بک‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "models — Web backend",
+    "title_fa": "models — بک‌اند وب",
+    "description": "models is a registered web backend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «models» در بخش بک‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-web-backend-models",
+    "href_fa": "modules.html#mod-binerex-web-backend-models",
+    "keywords": [
+      "BinerEx.web.backend.models",
+      "models",
+      "Web backend",
+      "بک‌اند وب",
+      "models is a registered web backend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «models» در بخش بک‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "monitoring — Web backend",
+    "title_fa": "monitoring — بک‌اند وب",
+    "description": "monitoring is a registered web backend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «monitoring» در بخش بک‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-web-backend-monitoring",
+    "href_fa": "modules.html#mod-binerex-web-backend-monitoring",
+    "keywords": [
+      "BinerEx.web.backend.monitoring",
+      "monitoring",
+      "Web backend",
+      "بک‌اند وب",
+      "monitoring is a registered web backend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «monitoring» در بخش بک‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "pagination — Web backend",
+    "title_fa": "pagination — بک‌اند وب",
+    "description": "pagination is a registered web backend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «pagination» در بخش بک‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-web-backend-pagination",
+    "href_fa": "modules.html#mod-binerex-web-backend-pagination",
+    "keywords": [
+      "BinerEx.web.backend.pagination",
+      "pagination",
+      "Web backend",
+      "بک‌اند وب",
+      "pagination is a registered web backend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «pagination» در بخش بک‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "permissions — Web backend",
+    "title_fa": "permissions — بک‌اند وب",
+    "description": "permissions is a registered web backend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «permissions» در بخش بک‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-web-backend-permissions",
+    "href_fa": "modules.html#mod-binerex-web-backend-permissions",
+    "keywords": [
+      "BinerEx.web.backend.permissions",
+      "permissions",
+      "Web backend",
+      "بک‌اند وب",
+      "permissions is a registered web backend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «permissions» در بخش بک‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "rate_limit — Web backend",
+    "title_fa": "rate_limit — بک‌اند وب",
+    "description": "rate limit is a registered web backend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «rate limit» در بخش بک‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-web-backend-rate-limit",
+    "href_fa": "modules.html#mod-binerex-web-backend-rate-limit",
+    "keywords": [
+      "BinerEx.web.backend.rate_limit",
+      "rate_limit",
+      "Web backend",
+      "بک‌اند وب",
+      "rate limit is a registered web backend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «rate limit» در بخش بک‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "requests — Web backend",
+    "title_fa": "requests — بک‌اند وب",
+    "description": "requests is a registered web backend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «requests» در بخش بک‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-web-backend-requests",
+    "href_fa": "modules.html#mod-binerex-web-backend-requests",
+    "keywords": [
+      "BinerEx.web.backend.requests",
+      "requests",
+      "Web backend",
+      "بک‌اند وب",
+      "requests is a registered web backend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «requests» در بخش بک‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "responses — Web backend",
+    "title_fa": "responses — بک‌اند وب",
+    "description": "responses is a registered web backend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «responses» در بخش بک‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-web-backend-responses",
+    "href_fa": "modules.html#mod-binerex-web-backend-responses",
+    "keywords": [
+      "BinerEx.web.backend.responses",
+      "responses",
+      "Web backend",
+      "بک‌اند وب",
+      "responses is a registered web backend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «responses» در بخش بک‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "routing — Web backend",
+    "title_fa": "routing — بک‌اند وب",
+    "description": "routing is a registered web backend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «routing» در بخش بک‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-web-backend-routing",
+    "href_fa": "modules.html#mod-binerex-web-backend-routing",
+    "keywords": [
+      "BinerEx.web.backend.routing",
+      "routing",
+      "Web backend",
+      "بک‌اند وب",
+      "routing is a registered web backend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «routing» در بخش بک‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "schemas — Web backend",
+    "title_fa": "schemas — بک‌اند وب",
+    "description": "schemas is a registered web backend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «schemas» در بخش بک‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-web-backend-schemas",
+    "href_fa": "modules.html#mod-binerex-web-backend-schemas",
+    "keywords": [
+      "BinerEx.web.backend.schemas",
+      "schemas",
+      "Web backend",
+      "بک‌اند وب",
+      "schemas is a registered web backend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «schemas» در بخش بک‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "serializers — Web backend",
+    "title_fa": "serializers — بک‌اند وب",
+    "description": "serializers is a registered web backend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «serializers» در بخش بک‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-web-backend-serializers",
+    "href_fa": "modules.html#mod-binerex-web-backend-serializers",
+    "keywords": [
+      "BinerEx.web.backend.serializers",
+      "serializers",
+      "Web backend",
+      "بک‌اند وب",
+      "serializers is a registered web backend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «serializers» در بخش بک‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "sessions — Web backend",
+    "title_fa": "sessions — بک‌اند وب",
+    "description": "sessions is a registered web backend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «sessions» در بخش بک‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-web-backend-sessions",
+    "href_fa": "modules.html#mod-binerex-web-backend-sessions",
+    "keywords": [
+      "BinerEx.web.backend.sessions",
+      "sessions",
+      "Web backend",
+      "بک‌اند وب",
+      "sessions is a registered web backend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «sessions» در بخش بک‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "settings — Web backend",
+    "title_fa": "settings — بک‌اند وب",
+    "description": "settings is a registered web backend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «settings» در بخش بک‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-web-backend-settings",
+    "href_fa": "modules.html#mod-binerex-web-backend-settings",
+    "keywords": [
+      "BinerEx.web.backend.settings",
+      "settings",
+      "Web backend",
+      "بک‌اند وب",
+      "settings is a registered web backend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «settings» در بخش بک‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "signals — Web backend",
+    "title_fa": "signals — بک‌اند وب",
+    "description": "signals is a registered web backend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «signals» در بخش بک‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-web-backend-signals",
+    "href_fa": "modules.html#mod-binerex-web-backend-signals",
+    "keywords": [
+      "BinerEx.web.backend.signals",
+      "signals",
+      "Web backend",
+      "بک‌اند وب",
+      "signals is a registered web backend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «signals» در بخش بک‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "sockets — Web backend",
+    "title_fa": "sockets — بک‌اند وب",
+    "description": "sockets is a registered web backend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «sockets» در بخش بک‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-web-backend-sockets",
+    "href_fa": "modules.html#mod-binerex-web-backend-sockets",
+    "keywords": [
+      "BinerEx.web.backend.sockets",
+      "sockets",
+      "Web backend",
+      "بک‌اند وب",
+      "sockets is a registered web backend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «sockets» در بخش بک‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "staticfiles — Web backend",
+    "title_fa": "staticfiles — بک‌اند وب",
+    "description": "staticfiles is a registered web backend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «staticfiles» در بخش بک‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-web-backend-staticfiles",
+    "href_fa": "modules.html#mod-binerex-web-backend-staticfiles",
+    "keywords": [
+      "BinerEx.web.backend.staticfiles",
+      "staticfiles",
+      "Web backend",
+      "بک‌اند وب",
+      "staticfiles is a registered web backend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «staticfiles» در بخش بک‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "storage — Web backend",
+    "title_fa": "storage — بک‌اند وب",
+    "description": "storage is a registered web backend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «storage» در بخش بک‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-web-backend-storage",
+    "href_fa": "modules.html#mod-binerex-web-backend-storage",
+    "keywords": [
+      "BinerEx.web.backend.storage",
+      "storage",
+      "Web backend",
+      "بک‌اند وب",
+      "storage is a registered web backend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «storage» در بخش بک‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "tasks — Web backend",
+    "title_fa": "tasks — بک‌اند وب",
+    "description": "tasks is a registered web backend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «tasks» در بخش بک‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-web-backend-tasks",
+    "href_fa": "modules.html#mod-binerex-web-backend-tasks",
+    "keywords": [
+      "BinerEx.web.backend.tasks",
+      "tasks",
+      "Web backend",
+      "بک‌اند وب",
+      "tasks is a registered web backend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «tasks» در بخش بک‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "templates — Web backend",
+    "title_fa": "templates — بک‌اند وب",
+    "description": "templates is a registered web backend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «templates» در بخش بک‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-web-backend-templates",
+    "href_fa": "modules.html#mod-binerex-web-backend-templates",
+    "keywords": [
+      "BinerEx.web.backend.templates",
+      "templates",
+      "Web backend",
+      "بک‌اند وب",
+      "templates is a registered web backend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «templates» در بخش بک‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "transactions — Web backend",
+    "title_fa": "transactions — بک‌اند وب",
+    "description": "transactions is a registered web backend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «transactions» در بخش بک‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-web-backend-transactions",
+    "href_fa": "modules.html#mod-binerex-web-backend-transactions",
+    "keywords": [
+      "BinerEx.web.backend.transactions",
+      "transactions",
+      "Web backend",
+      "بک‌اند وب",
+      "transactions is a registered web backend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «transactions» در بخش بک‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "uploads — Web backend",
+    "title_fa": "uploads — بک‌اند وب",
+    "description": "uploads is a registered web backend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «uploads» در بخش بک‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-web-backend-uploads",
+    "href_fa": "modules.html#mod-binerex-web-backend-uploads",
+    "keywords": [
+      "BinerEx.web.backend.uploads",
+      "uploads",
+      "Web backend",
+      "بک‌اند وب",
+      "uploads is a registered web backend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «uploads» در بخش بک‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "urls — Web backend",
+    "title_fa": "urls — بک‌اند وب",
+    "description": "urls is a registered web backend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «urls» در بخش بک‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-web-backend-urls",
+    "href_fa": "modules.html#mod-binerex-web-backend-urls",
+    "keywords": [
+      "BinerEx.web.backend.urls",
+      "urls",
+      "Web backend",
+      "بک‌اند وب",
+      "urls is a registered web backend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «urls» در بخش بک‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "users — Web backend",
+    "title_fa": "users — بک‌اند وب",
+    "description": "users is a registered web backend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «users» در بخش بک‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-web-backend-users",
+    "href_fa": "modules.html#mod-binerex-web-backend-users",
+    "keywords": [
+      "BinerEx.web.backend.users",
+      "users",
+      "Web backend",
+      "بک‌اند وب",
+      "users is a registered web backend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «users» در بخش بک‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "validation — Web backend",
+    "title_fa": "validation — بک‌اند وب",
+    "description": "validation is a registered web backend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «validation» در بخش بک‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-web-backend-validation",
+    "href_fa": "modules.html#mod-binerex-web-backend-validation",
+    "keywords": [
+      "BinerEx.web.backend.validation",
+      "validation",
+      "Web backend",
+      "بک‌اند وب",
+      "validation is a registered web backend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «validation» در بخش بک‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "webhooks — Web backend",
+    "title_fa": "webhooks — بک‌اند وب",
+    "description": "webhooks is a registered web backend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «webhooks» در بخش بک‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-web-backend-webhooks",
+    "href_fa": "modules.html#mod-binerex-web-backend-webhooks",
+    "keywords": [
+      "BinerEx.web.backend.webhooks",
+      "webhooks",
+      "Web backend",
+      "بک‌اند وب",
+      "webhooks is a registered web backend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «webhooks» در بخش بک‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "websocket — Web backend",
+    "title_fa": "websocket — بک‌اند وب",
+    "description": "websocket is a registered web backend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «websocket» در بخش بک‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-web-backend-websocket",
+    "href_fa": "modules.html#mod-binerex-web-backend-websocket",
+    "keywords": [
+      "BinerEx.web.backend.websocket",
+      "websocket",
+      "Web backend",
+      "بک‌اند وب",
+      "websocket is a registered web backend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «websocket» در بخش بک‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "workers — Web backend",
+    "title_fa": "workers — بک‌اند وب",
+    "description": "workers is a registered web backend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «workers» در بخش بک‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-web-backend-workers",
+    "href_fa": "modules.html#mod-binerex-web-backend-workers",
+    "keywords": [
+      "BinerEx.web.backend.workers",
+      "workers",
+      "Web backend",
+      "بک‌اند وب",
+      "workers is a registered web backend feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «workers» در بخش بک‌اند وب ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "arithmetic — Mathematics",
+    "title_fa": "arithmetic — ریاضیات",
+    "description": "arithmetic is a registered mathematics feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «arithmetic» در بخش ریاضیات ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-math-arithmetic",
+    "href_fa": "modules.html#mod-binerex-math-arithmetic",
+    "keywords": [
+      "BinerEx.math.arithmetic",
+      "arithmetic",
+      "Mathematics",
+      "ریاضیات",
+      "arithmetic is a registered mathematics feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «arithmetic» در بخش ریاضیات ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "algebra — Mathematics",
+    "title_fa": "algebra — ریاضیات",
+    "description": "algebra is a registered mathematics feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «algebra» در بخش ریاضیات ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-math-algebra",
+    "href_fa": "modules.html#mod-binerex-math-algebra",
+    "keywords": [
+      "BinerEx.math.algebra",
+      "algebra",
+      "Mathematics",
+      "ریاضیات",
+      "algebra is a registered mathematics feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «algebra» در بخش ریاضیات ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "calculus — Mathematics",
+    "title_fa": "calculus — ریاضیات",
+    "description": "calculus is a registered mathematics feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «calculus» در بخش ریاضیات ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-math-calculus",
+    "href_fa": "modules.html#mod-binerex-math-calculus",
+    "keywords": [
+      "BinerEx.math.calculus",
+      "calculus",
+      "Mathematics",
+      "ریاضیات",
+      "calculus is a registered mathematics feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «calculus» در بخش ریاضیات ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "combinatorics — Mathematics",
+    "title_fa": "combinatorics — ریاضیات",
+    "description": "combinatorics is a registered mathematics feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «combinatorics» در بخش ریاضیات ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-math-combinatorics",
+    "href_fa": "modules.html#mod-binerex-math-combinatorics",
+    "keywords": [
+      "BinerEx.math.combinatorics",
+      "combinatorics",
+      "Mathematics",
+      "ریاضیات",
+      "combinatorics is a registered mathematics feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «combinatorics» در بخش ریاضیات ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "complex — Mathematics",
+    "title_fa": "complex — ریاضیات",
+    "description": "complex is a registered mathematics feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «complex» در بخش ریاضیات ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-math-complex",
+    "href_fa": "modules.html#mod-binerex-math-complex",
+    "keywords": [
+      "BinerEx.math.complex",
+      "complex",
+      "Mathematics",
+      "ریاضیات",
+      "complex is a registered mathematics feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «complex» در بخش ریاضیات ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "constants — Mathematics",
+    "title_fa": "constants — ریاضیات",
+    "description": "constants is a registered mathematics feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «constants» در بخش ریاضیات ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-math-constants",
+    "href_fa": "modules.html#mod-binerex-math-constants",
+    "keywords": [
+      "BinerEx.math.constants",
+      "constants",
+      "Mathematics",
+      "ریاضیات",
+      "constants is a registered mathematics feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «constants» در بخش ریاضیات ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "differentiation — Mathematics",
+    "title_fa": "differentiation — ریاضیات",
+    "description": "differentiation is a registered mathematics feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «differentiation» در بخش ریاضیات ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-math-differentiation",
+    "href_fa": "modules.html#mod-binerex-math-differentiation",
+    "keywords": [
+      "BinerEx.math.differentiation",
+      "differentiation",
+      "Mathematics",
+      "ریاضیات",
+      "differentiation is a registered mathematics feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «differentiation» در بخش ریاضیات ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "distributions — Mathematics",
+    "title_fa": "distributions — ریاضیات",
+    "description": "distributions is a registered mathematics feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «distributions» در بخش ریاضیات ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-math-distributions",
+    "href_fa": "modules.html#mod-binerex-math-distributions",
+    "keywords": [
+      "BinerEx.math.distributions",
+      "distributions",
+      "Mathematics",
+      "ریاضیات",
+      "distributions is a registered mathematics feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «distributions» در بخش ریاضیات ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "equations — Mathematics",
+    "title_fa": "equations — ریاضیات",
+    "description": "equations is a registered mathematics feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «equations» در بخش ریاضیات ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-math-equations",
+    "href_fa": "modules.html#mod-binerex-math-equations",
+    "keywords": [
+      "BinerEx.math.equations",
+      "equations",
+      "Mathematics",
+      "ریاضیات",
+      "equations is a registered mathematics feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «equations» در بخش ریاضیات ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "finance — Mathematics",
+    "title_fa": "finance — ریاضیات",
+    "description": "finance is a registered mathematics feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «finance» در بخش ریاضیات ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-math-finance",
+    "href_fa": "modules.html#mod-binerex-math-finance",
+    "keywords": [
+      "BinerEx.math.finance",
+      "finance",
+      "Mathematics",
+      "ریاضیات",
+      "finance is a registered mathematics feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «finance» در بخش ریاضیات ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "fractions — Mathematics",
+    "title_fa": "fractions — ریاضیات",
+    "description": "fractions is a registered mathematics feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «fractions» در بخش ریاضیات ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-math-fractions",
+    "href_fa": "modules.html#mod-binerex-math-fractions",
+    "keywords": [
+      "BinerEx.math.fractions",
+      "fractions",
+      "Mathematics",
+      "ریاضیات",
+      "fractions is a registered mathematics feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «fractions» در بخش ریاضیات ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "geometry — Mathematics",
+    "title_fa": "geometry — ریاضیات",
+    "description": "geometry is a registered mathematics feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «geometry» در بخش ریاضیات ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-math-geometry",
+    "href_fa": "modules.html#mod-binerex-math-geometry",
+    "keywords": [
+      "BinerEx.math.geometry",
+      "geometry",
+      "Mathematics",
+      "ریاضیات",
+      "geometry is a registered mathematics feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «geometry» در بخش ریاضیات ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "integration — Mathematics",
+    "title_fa": "integration — ریاضیات",
+    "description": "integration is a registered mathematics feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «integration» در بخش ریاضیات ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-math-integration",
+    "href_fa": "modules.html#mod-binerex-math-integration",
+    "keywords": [
+      "BinerEx.math.integration",
+      "integration",
+      "Mathematics",
+      "ریاضیات",
+      "integration is a registered mathematics feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «integration» در بخش ریاضیات ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "interpolation — Mathematics",
+    "title_fa": "interpolation — ریاضیات",
+    "description": "interpolation is a registered mathematics feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «interpolation» در بخش ریاضیات ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-math-interpolation",
+    "href_fa": "modules.html#mod-binerex-math-interpolation",
+    "keywords": [
+      "BinerEx.math.interpolation",
+      "interpolation",
+      "Mathematics",
+      "ریاضیات",
+      "interpolation is a registered mathematics feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «interpolation» در بخش ریاضیات ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "linear_algebra — Mathematics",
+    "title_fa": "linear_algebra — ریاضیات",
+    "description": "linear algebra is a registered mathematics feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «linear algebra» در بخش ریاضیات ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-math-linear-algebra",
+    "href_fa": "modules.html#mod-binerex-math-linear-algebra",
+    "keywords": [
+      "BinerEx.math.linear_algebra",
+      "linear_algebra",
+      "Mathematics",
+      "ریاضیات",
+      "linear algebra is a registered mathematics feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «linear algebra» در بخش ریاضیات ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "matrix — Mathematics",
+    "title_fa": "matrix — ریاضیات",
+    "description": "matrix is a registered mathematics feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «matrix» در بخش ریاضیات ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-math-matrix",
+    "href_fa": "modules.html#mod-binerex-math-matrix",
+    "keywords": [
+      "BinerEx.math.matrix",
+      "matrix",
+      "Mathematics",
+      "ریاضیات",
+      "matrix is a registered mathematics feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «matrix» در بخش ریاضیات ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "number_theory — Mathematics",
+    "title_fa": "number_theory — ریاضیات",
+    "description": "number theory is a registered mathematics feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «number theory» در بخش ریاضیات ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-math-number-theory",
+    "href_fa": "modules.html#mod-binerex-math-number-theory",
+    "keywords": [
+      "BinerEx.math.number_theory",
+      "number_theory",
+      "Mathematics",
+      "ریاضیات",
+      "number theory is a registered mathematics feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «number theory» در بخش ریاضیات ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "numerical — Mathematics",
+    "title_fa": "numerical — ریاضیات",
+    "description": "numerical is a registered mathematics feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «numerical» در بخش ریاضیات ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-math-numerical",
+    "href_fa": "modules.html#mod-binerex-math-numerical",
+    "keywords": [
+      "BinerEx.math.numerical",
+      "numerical",
+      "Mathematics",
+      "ریاضیات",
+      "numerical is a registered mathematics feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «numerical» در بخش ریاضیات ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "optimization — Mathematics",
+    "title_fa": "optimization — ریاضیات",
+    "description": "optimization is a registered mathematics feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «optimization» در بخش ریاضیات ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-math-optimization",
+    "href_fa": "modules.html#mod-binerex-math-optimization",
+    "keywords": [
+      "BinerEx.math.optimization",
+      "optimization",
+      "Mathematics",
+      "ریاضیات",
+      "optimization is a registered mathematics feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «optimization» در بخش ریاضیات ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "probability — Mathematics",
+    "title_fa": "probability — ریاضیات",
+    "description": "probability is a registered mathematics feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «probability» در بخش ریاضیات ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-math-probability",
+    "href_fa": "modules.html#mod-binerex-math-probability",
+    "keywords": [
+      "BinerEx.math.probability",
+      "probability",
+      "Mathematics",
+      "ریاضیات",
+      "probability is a registered mathematics feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «probability» در بخش ریاضیات ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "random — Mathematics",
+    "title_fa": "random — ریاضیات",
+    "description": "random is a registered mathematics feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «random» در بخش ریاضیات ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-math-random",
+    "href_fa": "modules.html#mod-binerex-math-random",
+    "keywords": [
+      "BinerEx.math.random",
+      "random",
+      "Mathematics",
+      "ریاضیات",
+      "random is a registered mathematics feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «random» در بخش ریاضیات ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "regression — Mathematics",
+    "title_fa": "regression — ریاضیات",
+    "description": "regression is a registered mathematics feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «regression» در بخش ریاضیات ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-math-regression",
+    "href_fa": "modules.html#mod-binerex-math-regression",
+    "keywords": [
+      "BinerEx.math.regression",
+      "regression",
+      "Mathematics",
+      "ریاضیات",
+      "regression is a registered mathematics feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «regression» در بخش ریاضیات ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "sequences — Mathematics",
+    "title_fa": "sequences — ریاضیات",
+    "description": "sequences is a registered mathematics feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «sequences» در بخش ریاضیات ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-math-sequences",
+    "href_fa": "modules.html#mod-binerex-math-sequences",
+    "keywords": [
+      "BinerEx.math.sequences",
+      "sequences",
+      "Mathematics",
+      "ریاضیات",
+      "sequences is a registered mathematics feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «sequences» در بخش ریاضیات ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "sets — Mathematics",
+    "title_fa": "sets — ریاضیات",
+    "description": "sets is a registered mathematics feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «sets» در بخش ریاضیات ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-math-sets",
+    "href_fa": "modules.html#mod-binerex-math-sets",
+    "keywords": [
+      "BinerEx.math.sets",
+      "sets",
+      "Mathematics",
+      "ریاضیات",
+      "sets is a registered mathematics feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «sets» در بخش ریاضیات ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "statistics — Mathematics",
+    "title_fa": "statistics — ریاضیات",
+    "description": "statistics is a registered mathematics feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «statistics» در بخش ریاضیات ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-math-statistics",
+    "href_fa": "modules.html#mod-binerex-math-statistics",
+    "keywords": [
+      "BinerEx.math.statistics",
+      "statistics",
+      "Mathematics",
+      "ریاضیات",
+      "statistics is a registered mathematics feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «statistics» در بخش ریاضیات ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "trigonometry — Mathematics",
+    "title_fa": "trigonometry — ریاضیات",
+    "description": "trigonometry is a registered mathematics feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «trigonometry» در بخش ریاضیات ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-math-trigonometry",
+    "href_fa": "modules.html#mod-binerex-math-trigonometry",
+    "keywords": [
+      "BinerEx.math.trigonometry",
+      "trigonometry",
+      "Mathematics",
+      "ریاضیات",
+      "trigonometry is a registered mathematics feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «trigonometry» در بخش ریاضیات ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "units — Mathematics",
+    "title_fa": "units — ریاضیات",
+    "description": "units is a registered mathematics feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «units» در بخش ریاضیات ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-math-units",
+    "href_fa": "modules.html#mod-binerex-math-units",
+    "keywords": [
+      "BinerEx.math.units",
+      "units",
+      "Mathematics",
+      "ریاضیات",
+      "units is a registered mathematics feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «units» در بخش ریاضیات ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "vectors — Mathematics",
+    "title_fa": "vectors — ریاضیات",
+    "description": "vectors is a registered mathematics feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «vectors» در بخش ریاضیات ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-math-vectors",
+    "href_fa": "modules.html#mod-binerex-math-vectors",
+    "keywords": [
+      "BinerEx.math.vectors",
+      "vectors",
+      "Mathematics",
+      "ریاضیات",
+      "vectors is a registered mathematics feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «vectors» در بخش ریاضیات ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "transforms — Mathematics",
+    "title_fa": "transforms — ریاضیات",
+    "description": "transforms is a registered mathematics feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «transforms» در بخش ریاضیات ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-math-transforms",
+    "href_fa": "modules.html#mod-binerex-math-transforms",
+    "keywords": [
+      "BinerEx.math.transforms",
+      "transforms",
+      "Mathematics",
+      "ریاضیات",
+      "transforms is a registered mathematics feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «transforms» در بخش ریاضیات ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "analysis — Mathematics",
+    "title_fa": "analysis — ریاضیات",
+    "description": "analysis is a registered mathematics feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «analysis» در بخش ریاضیات ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-math-analysis",
+    "href_fa": "modules.html#mod-binerex-math-analysis",
+    "keywords": [
+      "BinerEx.math.analysis",
+      "analysis",
+      "Mathematics",
+      "ریاضیات",
+      "analysis is a registered mathematics feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «analysis» در بخش ریاضیات ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "json — Data",
+    "title_fa": "json — داده",
+    "description": "json is a registered data feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «json» در بخش داده ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-data-json",
+    "href_fa": "modules.html#mod-binerex-data-json",
+    "keywords": [
+      "BinerEx.data.json",
+      "json",
+      "Data",
+      "داده",
+      "json is a registered data feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «json» در بخش داده ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "csv — Data",
+    "title_fa": "csv — داده",
+    "description": "csv is a registered data feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «csv» در بخش داده ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-data-csv",
+    "href_fa": "modules.html#mod-binerex-data-csv",
+    "keywords": [
+      "BinerEx.data.csv",
+      "csv",
+      "Data",
+      "داده",
+      "csv is a registered data feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «csv» در بخش داده ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "xml — Data",
+    "title_fa": "xml — داده",
+    "description": "xml is a registered data feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «xml» در بخش داده ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-data-xml",
+    "href_fa": "modules.html#mod-binerex-data-xml",
+    "keywords": [
+      "BinerEx.data.xml",
+      "xml",
+      "Data",
+      "داده",
+      "xml is a registered data feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «xml» در بخش داده ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "toml — Data",
+    "title_fa": "toml — داده",
+    "description": "toml is a registered data feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «toml» در بخش داده ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-data-toml",
+    "href_fa": "modules.html#mod-binerex-data-toml",
+    "keywords": [
+      "BinerEx.data.toml",
+      "toml",
+      "Data",
+      "داده",
+      "toml is a registered data feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «toml» در بخش داده ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "serialization — Data",
+    "title_fa": "serialization — داده",
+    "description": "serialization is a registered data feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «serialization» در بخش داده ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-data-serialization",
+    "href_fa": "modules.html#mod-binerex-data-serialization",
+    "keywords": [
+      "BinerEx.data.serialization",
+      "serialization",
+      "Data",
+      "داده",
+      "serialization is a registered data feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «serialization» در بخش داده ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "schema — Data",
+    "title_fa": "schema — داده",
+    "description": "schema is a registered data feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «schema» در بخش داده ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-data-schema",
+    "href_fa": "modules.html#mod-binerex-data-schema",
+    "keywords": [
+      "BinerEx.data.schema",
+      "schema",
+      "Data",
+      "داده",
+      "schema is a registered data feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «schema» در بخش داده ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "table — Data",
+    "title_fa": "table — داده",
+    "description": "table is a registered data feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «table» در بخش داده ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-data-table",
+    "href_fa": "modules.html#mod-binerex-data-table",
+    "keywords": [
+      "BinerEx.data.table",
+      "table",
+      "Data",
+      "داده",
+      "table is a registered data feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «table» در بخش داده ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "dataframe — Data",
+    "title_fa": "dataframe — داده",
+    "description": "dataframe is a registered data feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «dataframe» در بخش داده ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-data-dataframe",
+    "href_fa": "modules.html#mod-binerex-data-dataframe",
+    "keywords": [
+      "BinerEx.data.dataframe",
+      "dataframe",
+      "Data",
+      "داده",
+      "dataframe is a registered data feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «dataframe» در بخش داده ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "query — Data",
+    "title_fa": "query — داده",
+    "description": "query is a registered data feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «query» در بخش داده ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-data-query",
+    "href_fa": "modules.html#mod-binerex-data-query",
+    "keywords": [
+      "BinerEx.data.query",
+      "query",
+      "Data",
+      "داده",
+      "query is a registered data feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «query» در بخش داده ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "pipeline — Data",
+    "title_fa": "pipeline — داده",
+    "description": "pipeline is a registered data feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «pipeline» در بخش داده ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-data-pipeline",
+    "href_fa": "modules.html#mod-binerex-data-pipeline",
+    "keywords": [
+      "BinerEx.data.pipeline",
+      "pipeline",
+      "Data",
+      "داده",
+      "pipeline is a registered data feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «pipeline» در بخش داده ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "transform — Data",
+    "title_fa": "transform — داده",
+    "description": "transform is a registered data feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «transform» در بخش داده ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-data-transform",
+    "href_fa": "modules.html#mod-binerex-data-transform",
+    "keywords": [
+      "BinerEx.data.transform",
+      "transform",
+      "Data",
+      "داده",
+      "transform is a registered data feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «transform» در بخش داده ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "merge — Data",
+    "title_fa": "merge — داده",
+    "description": "merge is a registered data feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «merge» در بخش داده ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-data-merge",
+    "href_fa": "modules.html#mod-binerex-data-merge",
+    "keywords": [
+      "BinerEx.data.merge",
+      "merge",
+      "Data",
+      "داده",
+      "merge is a registered data feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «merge» در بخش داده ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "diff — Data",
+    "title_fa": "diff — داده",
+    "description": "diff is a registered data feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «diff» در بخش داده ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-data-diff",
+    "href_fa": "modules.html#mod-binerex-data-diff",
+    "keywords": [
+      "BinerEx.data.diff",
+      "diff",
+      "Data",
+      "داده",
+      "diff is a registered data feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «diff» در بخش داده ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "tree — Data",
+    "title_fa": "tree — داده",
+    "description": "tree is a registered data feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «tree» در بخش داده ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-data-tree",
+    "href_fa": "modules.html#mod-binerex-data-tree",
+    "keywords": [
+      "BinerEx.data.tree",
+      "tree",
+      "Data",
+      "داده",
+      "tree is a registered data feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «tree» در بخش داده ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "graph — Data",
+    "title_fa": "graph — داده",
+    "description": "graph is a registered data feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «graph» در بخش داده ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-data-graph",
+    "href_fa": "modules.html#mod-binerex-data-graph",
+    "keywords": [
+      "BinerEx.data.graph",
+      "graph",
+      "Data",
+      "داده",
+      "graph is a registered data feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «graph» در بخش داده ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "cache — Data",
+    "title_fa": "cache — داده",
+    "description": "cache is a registered data feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «cache» در بخش داده ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-data-cache",
+    "href_fa": "modules.html#mod-binerex-data-cache",
+    "keywords": [
+      "BinerEx.data.cache",
+      "cache",
+      "Data",
+      "داده",
+      "cache is a registered data feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «cache» در بخش داده ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "compression — Data",
+    "title_fa": "compression — داده",
+    "description": "compression is a registered data feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «compression» در بخش داده ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-data-compression",
+    "href_fa": "modules.html#mod-binerex-data-compression",
+    "keywords": [
+      "BinerEx.data.compression",
+      "compression",
+      "Data",
+      "داده",
+      "compression is a registered data feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «compression» در بخش داده ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "encoding — Data",
+    "title_fa": "encoding — داده",
+    "description": "encoding is a registered data feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «encoding» در بخش داده ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-data-encoding",
+    "href_fa": "modules.html#mod-binerex-data-encoding",
+    "keywords": [
+      "BinerEx.data.encoding",
+      "encoding",
+      "Data",
+      "داده",
+      "encoding is a registered data feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «encoding» در بخش داده ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "decoding — Data",
+    "title_fa": "decoding — داده",
+    "description": "decoding is a registered data feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «decoding» در بخش داده ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-data-decoding",
+    "href_fa": "modules.html#mod-binerex-data-decoding",
+    "keywords": [
+      "BinerEx.data.decoding",
+      "decoding",
+      "Data",
+      "داده",
+      "decoding is a registered data feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «decoding» در بخش داده ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "validation — Data",
+    "title_fa": "validation — داده",
+    "description": "validation is a registered data feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «validation» در بخش داده ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-data-validation",
+    "href_fa": "modules.html#mod-binerex-data-validation",
+    "keywords": [
+      "BinerEx.data.validation",
+      "validation",
+      "Data",
+      "داده",
+      "validation is a registered data feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «validation» در بخش داده ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "audit — Security",
+    "title_fa": "audit — امنیت",
+    "description": "audit is a registered security feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «audit» در بخش امنیت ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-security-audit",
+    "href_fa": "modules.html#mod-binerex-security-audit",
+    "keywords": [
+      "BinerEx.security.audit",
+      "audit",
+      "Security",
+      "امنیت",
+      "audit is a registered security feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «audit» در بخش امنیت ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "certificates — Security",
+    "title_fa": "certificates — امنیت",
+    "description": "certificates is a registered security feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «certificates» در بخش امنیت ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-security-certificates",
+    "href_fa": "modules.html#mod-binerex-security-certificates",
+    "keywords": [
+      "BinerEx.security.certificates",
+      "certificates",
+      "Security",
+      "امنیت",
+      "certificates is a registered security feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «certificates» در بخش امنیت ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "encryption — Security",
+    "title_fa": "encryption — امنیت",
+    "description": "encryption is a registered security feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «encryption» در بخش امنیت ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-security-encryption",
+    "href_fa": "modules.html#mod-binerex-security-encryption",
+    "keywords": [
+      "BinerEx.security.encryption",
+      "encryption",
+      "Security",
+      "امنیت",
+      "encryption is a registered security feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «encryption» در بخش امنیت ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "hashing — Security",
+    "title_fa": "hashing — امنیت",
+    "description": "hashing is a registered security feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «hashing» در بخش امنیت ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-security-hashing",
+    "href_fa": "modules.html#mod-binerex-security-hashing",
+    "keywords": [
+      "BinerEx.security.hashing",
+      "hashing",
+      "Security",
+      "امنیت",
+      "hashing is a registered security feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «hashing» در بخش امنیت ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "headers — Security",
+    "title_fa": "headers — امنیت",
+    "description": "headers is a registered security feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «headers» در بخش امنیت ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-security-headers",
+    "href_fa": "modules.html#mod-binerex-security-headers",
+    "keywords": [
+      "BinerEx.security.headers",
+      "headers",
+      "Security",
+      "امنیت",
+      "headers is a registered security feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «headers» در بخش امنیت ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "hmac — Security",
+    "title_fa": "hmac — امنیت",
+    "description": "hmac is a registered security feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «hmac» در بخش امنیت ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-security-hmac",
+    "href_fa": "modules.html#mod-binerex-security-hmac",
+    "keywords": [
+      "BinerEx.security.hmac",
+      "hmac",
+      "Security",
+      "امنیت",
+      "hmac is a registered security feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «hmac» در بخش امنیت ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "passwords — Security",
+    "title_fa": "passwords — امنیت",
+    "description": "passwords is a registered security feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «passwords» در بخش امنیت ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-security-passwords",
+    "href_fa": "modules.html#mod-binerex-security-passwords",
+    "keywords": [
+      "BinerEx.security.passwords",
+      "passwords",
+      "Security",
+      "امنیت",
+      "passwords is a registered security feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «passwords» در بخش امنیت ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "permissions — Security",
+    "title_fa": "permissions — امنیت",
+    "description": "permissions is a registered security feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «permissions» در بخش امنیت ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-security-permissions",
+    "href_fa": "modules.html#mod-binerex-security-permissions",
+    "keywords": [
+      "BinerEx.security.permissions",
+      "permissions",
+      "Security",
+      "امنیت",
+      "permissions is a registered security feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «permissions» در بخش امنیت ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "policies — Security",
+    "title_fa": "policies — امنیت",
+    "description": "policies is a registered security feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «policies» در بخش امنیت ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-security-policies",
+    "href_fa": "modules.html#mod-binerex-security-policies",
+    "keywords": [
+      "BinerEx.security.policies",
+      "policies",
+      "Security",
+      "امنیت",
+      "policies is a registered security feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «policies» در بخش امنیت ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "redaction — Security",
+    "title_fa": "redaction — امنیت",
+    "description": "redaction is a registered security feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «redaction» در بخش امنیت ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-security-redaction",
+    "href_fa": "modules.html#mod-binerex-security-redaction",
+    "keywords": [
+      "BinerEx.security.redaction",
+      "redaction",
+      "Security",
+      "امنیت",
+      "redaction is a registered security feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «redaction» در بخش امنیت ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "sanitization — Security",
+    "title_fa": "sanitization — امنیت",
+    "description": "sanitization is a registered security feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «sanitization» در بخش امنیت ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-security-sanitization",
+    "href_fa": "modules.html#mod-binerex-security-sanitization",
+    "keywords": [
+      "BinerEx.security.sanitization",
+      "sanitization",
+      "Security",
+      "امنیت",
+      "sanitization is a registered security feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «sanitization» در بخش امنیت ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "secrets — Security",
+    "title_fa": "secrets — امنیت",
+    "description": "secrets is a registered security feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «secrets» در بخش امنیت ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-security-secrets",
+    "href_fa": "modules.html#mod-binerex-security-secrets",
+    "keywords": [
+      "BinerEx.security.secrets",
+      "secrets",
+      "Security",
+      "امنیت",
+      "secrets is a registered security feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «secrets» در بخش امنیت ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "signing — Security",
+    "title_fa": "signing — امنیت",
+    "description": "signing is a registered security feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «signing» در بخش امنیت ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-security-signing",
+    "href_fa": "modules.html#mod-binerex-security-signing",
+    "keywords": [
+      "BinerEx.security.signing",
+      "signing",
+      "Security",
+      "امنیت",
+      "signing is a registered security feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «signing» در بخش امنیت ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "tokens — Security",
+    "title_fa": "tokens — امنیت",
+    "description": "tokens is a registered security feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «tokens» در بخش امنیت ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-security-tokens",
+    "href_fa": "modules.html#mod-binerex-security-tokens",
+    "keywords": [
+      "BinerEx.security.tokens",
+      "tokens",
+      "Security",
+      "امنیت",
+      "tokens is a registered security feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «tokens» در بخش امنیت ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "validation — Security",
+    "title_fa": "validation — امنیت",
+    "description": "validation is a registered security feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «validation» در بخش امنیت ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-security-validation",
+    "href_fa": "modules.html#mod-binerex-security-validation",
+    "keywords": [
+      "BinerEx.security.validation",
+      "validation",
+      "Security",
+      "امنیت",
+      "validation is a registered security feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «validation» در بخش امنیت ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "client — Networking",
+    "title_fa": "client — شبکه",
+    "description": "client is a registered networking feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «client» در بخش شبکه ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-network-client",
+    "href_fa": "modules.html#mod-binerex-network-client",
+    "keywords": [
+      "BinerEx.network.client",
+      "client",
+      "Networking",
+      "شبکه",
+      "client is a registered networking feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «client» در بخش شبکه ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "cookies — Networking",
+    "title_fa": "cookies — شبکه",
+    "description": "cookies is a registered networking feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «cookies» در بخش شبکه ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-network-cookies",
+    "href_fa": "modules.html#mod-binerex-network-cookies",
+    "keywords": [
+      "BinerEx.network.cookies",
+      "cookies",
+      "Networking",
+      "شبکه",
+      "cookies is a registered networking feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «cookies» در بخش شبکه ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "dns — Networking",
+    "title_fa": "dns — شبکه",
+    "description": "dns is a registered networking feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «dns» در بخش شبکه ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-network-dns",
+    "href_fa": "modules.html#mod-binerex-network-dns",
+    "keywords": [
+      "BinerEx.network.dns",
+      "dns",
+      "Networking",
+      "شبکه",
+      "dns is a registered networking feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «dns» در بخش شبکه ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "headers — Networking",
+    "title_fa": "headers — شبکه",
+    "description": "headers is a registered networking feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «headers» در بخش شبکه ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-network-headers",
+    "href_fa": "modules.html#mod-binerex-network-headers",
+    "keywords": [
+      "BinerEx.network.headers",
+      "headers",
+      "Networking",
+      "شبکه",
+      "headers is a registered networking feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «headers» در بخش شبکه ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "http — Networking",
+    "title_fa": "http — شبکه",
+    "description": "http is a registered networking feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «http» در بخش شبکه ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-network-http",
+    "href_fa": "modules.html#mod-binerex-network-http",
+    "keywords": [
+      "BinerEx.network.http",
+      "http",
+      "Networking",
+      "شبکه",
+      "http is a registered networking feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «http» در بخش شبکه ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "ip — Networking",
+    "title_fa": "ip — شبکه",
+    "description": "ip is a registered networking feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «ip» در بخش شبکه ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-network-ip",
+    "href_fa": "modules.html#mod-binerex-network-ip",
+    "keywords": [
+      "BinerEx.network.ip",
+      "ip",
+      "Networking",
+      "شبکه",
+      "ip is a registered networking feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «ip» در بخش شبکه ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "multipart — Networking",
+    "title_fa": "multipart — شبکه",
+    "description": "multipart is a registered networking feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «multipart» در بخش شبکه ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-network-multipart",
+    "href_fa": "modules.html#mod-binerex-network-multipart",
+    "keywords": [
+      "BinerEx.network.multipart",
+      "multipart",
+      "Networking",
+      "شبکه",
+      "multipart is a registered networking feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «multipart» در بخش شبکه ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "retry — Networking",
+    "title_fa": "retry — شبکه",
+    "description": "retry is a registered networking feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «retry» در بخش شبکه ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-network-retry",
+    "href_fa": "modules.html#mod-binerex-network-retry",
+    "keywords": [
+      "BinerEx.network.retry",
+      "retry",
+      "Networking",
+      "شبکه",
+      "retry is a registered networking feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «retry» در بخش شبکه ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "backoff — Networking",
+    "title_fa": "backoff — شبکه",
+    "description": "backoff is a registered networking feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «backoff» در بخش شبکه ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-network-backoff",
+    "href_fa": "modules.html#mod-binerex-network-backoff",
+    "keywords": [
+      "BinerEx.network.backoff",
+      "backoff",
+      "Networking",
+      "شبکه",
+      "backoff is a registered networking feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «backoff» در بخش شبکه ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "sockets — Networking",
+    "title_fa": "sockets — شبکه",
+    "description": "sockets is a registered networking feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «sockets» در بخش شبکه ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-network-sockets",
+    "href_fa": "modules.html#mod-binerex-network-sockets",
+    "keywords": [
+      "BinerEx.network.sockets",
+      "sockets",
+      "Networking",
+      "شبکه",
+      "sockets is a registered networking feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «sockets» در بخش شبکه ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "url — Networking",
+    "title_fa": "url — شبکه",
+    "description": "url is a registered networking feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «url» در بخش شبکه ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-network-url",
+    "href_fa": "modules.html#mod-binerex-network-url",
+    "keywords": [
+      "BinerEx.network.url",
+      "url",
+      "Networking",
+      "شبکه",
+      "url is a registered networking feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «url» در بخش شبکه ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "websocket — Networking",
+    "title_fa": "websocket — شبکه",
+    "description": "websocket is a registered networking feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «websocket» در بخش شبکه ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-network-websocket",
+    "href_fa": "modules.html#mod-binerex-network-websocket",
+    "keywords": [
+      "BinerEx.network.websocket",
+      "websocket",
+      "Networking",
+      "شبکه",
+      "websocket is a registered networking feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «websocket» در بخش شبکه ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "content_types — Networking",
+    "title_fa": "content_types — شبکه",
+    "description": "content types is a registered networking feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «content types» در بخش شبکه ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-network-content-types",
+    "href_fa": "modules.html#mod-binerex-network-content-types",
+    "keywords": [
+      "BinerEx.network.content_types",
+      "content_types",
+      "Networking",
+      "شبکه",
+      "content types is a registered networking feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «content types» در بخش شبکه ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "proxy — Networking",
+    "title_fa": "proxy — شبکه",
+    "description": "proxy is a registered networking feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «proxy» در بخش شبکه ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-network-proxy",
+    "href_fa": "modules.html#mod-binerex-network-proxy",
+    "keywords": [
+      "BinerEx.network.proxy",
+      "proxy",
+      "Networking",
+      "شبکه",
+      "proxy is a registered networking feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «proxy» در بخش شبکه ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "response — Networking",
+    "title_fa": "response — شبکه",
+    "description": "response is a registered networking feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «response» در بخش شبکه ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-network-response",
+    "href_fa": "modules.html#mod-binerex-network-response",
+    "keywords": [
+      "BinerEx.network.response",
+      "response",
+      "Networking",
+      "شبکه",
+      "response is a registered networking feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «response» در بخش شبکه ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "benchmarks — Developer tools",
+    "title_fa": "benchmarks — ابزارهای توسعه",
+    "description": "benchmarks is a registered developer tools feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «benchmarks» در بخش ابزارهای توسعه ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-devtools-benchmarks",
+    "href_fa": "modules.html#mod-binerex-devtools-benchmarks",
+    "keywords": [
+      "BinerEx.devtools.benchmarks",
+      "benchmarks",
+      "Developer tools",
+      "ابزارهای توسعه",
+      "benchmarks is a registered developer tools feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «benchmarks» در بخش ابزارهای توسعه ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "profiling — Developer tools",
+    "title_fa": "profiling — ابزارهای توسعه",
+    "description": "profiling is a registered developer tools feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «profiling» در بخش ابزارهای توسعه ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-devtools-profiling",
+    "href_fa": "modules.html#mod-binerex-devtools-profiling",
+    "keywords": [
+      "BinerEx.devtools.profiling",
+      "profiling",
+      "Developer tools",
+      "ابزارهای توسعه",
+      "profiling is a registered developer tools feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «profiling» در بخش ابزارهای توسعه ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "testing — Developer tools",
+    "title_fa": "testing — ابزارهای توسعه",
+    "description": "testing is a registered developer tools feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «testing» در بخش ابزارهای توسعه ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-devtools-testing",
+    "href_fa": "modules.html#mod-binerex-devtools-testing",
+    "keywords": [
+      "BinerEx.devtools.testing",
+      "testing",
+      "Developer tools",
+      "ابزارهای توسعه",
+      "testing is a registered developer tools feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «testing» در بخش ابزارهای توسعه ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "fixtures — Developer tools",
+    "title_fa": "fixtures — ابزارهای توسعه",
+    "description": "fixtures is a registered developer tools feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «fixtures» در بخش ابزارهای توسعه ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-devtools-fixtures",
+    "href_fa": "modules.html#mod-binerex-devtools-fixtures",
+    "keywords": [
+      "BinerEx.devtools.fixtures",
+      "fixtures",
+      "Developer tools",
+      "ابزارهای توسعه",
+      "fixtures is a registered developer tools feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «fixtures» در بخش ابزارهای توسعه ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "plugins — Developer tools",
+    "title_fa": "plugins — ابزارهای توسعه",
+    "description": "plugins is a registered developer tools feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «plugins» در بخش ابزارهای توسعه ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-devtools-plugins",
+    "href_fa": "modules.html#mod-binerex-devtools-plugins",
+    "keywords": [
+      "BinerEx.devtools.plugins",
+      "plugins",
+      "Developer tools",
+      "ابزارهای توسعه",
+      "plugins is a registered developer tools feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «plugins» در بخش ابزارهای توسعه ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "introspection — Developer tools",
+    "title_fa": "introspection — ابزارهای توسعه",
+    "description": "introspection is a registered developer tools feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «introspection» در بخش ابزارهای توسعه ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-devtools-introspection",
+    "href_fa": "modules.html#mod-binerex-devtools-introspection",
+    "keywords": [
+      "BinerEx.devtools.introspection",
+      "introspection",
+      "Developer tools",
+      "ابزارهای توسعه",
+      "introspection is a registered developer tools feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «introspection» در بخش ابزارهای توسعه ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "typing — Developer tools",
+    "title_fa": "typing — ابزارهای توسعه",
+    "description": "typing is a registered developer tools feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «typing» در بخش ابزارهای توسعه ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-devtools-typing",
+    "href_fa": "modules.html#mod-binerex-devtools-typing",
+    "keywords": [
+      "BinerEx.devtools.typing",
+      "typing",
+      "Developer tools",
+      "ابزارهای توسعه",
+      "typing is a registered developer tools feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «typing» در بخش ابزارهای توسعه ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "metadata — Developer tools",
+    "title_fa": "metadata — ابزارهای توسعه",
+    "description": "metadata is a registered developer tools feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «metadata» در بخش ابزارهای توسعه ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-devtools-metadata",
+    "href_fa": "modules.html#mod-binerex-devtools-metadata",
+    "keywords": [
+      "BinerEx.devtools.metadata",
+      "metadata",
+      "Developer tools",
+      "ابزارهای توسعه",
+      "metadata is a registered developer tools feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «metadata» در بخش ابزارهای توسعه ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "packaging — Developer tools",
+    "title_fa": "packaging — ابزارهای توسعه",
+    "description": "packaging is a registered developer tools feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «packaging» در بخش ابزارهای توسعه ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-devtools-packaging",
+    "href_fa": "modules.html#mod-binerex-devtools-packaging",
+    "keywords": [
+      "BinerEx.devtools.packaging",
+      "packaging",
+      "Developer tools",
+      "ابزارهای توسعه",
+      "packaging is a registered developer tools feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «packaging» در بخش ابزارهای توسعه ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "versioning — Developer tools",
+    "title_fa": "versioning — ابزارهای توسعه",
+    "description": "versioning is a registered developer tools feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «versioning» در بخش ابزارهای توسعه ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-devtools-versioning",
+    "href_fa": "modules.html#mod-binerex-devtools-versioning",
+    "keywords": [
+      "BinerEx.devtools.versioning",
+      "versioning",
+      "Developer tools",
+      "ابزارهای توسعه",
+      "versioning is a registered developer tools feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «versioning» در بخش ابزارهای توسعه ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "logging — Developer tools",
+    "title_fa": "logging — ابزارهای توسعه",
+    "description": "logging is a registered developer tools feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «logging» در بخش ابزارهای توسعه ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-devtools-logging",
+    "href_fa": "modules.html#mod-binerex-devtools-logging",
+    "keywords": [
+      "BinerEx.devtools.logging",
+      "logging",
+      "Developer tools",
+      "ابزارهای توسعه",
+      "logging is a registered developer tools feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «logging» در بخش ابزارهای توسعه ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "tracing — Developer tools",
+    "title_fa": "tracing — ابزارهای توسعه",
+    "description": "tracing is a registered developer tools feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «tracing» در بخش ابزارهای توسعه ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-devtools-tracing",
+    "href_fa": "modules.html#mod-binerex-devtools-tracing",
+    "keywords": [
+      "BinerEx.devtools.tracing",
+      "tracing",
+      "Developer tools",
+      "ابزارهای توسعه",
+      "tracing is a registered developer tools feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «tracing» در بخش ابزارهای توسعه ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "diagnostics — Developer tools",
+    "title_fa": "diagnostics — ابزارهای توسعه",
+    "description": "diagnostics is a registered developer tools feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «diagnostics» در بخش ابزارهای توسعه ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-devtools-diagnostics",
+    "href_fa": "modules.html#mod-binerex-devtools-diagnostics",
+    "keywords": [
+      "BinerEx.devtools.diagnostics",
+      "diagnostics",
+      "Developer tools",
+      "ابزارهای توسعه",
+      "diagnostics is a registered developer tools feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «diagnostics» در بخش ابزارهای توسعه ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "environment — Developer tools",
+    "title_fa": "environment — ابزارهای توسعه",
+    "description": "environment is a registered developer tools feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «environment» در بخش ابزارهای توسعه ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-devtools-environment",
+    "href_fa": "modules.html#mod-binerex-devtools-environment",
+    "keywords": [
+      "BinerEx.devtools.environment",
+      "environment",
+      "Developer tools",
+      "ابزارهای توسعه",
+      "environment is a registered developer tools feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «environment» در بخش ابزارهای توسعه ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "subprocess — Developer tools",
+    "title_fa": "subprocess — ابزارهای توسعه",
+    "description": "subprocess is a registered developer tools feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «subprocess» در بخش ابزارهای توسعه ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-devtools-subprocess",
+    "href_fa": "modules.html#mod-binerex-devtools-subprocess",
+    "keywords": [
+      "BinerEx.devtools.subprocess",
+      "subprocess",
+      "Developer tools",
+      "ابزارهای توسعه",
+      "subprocess is a registered developer tools feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «subprocess» در بخش ابزارهای توسعه ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "paths — Developer tools",
+    "title_fa": "paths — ابزارهای توسعه",
+    "description": "paths is a registered developer tools feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «paths» در بخش ابزارهای توسعه ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-devtools-paths",
+    "href_fa": "modules.html#mod-binerex-devtools-paths",
+    "keywords": [
+      "BinerEx.devtools.paths",
+      "paths",
+      "Developer tools",
+      "ابزارهای توسعه",
+      "paths is a registered developer tools feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «paths» در بخش ابزارهای توسعه ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "project — Developer tools",
+    "title_fa": "project — ابزارهای توسعه",
+    "description": "project is a registered developer tools feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «project» در بخش ابزارهای توسعه ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-devtools-project",
+    "href_fa": "modules.html#mod-binerex-devtools-project",
+    "keywords": [
+      "BinerEx.devtools.project",
+      "project",
+      "Developer tools",
+      "ابزارهای توسعه",
+      "project is a registered developer tools feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «project» در بخش ابزارهای توسعه ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "cli — Developer tools",
+    "title_fa": "cli — ابزارهای توسعه",
+    "description": "cli is a registered developer tools feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «cli» در بخش ابزارهای توسعه ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-devtools-cli",
+    "href_fa": "modules.html#mod-binerex-devtools-cli",
+    "keywords": [
+      "BinerEx.devtools.cli",
+      "cli",
+      "Developer tools",
+      "ابزارهای توسعه",
+      "cli is a registered developer tools feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «cli» در بخش ابزارهای توسعه ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "docs — Developer tools",
+    "title_fa": "docs — ابزارهای توسعه",
+    "description": "docs is a registered developer tools feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «docs» در بخش ابزارهای توسعه ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-devtools-docs",
+    "href_fa": "modules.html#mod-binerex-devtools-docs",
+    "keywords": [
+      "BinerEx.devtools.docs",
+      "docs",
+      "Developer tools",
+      "ابزارهای توسعه",
+      "docs is a registered developer tools feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «docs» در بخش ابزارهای توسعه ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  },
+  {
+    "kind": "module",
+    "title": "scaffold — Developer tools",
+    "title_fa": "scaffold — ابزارهای توسعه",
+    "description": "scaffold is a registered developer tools feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+    "description_fa": "ماژول «scaffold» در بخش ابزارهای توسعه ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید.",
+    "href": "modules.html#mod-binerex-devtools-scaffold",
+    "href_fa": "modules.html#mod-binerex-devtools-scaffold",
+    "keywords": [
+      "BinerEx.devtools.scaffold",
+      "scaffold",
+      "Developer tools",
+      "ابزارهای توسعه",
+      "scaffold is a registered developer tools feature area. Open the catalogue entry for its scope, describe() metadata and implementation source.",
+      "ماژول «scaffold» در بخش ابزارهای توسعه ثبت شده است. برای توضیح حوزه، خروجی describe و کد منبع آن، ورودی کاتالوگ را باز کنید."
+    ]
+  }
+]

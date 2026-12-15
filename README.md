@@ -13,7 +13,7 @@
 [![Modules](https://img.shields.io/badge/modules-200-0EA5E9?style=for-the-badge)](https://github.com/hirad990/BinerEx)
 [![Tests](https://img.shields.io/github/actions/workflow/status/hirad990/BinerEx/test.yml?branch=master&style=for-the-badge&logo=github-actions&label=tests)](https://github.com/hirad990/BinerEx/actions)
 
-[Documentation website](https://hirad990.github.io/BinerEx/) · [Quick start](#quick-start) · [Web development](#web-development) · [Mathematics](#mathematics) · [Module catalogue](#module-catalogue)
+[Documentation website](https://hirad990.github.io/BinerEx/) · [Try BinerEx online](https://hirad990.github.io/BinerEx/playground.html) · [AI-friendly guide](https://hirad990.github.io/BinerEx/ai-guide.html) · [مستندات فارسی](https://hirad990.github.io/BinerEx/fa/index.html) · [Quick start](#quick-start) · [Web development](#web-development) · [Mathematics](#mathematics) · [Module catalogue](#module-catalogue)
 
 </div>
 

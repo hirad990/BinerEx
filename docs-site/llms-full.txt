@@ -1,69 +1,253 @@
-BINEREX 2.0.0 — FULL TEXT GUIDE
-================================
+BINEREX 2.0.0 — FULL TEXT REFERENCE
+===================================
 
-IDENTITY
-BinerEx is a modular Python development package. The PyPI distribution is named "binerex"; the Python import package is "BinerEx". Version: 2.0.0. Minimum Python version: 3.10. The pyproject declares no mandatory runtime dependencies.
-
-INSTALLATION
-python -m pip install --upgrade binerex
-
-IMPORT AND VERIFY
-import BinerEx
-print(BinerEx.__version__)
-from BinerEx.module_registry import list_modules, load_module, verify_modules
-print(len(list_modules()))  # 200
-print(verify_modules())
+IDENTITY AND INSTALLATION
+Project: BinerEx
+Version: 2.0.0
+PyPI distribution: binerex
+Python import package: BinerEx (case-sensitive)
+Minimum Python: 3.10
+Mandatory runtime dependencies: none declared in pyproject.toml.
+Install: python -m pip install --upgrade binerex
 
 MODULE COUNTS
-50 BinerEx.web.frontend modules.
-50 BinerEx.web.backend modules.
-30 BinerEx.math modules.
-20 BinerEx.data modules.
-15 BinerEx.security modules.
-15 BinerEx.network modules.
-20 BinerEx.devtools modules.
-Total: 200 registered feature modules.
+200 registered feature modules in BinerEx.module_registry.MODULES.
+50 web frontend modules, 50 web backend modules, 30 mathematics modules, 20 data modules, 15 security modules, 15 networking modules, and 20 developer-tool modules.
 
-SHARED FEATURE CONTRACT
-Each registered module exposes describe(), normalize(value), validate(value), and build(value=None, **options). describe returns category/module/qualified_name. normalize and validate use category-level behavior. build provides lightweight category- and module-specific construction. These common methods do not imply that every module has a complete specialist implementation. Some modules have dedicated functions and classes; refer to the HTML documentation and source code for the precise contract.
+SHARED REGISTERED-MODULE API
+Each registered feature module exposes describe(), normalize(value), validate(value), and build(value=None, **options). describe() returns a dictionary with category, module, and qualified_name. normalize() and validate() use category-level behavior. build() creates a lightweight category- and module-aware result. This shared interface does not mean every module implements a full framework subsystem or a large domain-specific API. Inspect the module source before asserting specialized behavior.
 
-CORE API
+REGISTERED MODULE PATHS AND SCOPE
+BinerEx.web.frontend.accessibility — registered web/frontend module for accessibility; consult the source file for exact specialized behavior.
+BinerEx.web.frontend.animations — registered web/frontend module for animations; consult the source file for exact specialized behavior.
+BinerEx.web.frontend.assets — registered web/frontend module for assets; consult the source file for exact specialized behavior.
+BinerEx.web.frontend.attributes — registered web/frontend module for attributes; consult the source file for exact specialized behavior.
+BinerEx.web.frontend.breakpoints — registered web/frontend module for breakpoints; consult the source file for exact specialized behavior.
+BinerEx.web.frontend.bundler — registered web/frontend module for bundler; consult the source file for exact specialized behavior.
+BinerEx.web.frontend.cache — registered web/frontend module for cache; consult the source file for exact specialized behavior.
+BinerEx.web.frontend.charts — registered web/frontend module for charts; consult the source file for exact specialized behavior.
+BinerEx.web.frontend.colors — registered web/frontend module for colors; consult the source file for exact specialized behavior.
+BinerEx.web.frontend.components — registered web/frontend module for components; consult the source file for exact specialized behavior.
+BinerEx.web.frontend.cookies — registered web/frontend module for cookies; consult the source file for exact specialized behavior.
+BinerEx.web.frontend.css — registered web/frontend module for css; consult the source file for exact specialized behavior.
+BinerEx.web.frontend.csp — registered web/frontend module for csp; consult the source file for exact specialized behavior.
+BinerEx.web.frontend.data — registered web/frontend module for data; consult the source file for exact specialized behavior.
+BinerEx.web.frontend.dialogs — registered web/frontend module for dialogs; consult the source file for exact specialized behavior.
+BinerEx.web.frontend.dom — registered web/frontend module for dom; consult the source file for exact specialized behavior.
+BinerEx.web.frontend.events — registered web/frontend module for events; consult the source file for exact specialized behavior.
+BinerEx.web.frontend.forms — registered web/frontend module for forms; consult the source file for exact specialized behavior.
+BinerEx.web.frontend.html — registered web/frontend module for html; consult the source file for exact specialized behavior.
+BinerEx.web.frontend.icons — registered web/frontend module for icons; consult the source file for exact specialized behavior.
+BinerEx.web.frontend.images — registered web/frontend module for images; consult the source file for exact specialized behavior.
+BinerEx.web.frontend.inputs — registered web/frontend module for inputs; consult the source file for exact specialized behavior.
+BinerEx.web.frontend.layouts — registered web/frontend module for layouts; consult the source file for exact specialized behavior.
+BinerEx.web.frontend.links — registered web/frontend module for links; consult the source file for exact specialized behavior.
+BinerEx.web.frontend.localization — registered web/frontend module for localization; consult the source file for exact specialized behavior.
+BinerEx.web.frontend.markdown — registered web/frontend module for markdown; consult the source file for exact specialized behavior.
+BinerEx.web.frontend.manifest — registered web/frontend module for manifest; consult the source file for exact specialized behavior.
+BinerEx.web.frontend.metadata — registered web/frontend module for metadata; consult the source file for exact specialized behavior.
+BinerEx.web.frontend.navigation — registered web/frontend module for navigation; consult the source file for exact specialized behavior.
+BinerEx.web.frontend.notifications — registered web/frontend module for notifications; consult the source file for exact specialized behavior.
+BinerEx.web.frontend.pagination — registered web/frontend module for pagination; consult the source file for exact specialized behavior.
+BinerEx.web.frontend.performance — registered web/frontend module for performance; consult the source file for exact specialized behavior.
+BinerEx.web.frontend.prefetch — registered web/frontend module for prefetch; consult the source file for exact specialized behavior.
+BinerEx.web.frontend.responsive — registered web/frontend module for responsive; consult the source file for exact specialized behavior.
+BinerEx.web.frontend.routing — registered web/frontend module for routing; consult the source file for exact specialized behavior.
+BinerEx.web.frontend.seo — registered web/frontend module for seo; consult the source file for exact specialized behavior.
+BinerEx.web.frontend.snippets — registered web/frontend module for snippets; consult the source file for exact specialized behavior.
+BinerEx.web.frontend.spa — registered web/frontend module for spa; consult the source file for exact specialized behavior.
+BinerEx.web.frontend.state — registered web/frontend module for state; consult the source file for exact specialized behavior.
+BinerEx.web.frontend.storage — registered web/frontend module for storage; consult the source file for exact specialized behavior.
+BinerEx.web.frontend.styles — registered web/frontend module for styles; consult the source file for exact specialized behavior.
+BinerEx.web.frontend.svg — registered web/frontend module for svg; consult the source file for exact specialized behavior.
+BinerEx.web.frontend.tables — registered web/frontend module for tables; consult the source file for exact specialized behavior.
+BinerEx.web.frontend.templates — registered web/frontend module for templates; consult the source file for exact specialized behavior.
+BinerEx.web.frontend.themes — registered web/frontend module for themes; consult the source file for exact specialized behavior.
+BinerEx.web.frontend.typography — registered web/frontend module for typography; consult the source file for exact specialized behavior.
+BinerEx.web.frontend.urls — registered web/frontend module for urls; consult the source file for exact specialized behavior.
+BinerEx.web.frontend.validation — registered web/frontend module for validation; consult the source file for exact specialized behavior.
+BinerEx.web.frontend.versioning — registered web/frontend module for versioning; consult the source file for exact specialized behavior.
+BinerEx.web.frontend.widgets — registered web/frontend module for widgets; consult the source file for exact specialized behavior.
+BinerEx.web.backend.api — registered web/backend module for api; consult the source file for exact specialized behavior.
+BinerEx.web.backend.app — registered web/backend module for app; consult the source file for exact specialized behavior.
+BinerEx.web.backend.auth — registered web/backend module for auth; consult the source file for exact specialized behavior.
+BinerEx.web.backend.cache — registered web/backend module for cache; consult the source file for exact specialized behavior.
+BinerEx.web.backend.configuration — registered web/backend module for configuration; consult the source file for exact specialized behavior.
+BinerEx.web.backend.cors — registered web/backend module for cors; consult the source file for exact specialized behavior.
+BinerEx.web.backend.csrf — registered web/backend module for csrf; consult the source file for exact specialized behavior.
+BinerEx.web.backend.database — registered web/backend module for database; consult the source file for exact specialized behavior.
+BinerEx.web.backend.dependencies — registered web/backend module for dependencies; consult the source file for exact specialized behavior.
+BinerEx.web.backend.email — registered web/backend module for email; consult the source file for exact specialized behavior.
+BinerEx.web.backend.endpoints — registered web/backend module for endpoints; consult the source file for exact specialized behavior.
+BinerEx.web.backend.errors — registered web/backend module for errors; consult the source file for exact specialized behavior.
+BinerEx.web.backend.events — registered web/backend module for events; consult the source file for exact specialized behavior.
+BinerEx.web.backend.files — registered web/backend module for files; consult the source file for exact specialized behavior.
+BinerEx.web.backend.filters — registered web/backend module for filters; consult the source file for exact specialized behavior.
+BinerEx.web.backend.health — registered web/backend module for health; consult the source file for exact specialized behavior.
+BinerEx.web.backend.headers — registered web/backend module for headers; consult the source file for exact specialized behavior.
+BinerEx.web.backend.http — registered web/backend module for http; consult the source file for exact specialized behavior.
+BinerEx.web.backend.i18n — registered web/backend module for i18n; consult the source file for exact specialized behavior.
+BinerEx.web.backend.jobs — registered web/backend module for jobs; consult the source file for exact specialized behavior.
+BinerEx.web.backend.jsonrpc — registered web/backend module for jsonrpc; consult the source file for exact specialized behavior.
+BinerEx.web.backend.logging — registered web/backend module for logging; consult the source file for exact specialized behavior.
+BinerEx.web.backend.middleware — registered web/backend module for middleware; consult the source file for exact specialized behavior.
+BinerEx.web.backend.migrations — registered web/backend module for migrations; consult the source file for exact specialized behavior.
+BinerEx.web.backend.models — registered web/backend module for models; consult the source file for exact specialized behavior.
+BinerEx.web.backend.monitoring — registered web/backend module for monitoring; consult the source file for exact specialized behavior.
+BinerEx.web.backend.pagination — registered web/backend module for pagination; consult the source file for exact specialized behavior.
+BinerEx.web.backend.permissions — registered web/backend module for permissions; consult the source file for exact specialized behavior.
+BinerEx.web.backend.rate_limit — registered web/backend module for rate limit; consult the source file for exact specialized behavior.
+BinerEx.web.backend.requests — registered web/backend module for requests; consult the source file for exact specialized behavior.
+BinerEx.web.backend.responses — registered web/backend module for responses; consult the source file for exact specialized behavior.
+BinerEx.web.backend.routing — registered web/backend module for routing; consult the source file for exact specialized behavior.
+BinerEx.web.backend.schemas — registered web/backend module for schemas; consult the source file for exact specialized behavior.
+BinerEx.web.backend.serializers — registered web/backend module for serializers; consult the source file for exact specialized behavior.
+BinerEx.web.backend.sessions — registered web/backend module for sessions; consult the source file for exact specialized behavior.
+BinerEx.web.backend.settings — registered web/backend module for settings; consult the source file for exact specialized behavior.
+BinerEx.web.backend.signals — registered web/backend module for signals; consult the source file for exact specialized behavior.
+BinerEx.web.backend.sockets — registered web/backend module for sockets; consult the source file for exact specialized behavior.
+BinerEx.web.backend.staticfiles — registered web/backend module for staticfiles; consult the source file for exact specialized behavior.
+BinerEx.web.backend.storage — registered web/backend module for storage; consult the source file for exact specialized behavior.
+BinerEx.web.backend.tasks — registered web/backend module for tasks; consult the source file for exact specialized behavior.
+BinerEx.web.backend.templates — registered web/backend module for templates; consult the source file for exact specialized behavior.
+BinerEx.web.backend.transactions — registered web/backend module for transactions; consult the source file for exact specialized behavior.
+BinerEx.web.backend.uploads — registered web/backend module for uploads; consult the source file for exact specialized behavior.
+BinerEx.web.backend.urls — registered web/backend module for urls; consult the source file for exact specialized behavior.
+BinerEx.web.backend.users — registered web/backend module for users; consult the source file for exact specialized behavior.
+BinerEx.web.backend.validation — registered web/backend module for validation; consult the source file for exact specialized behavior.
+BinerEx.web.backend.webhooks — registered web/backend module for webhooks; consult the source file for exact specialized behavior.
+BinerEx.web.backend.websocket — registered web/backend module for websocket; consult the source file for exact specialized behavior.
+BinerEx.web.backend.workers — registered web/backend module for workers; consult the source file for exact specialized behavior.
+BinerEx.math.arithmetic — registered math module for arithmetic; consult the source file for exact specialized behavior.
+BinerEx.math.algebra — registered math module for algebra; consult the source file for exact specialized behavior.
+BinerEx.math.calculus — registered math module for calculus; consult the source file for exact specialized behavior.
+BinerEx.math.combinatorics — registered math module for combinatorics; consult the source file for exact specialized behavior.
+BinerEx.math.complex — registered math module for complex; consult the source file for exact specialized behavior.
+BinerEx.math.constants — registered math module for constants; consult the source file for exact specialized behavior.
+BinerEx.math.differentiation — registered math module for differentiation; consult the source file for exact specialized behavior.
+BinerEx.math.distributions — registered math module for distributions; consult the source file for exact specialized behavior.
+BinerEx.math.equations — registered math module for equations; consult the source file for exact specialized behavior.
+BinerEx.math.finance — registered math module for finance; consult the source file for exact specialized behavior.
+BinerEx.math.fractions — registered math module for fractions; consult the source file for exact specialized behavior.
+BinerEx.math.geometry — registered math module for geometry; consult the source file for exact specialized behavior.
+BinerEx.math.integration — registered math module for integration; consult the source file for exact specialized behavior.
+BinerEx.math.interpolation — registered math module for interpolation; consult the source file for exact specialized behavior.
+BinerEx.math.linear_algebra — registered math module for linear algebra; consult the source file for exact specialized behavior.
+BinerEx.math.matrix — registered math module for matrix; consult the source file for exact specialized behavior.
+BinerEx.math.number_theory — registered math module for number theory; consult the source file for exact specialized behavior.
+BinerEx.math.numerical — registered math module for numerical; consult the source file for exact specialized behavior.
+BinerEx.math.optimization — registered math module for optimization; consult the source file for exact specialized behavior.
+BinerEx.math.probability — registered math module for probability; consult the source file for exact specialized behavior.
+BinerEx.math.random — registered math module for random; consult the source file for exact specialized behavior.
+BinerEx.math.regression — registered math module for regression; consult the source file for exact specialized behavior.
+BinerEx.math.sequences — registered math module for sequences; consult the source file for exact specialized behavior.
+BinerEx.math.sets — registered math module for sets; consult the source file for exact specialized behavior.
+BinerEx.math.statistics — registered math module for statistics; consult the source file for exact specialized behavior.
+BinerEx.math.trigonometry — registered math module for trigonometry; consult the source file for exact specialized behavior.
+BinerEx.math.units — registered math module for units; consult the source file for exact specialized behavior.
+BinerEx.math.vectors — registered math module for vectors; consult the source file for exact specialized behavior.
+BinerEx.math.transforms — registered math module for transforms; consult the source file for exact specialized behavior.
+BinerEx.math.analysis — registered math module for analysis; consult the source file for exact specialized behavior.
+BinerEx.data.json — registered data module for json; consult the source file for exact specialized behavior.
+BinerEx.data.csv — registered data module for csv; consult the source file for exact specialized behavior.
+BinerEx.data.xml — registered data module for xml; consult the source file for exact specialized behavior.
+BinerEx.data.toml — registered data module for toml; consult the source file for exact specialized behavior.
+BinerEx.data.serialization — registered data module for serialization; consult the source file for exact specialized behavior.
+BinerEx.data.schema — registered data module for schema; consult the source file for exact specialized behavior.
+BinerEx.data.table — registered data module for table; consult the source file for exact specialized behavior.
+BinerEx.data.dataframe — registered data module for dataframe; consult the source file for exact specialized behavior.
+BinerEx.data.query — registered data module for query; consult the source file for exact specialized behavior.
+BinerEx.data.pipeline — registered data module for pipeline; consult the source file for exact specialized behavior.
+BinerEx.data.transform — registered data module for transform; consult the source file for exact specialized behavior.
+BinerEx.data.merge — registered data module for merge; consult the source file for exact specialized behavior.
+BinerEx.data.diff — registered data module for diff; consult the source file for exact specialized behavior.
+BinerEx.data.tree — registered data module for tree; consult the source file for exact specialized behavior.
+BinerEx.data.graph — registered data module for graph; consult the source file for exact specialized behavior.
+BinerEx.data.cache — registered data module for cache; consult the source file for exact specialized behavior.
+BinerEx.data.compression — registered data module for compression; consult the source file for exact specialized behavior.
+BinerEx.data.encoding — registered data module for encoding; consult the source file for exact specialized behavior.
+BinerEx.data.decoding — registered data module for decoding; consult the source file for exact specialized behavior.
+BinerEx.data.validation — registered data module for validation; consult the source file for exact specialized behavior.
+BinerEx.security.audit — registered security module for audit; consult the source file for exact specialized behavior.
+BinerEx.security.certificates — registered security module for certificates; consult the source file for exact specialized behavior.
+BinerEx.security.encryption — registered security module for encryption; consult the source file for exact specialized behavior.
+BinerEx.security.hashing — registered security module for hashing; consult the source file for exact specialized behavior.
+BinerEx.security.headers — registered security module for headers; consult the source file for exact specialized behavior.
+BinerEx.security.hmac — registered security module for hmac; consult the source file for exact specialized behavior.
+BinerEx.security.passwords — registered security module for passwords; consult the source file for exact specialized behavior.
+BinerEx.security.permissions — registered security module for permissions; consult the source file for exact specialized behavior.
+BinerEx.security.policies — registered security module for policies; consult the source file for exact specialized behavior.
+BinerEx.security.redaction — registered security module for redaction; consult the source file for exact specialized behavior.
+BinerEx.security.sanitization — registered security module for sanitization; consult the source file for exact specialized behavior.
+BinerEx.security.secrets — registered security module for secrets; consult the source file for exact specialized behavior.
+BinerEx.security.signing — registered security module for signing; consult the source file for exact specialized behavior.
+BinerEx.security.tokens — registered security module for tokens; consult the source file for exact specialized behavior.
+BinerEx.security.validation — registered security module for validation; consult the source file for exact specialized behavior.
+BinerEx.network.client — registered network module for client; consult the source file for exact specialized behavior.
+BinerEx.network.cookies — registered network module for cookies; consult the source file for exact specialized behavior.
+BinerEx.network.dns — registered network module for dns; consult the source file for exact specialized behavior.
+BinerEx.network.headers — registered network module for headers; consult the source file for exact specialized behavior.
+BinerEx.network.http — registered network module for http; consult the source file for exact specialized behavior.
+BinerEx.network.ip — registered network module for ip; consult the source file for exact specialized behavior.
+BinerEx.network.multipart — registered network module for multipart; consult the source file for exact specialized behavior.
+BinerEx.network.retry — registered network module for retry; consult the source file for exact specialized behavior.
+BinerEx.network.backoff — registered network module for backoff; consult the source file for exact specialized behavior.
+BinerEx.network.sockets — registered network module for sockets; consult the source file for exact specialized behavior.
+BinerEx.network.url — registered network module for url; consult the source file for exact specialized behavior.
+BinerEx.network.websocket — registered network module for websocket; consult the source file for exact specialized behavior.
+BinerEx.network.content_types — registered network module for content types; consult the source file for exact specialized behavior.
+BinerEx.network.proxy — registered network module for proxy; consult the source file for exact specialized behavior.
+BinerEx.network.response — registered network module for response; consult the source file for exact specialized behavior.
+BinerEx.devtools.benchmarks — registered devtools module for benchmarks; consult the source file for exact specialized behavior.
+BinerEx.devtools.profiling — registered devtools module for profiling; consult the source file for exact specialized behavior.
+BinerEx.devtools.testing — registered devtools module for testing; consult the source file for exact specialized behavior.
+BinerEx.devtools.fixtures — registered devtools module for fixtures; consult the source file for exact specialized behavior.
+BinerEx.devtools.plugins — registered devtools module for plugins; consult the source file for exact specialized behavior.
+BinerEx.devtools.introspection — registered devtools module for introspection; consult the source file for exact specialized behavior.
+BinerEx.devtools.typing — registered devtools module for typing; consult the source file for exact specialized behavior.
+BinerEx.devtools.metadata — registered devtools module for metadata; consult the source file for exact specialized behavior.
+BinerEx.devtools.packaging — registered devtools module for packaging; consult the source file for exact specialized behavior.
+BinerEx.devtools.versioning — registered devtools module for versioning; consult the source file for exact specialized behavior.
+BinerEx.devtools.logging — registered devtools module for logging; consult the source file for exact specialized behavior.
+BinerEx.devtools.tracing — registered devtools module for tracing; consult the source file for exact specialized behavior.
+BinerEx.devtools.diagnostics — registered devtools module for diagnostics; consult the source file for exact specialized behavior.
+BinerEx.devtools.environment — registered devtools module for environment; consult the source file for exact specialized behavior.
+BinerEx.devtools.subprocess — registered devtools module for subprocess; consult the source file for exact specialized behavior.
+BinerEx.devtools.paths — registered devtools module for paths; consult the source file for exact specialized behavior.
+BinerEx.devtools.project — registered devtools module for project; consult the source file for exact specialized behavior.
+BinerEx.devtools.cli — registered devtools module for cli; consult the source file for exact specialized behavior.
+BinerEx.devtools.docs — registered devtools module for docs; consult the source file for exact specialized behavior.
+BinerEx.devtools.scaffold — registered devtools module for scaffold; consult the source file for exact specialized behavior.
+
+CORE PACKAGE
 Top-level helpers include parse, foreach, do_while, do_while_val, map_, filter_, reduce_, find_, some_, every_, includes, keys, values, entries, assign, typeof, is_nullish, coalesce, ternary, range_, and ClassMaker.
-BinerEx.text offers Unicode-aware normalization, word operations, case conversion, slugify, accent removal, masking, ANSI stripping and wrapping.
-BinerEx.collections offers chunk, flatten, unique, group_by, partition, pluck, compact, frequencies, pick, omit, deep_merge, first and last.
-BinerEx.validators offers email, URL, IP, UUID, JSON, slug, hex-color and port validation plus a basic local password-strength estimate.
-BinerEx.crypto offers SHA-256/SHA-512, file SHA-256, secure tokens, random strings, constant-time comparison and salted scrypt password hash/verify.
+BinerEx.text includes Unicode-aware whitespace normalization, word extraction and counting, truncation, snake/camel/Pascal/kebab case conversion, slugify, accent removal, reverse words, palindrome detection, masking, ANSI stripping and wrapping.
+BinerEx.collections includes chunk, flatten, unique, group_by, partition, pluck, compact, frequencies, pick, omit, deep_merge, first and last.
+BinerEx.validators includes email, URL, IP, UUID, JSON, slug, hexadecimal color and port validation, plus a simple local password-strength estimate (not a breach check).
+BinerEx.crypto includes SHA-256/SHA-512, file hashing, cryptographically secure tokens and random strings, constant-time digest comparison, and salted scrypt password hash/verify.
 
-FRONTEND
-BinerEx.web.frontend.html: escape(value), element(tag, content="", attrs=None, **attributes), text_element(tag, value="", **attrs), document(title, body, lang="en", head=""). element content is raw markup; escape untrusted text first.
-BinerEx.web.frontend.css: declarations, rule, media_query, minify.
-BinerEx.web.frontend.forms: validate_required, validate_email, validate_length, form.
+FRONTEND SPECIALIZED APIs
+BinerEx.web.frontend.html: escape(value), element(tag, content='', attrs=None, **attributes), text_element(tag, value='', **attrs), document(title, body, lang='en', head=''). element content is intentionally raw markup; escape untrusted text.
+BinerEx.web.frontend.css: declarations(values), rule(selector, values), media_query(condition, css), minify(css).
+BinerEx.web.frontend.forms: validate_required(data, fields), validate_email(value), validate_length(value, minimum=0, maximum=None), form(fields, action='', method='post', submit='Submit').
 BinerEx.web.frontend.templates: render(source, context=None, strict=True), TemplateEngine.
-BinerEx.web.frontend.routing: normalize_path, match.
-Frontend catalogue: accessibility, animations, assets, attributes, breakpoints, bundler, cache, charts, colors, components, cookies, css, csp, data, dialogs, dom, events, forms, html, icons, images, inputs, layouts, links, localization, markdown, manifest, metadata, navigation, notifications, pagination, performance, prefetch, responsive, routing, seo, snippets, spa, state, storage, styles, svg, tables, templates, themes, typography, urls, validation, versioning, widgets.
+BinerEx.web.frontend.routing: normalize_path(path), match(pattern, path).
 
-BACKEND
-BinerEx.web.backend.app.Application supports route(method,path), get, post, put, delete, add_middleware, dispatch and WSGI __call__.
-Router supports named route parameters. Request.from_environ parses WSGI environment, headers, query string and body. Response has json, html and wsgi helpers.
-Selected helpers: auth.sign/verify for HMAC signed payloads (not JWT, not encryption); sessions.dumps/loads for HMAC-signed JSON dictionary content (not encryption); csrf.generate/verify; cors.headers; RateLimiter (in-memory, per process); database.connect and transaction (SQLite context managers).
-The WSGI application is a minimal foundation and is not a complete production web framework.
+BACKEND SPECIALIZED APIs
+Application is a minimal WSGI app with route/get/post/put/delete decorators, add_middleware, dispatch and WSGI __call__.
+Router supports HTTP methods and named path parameters. Request.from_environ parses WSGI environment, headers, query string and body. Response provides json(), html() and wsgi().
+Selected helpers: HMAC auth.sign/verify (not JWT, not encryption); HMAC-signed sessions.dumps/loads (not encrypted); CSRF generate/verify; CORS headers; in-memory per-process sliding-window RateLimiter; SQLite connect/transaction context managers.
+The included WSGI foundation is not a complete production framework. Use a maintained production server and add app-specific authentication, authorization, validation, error handling, logging, observability and deployment safeguards.
 
 MATHEMATICS
 Algebra: solve_linear, solve_quadratic, evaluate_polynomial.
 Calculus: derivative and second_derivative use finite differences; integrate uses midpoint rectangles.
-Integration: trapezoid and simpson (Simpson requires an even step count >= 2).
+Integration: trapezoid and simpson numerical approximations; Simpson requires an even step count >= 2.
 Matrix: transpose, multiply, identity, determinant (square matrix required; recursive expansion).
 Statistics: describe and percentile.
-The 30 registered math modules also include arithmetic, combinatorics, complex, constants, differentiation, distributions, equations, finance, fractions, geometry, interpolation, linear_algebra, number_theory, numerical, optimization, probability, random, regression, sequences, sets, trigonometry, units, vectors, transforms and analysis.
-
-DATA / SECURITY / NETWORKING / DEVELOPER TOOLS
-Data module names cover JSON, CSV, XML, TOML, serialization, schema, table, dataframe, query, pipeline, transform, merge, diff, tree, graph, cache, compression, encoding, decoding and validation.
-Security module names cover audit, certificates, encryption, hashing, headers, HMAC, passwords, permissions, policies, redaction, sanitization, secrets, signing, tokens and validation.
-Networking modules cover client, cookies, DNS, headers, HTTP, IP, multipart, retry, backoff, sockets, URL, WebSocket, content types, proxy and response.
-Developer tools modules cover benchmarks, profiling, testing, fixtures, plugins, introspection, typing, metadata, packaging, versioning, logging, tracing, diagnostics, environment, subprocess, paths, project, CLI, docs and scaffold.
 
 SECURITY NOTES
-HMAC signatures provide authenticity/integrity but not confidentiality. Keep high-entropy secrets outside source control and enforce application-specific expiry/rotation. A digest is not encryption. The legacy BinerEx.db.Database XOR storage is obfuscation, not encryption. BinerEx.system.run executes operating-system commands; only run commands the application intentionally trusts. CORS is not authorization. The memory-based rate limiter is not shared across worker processes. HTML element content may be raw markup. Use production-grade WSGI hosting and application-specific security controls.
+HMAC signatures provide authenticity/integrity, not confidentiality. Keep high-entropy secrets outside source control. A digest is not encryption. The legacy BinerEx.db.Database XOR format is obfuscation, not encryption. BinerEx.system.run executes operating-system commands; only run trusted commands. CORS is not authorization. The included rate limiter is process-local. Do not insert untrusted content as raw HTML.
 
 CLI
 binerex --version
@@ -73,7 +257,10 @@ binerex check
 binerex slugify "A Beautiful Project"
 
 OFFICIAL LINKS
-Documentation root: https://hirad990.github.io/BinerEx/
+English docs: https://hirad990.github.io/BinerEx/
+Persian docs: https://hirad990.github.io/BinerEx/fa/index.html
+AI guide: https://hirad990.github.io/BinerEx/ai-guide.html
+Try It: https://hirad990.github.io/BinerEx/playground.html
 Repository: https://github.com/hirad990/BinerEx
 PyPI: https://pypi.org/project/binerex/
 Issues: https://github.com/hirad990/BinerEx/issues

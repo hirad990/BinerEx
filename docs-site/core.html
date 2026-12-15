@@ -6,7 +6,7 @@
 <meta name="description" content="Reference for BinerEx top-level helpers, text, collections, validators, cryptographic utilities, lazy imports, and original 1.x API compatibility.">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <link rel="canonical" href="https://hirad990.github.io/BinerEx/core.html">
-<link rel="stylesheet" href="./assets/styles.css">
+<link rel="stylesheet" href="./assets/styles.css"><link rel="icon" type="image/png" href="./assets/favicon.png"><link rel="shortcut icon" href="./assets/favicon.png"><link rel="apple-touch-icon" href="./assets/favicon.png"><link rel="alternate" hreflang="en" href="https://hirad990.github.io/BinerEx/core.html"><link rel="alternate" hreflang="fa" href="https://hirad990.github.io/BinerEx/fa/core.html"><link rel="alternate" hreflang="x-default" href="https://hirad990.github.io/BinerEx/core.html"><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"><script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/highlight.min.js" defer></script>
 <meta name="theme-color" content="#090b14">
 <meta property="og:type" content="article"><meta property="og:site_name" content="BinerEx Documentation"><meta property="og:title" content="Core API Reference | BinerEx"><meta property="og:description" content="Reference for BinerEx top-level helpers, text, collections, validators, cryptographic utilities, lazy imports, and original 1.x API compatibility."><meta property="og:url" content="https://hirad990.github.io/BinerEx/core.html">
 <meta name="twitter:card" content="summary"><meta name="twitter:title" content="Core API Reference | BinerEx"><meta name="twitter:description" content="Reference for BinerEx top-level helpers, text, collections, validators, cryptographic utilities, lazy imports, and original 1.x API compatibility.">
@@ -14,13 +14,7 @@
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
-<header class="site-header">
-<a class="brand" href="./index.html"><span class="brand-mark">B</span><span>BinerEx <small>DOCUMENTATION</small></span></a>
-<button class="nav-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false">☰</button>
-<nav class="primary-nav" aria-label="Primary navigation">
-<a href="./getting-started.html">Get started</a><a href="./core.html">Core API</a><a href="./frontend.html">Frontend</a><a href="./backend.html">Backend</a><a href="./math.html">Mathematics</a><a href="./data-security-networking.html">Data & security</a><a href="./devtools.html">Dev tools</a><a href="./modules.html">All 200 modules</a>
-</nav>
-<a class="github-link" href="https://github.com/hirad990/BinerEx" target="_blank" rel="noopener">GitHub ↗</a></header>
+<header class="site-header"><a class="brand" href="./index.html"><span class="brand-mark">B</span><span>BinerEx <small>DOCUMENTATION</small></span></a><button class="nav-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false">☰</button><nav class="primary-nav" aria-label="Primary navigation"><a href="./getting-started.html">Get started</a><a href="./core.html">Core API</a><a href="./frontend.html">Frontend</a><a href="./backend.html">Backend</a><a href="./math.html">Mathematics</a><a href="./data-security-networking.html">Data & security</a><a href="./devtools.html">Dev tools</a><a href="./modules.html">Modules</a><a href="./playground.html">Try it</a><a href="./ai-guide.html">AI guide</a></nav><div class="header-actions"><button class="smart-search-trigger" id="smart-search-open" type="button" aria-label="Smart Search (Ctrl+K)"><i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i><span class="search-label">Smart Search</span><kbd>Ctrl K</kbd></button><button class="icon-button" id="theme-toggle" type="button" aria-label="Change theme"><i class="fa-solid fa-sun" aria-hidden="true"></i></button><a class="language-switch" href="./fa/core.html">فارسی</a><a class="github-link" href="https://github.com/hirad990/BinerEx" target="_blank" rel="noopener"><i class="fa-brands fa-github" aria-hidden="true"></i> GitHub</a></div></header>
 <div class="page-frame">
 <aside class="sidebar" aria-label="Documentation sections"><div class="side-label">DOCUMENTATION</div>
 <a href="./getting-started.html">Getting started</a><a href="./core.html">Core utilities</a><a href="./frontend.html">Web frontend</a><a href="./backend.html">Web backend</a><a href="./math.html">Mathematics</a><a href="./data-security-networking.html">Data, security & network</a><a href="./devtools.html">Developer tools</a><a href="./modules.html">Module reference</a>
@@ -45,7 +39,7 @@
 <tr><td><code>is_nullish</code> / <code>coalesce</code> / <code>ternary</code> / <code>range_</code></td><td>Null checks, first non-None value, conditional selection, and a list-returning range helper.</td></tr>
 <tr><td><code>ClassMaker(...)</code></td><td>Build a lightweight Python class from fields, methods, class methods, static methods, properties, and optional base classes.</td></tr>
 </tbody></table>
-<div class="code-card"><div class="code-head"><span>Python</span></div><pre><code>from BinerEx import foreach, map_, reduce_, ClassMaker
+<div class="code-card"><div class="code-head"><span>Python</span></div><pre><code class="language-python">from BinerEx import foreach, map_, reduce_, ClassMaker
 
 foreach(["a", "b"], lambda item, index: print(index, item))
 squares = map_([1, 2, 3], lambda n: n * n)
@@ -69,7 +63,7 @@ print(person.greet(), person.to_dict())'>Copy</button></div>
 </section>
 <section class="doc-section"><h2>Common utility modules</h2><h3><code>BinerEx.text</code></h3><p>Unicode-aware text helpers include <code>normalize_whitespace</code>, <code>words</code>, <code>word_count</code>, <code>truncate</code>, <code>snake_case</code>, <code>camel_case</code>, <code>pascal_case</code>, <code>kebab_case</code>, <code>slugify</code>, <code>remove_accents</code>, <code>reverse_words</code>, <code>is_palindrome</code>, <code>mask</code>, <code>strip_ansi</code>, <code>wrap</code>, and <code>contains_any</code>.</p><h3><code>BinerEx.collections</code></h3><p>Collection helpers include <code>chunk</code>, <code>flatten</code>, <code>unique</code>, <code>group_by</code>, <code>partition</code>, <code>pluck</code>, <code>compact</code>, <code>frequencies</code>, <code>pick</code>, <code>omit</code>, <code>deep_merge</code>, <code>first</code>, and <code>last</code>.</p><h3><code>BinerEx.validators</code></h3><p>Includes validation helpers for email addresses, URLs, IP addresses, UUIDs, JSON, slugs, hexadecimal colors, port numbers, and a simple local password-strength estimate. The strength estimate is not a breach check or a complete password-security assessment.</p>
 <h3><code>BinerEx.crypto</code></h3><p>Includes SHA-256/SHA-512 digests, file hashing, cryptographically secure token and random-string creation, constant-time digest comparison, and password hashing/verification with salted scrypt.</p>
-<div class="code-card"><div class="code-head"><span>Password hashing example</span></div><pre><code>from BinerEx import crypto
+<div class="code-card"><div class="code-head"><span>Password hashing example</span></div><pre><code class="language-python">from BinerEx import crypto
 
 encoded = crypto.hash_password("a unique passphrase")
 assert crypto.verify_password("a unique passphrase", encoded)</code></pre><button class="copy-button" data-copy='from BinerEx import crypto
@@ -81,5 +75,5 @@ assert crypto.verify_password("a unique passphrase", encoded)'>Copy</button></di
 <section class="doc-section"><h2>Lazy loading</h2><p>Feature namespaces are loaded on first access through module-level lazy imports. This keeps optional desktop-related imports from being loaded simply because <code>import BinerEx</code> was executed. It does not guarantee every optional system dependency is installed; import only the subsystem you need.</p></section>
 <footer class="site-footer"><p><strong>BinerEx 2.0.0</strong> · HERE'S THE FUTURE.</p><p>Documentation for the published Python package. <a href="https://github.com/hirad990/BinerEx">View source</a> · <a href="https://pypi.org/project/binerex/">Install from PyPI</a></p><p class="muted">© BinerEx · Built with semantic HTML, CSS and vanilla JavaScript.</p></footer>
 </main></div>
-<script src="./assets/app.js" defer></script>
+<div class="search-overlay" id="smart-search" hidden><section class="search-panel" role="dialog" aria-modal="true" aria-labelledby="smart-search-title"><div class="search-top"><i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i><label class="sr-only" id="smart-search-title" for="smart-search-input">Smart Search</label><input id="smart-search-input" type="search" autocomplete="off" placeholder="Search guides, concepts and all 200 modules…"><button class="icon-button" data-close-search type="button" aria-label="Close search"><i class="fa-solid fa-xmark"></i></button></div><div class="search-results" id="smart-search-results"></div><div class="search-hint"><span>↑ ↓ Navigate · Enter Open</span><span>ESC Close</span></div></section></div><script src="./assets/app.js" defer></script>
 </body></html>

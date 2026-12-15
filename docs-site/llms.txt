@@ -1,31 +1,53 @@
-# BinerEx Documentation
+# BinerEx — official documentation
 
-> Official documentation for BinerEx 2.0.0, a modular Python package with 200 registered feature modules. Python 3.10+. Install with `python -m pip install binerex`; import with `import BinerEx`.
+> BinerEx 2.0.0 is a modular Python package with 200 registered feature modules. Documentation is published as static, crawlable HTML in English and Persian.
 
-## Key facts
+## Canonical project facts
 - PyPI distribution: binerex
-- Python import package: BinerEx
-- Current documented version: 2.0.0
-- Runtime dependencies: no mandatory third-party dependencies
-- Registry: 200 importable modules (50 frontend, 50 backend, 30 math, 20 data, 15 security, 15 networking, 20 developer tools)
-- Shared registered-module API: describe(), normalize(), validate(), build()
-- Some modules expose deeper specialized APIs; not all 200 are full independent frameworks.
+- Python import package: BinerEx (case-sensitive)
+- Documented version: 2.0.0
+- Minimum Python: 3.10
+- Mandatory third-party runtime dependencies: none declared
+- Registered modules: 200 (50 frontend, 50 backend, 30 mathematics, 20 data, 15 security, 15 networking, 20 developer tools)
+- Shared registered-module interface: describe(), normalize(value), validate(value), build(value, **options)
+- Some modules expose deeper specialized APIs. The 200-module count does not mean 200 complete independent frameworks.
 
-## Documentation pages
+## English documentation
 - [Home](https://hirad990.github.io/BinerEx/)
 - [Getting started](https://hirad990.github.io/BinerEx/getting-started.html)
 - [Core API](https://hirad990.github.io/BinerEx/core.html)
-- [Frontend utilities](https://hirad990.github.io/BinerEx/frontend.html)
+- [Frontend](https://hirad990.github.io/BinerEx/frontend.html)
 - [Backend and WSGI](https://hirad990.github.io/BinerEx/backend.html)
 - [Mathematics](https://hirad990.github.io/BinerEx/math.html)
 - [Data, security and networking](https://hirad990.github.io/BinerEx/data-security-networking.html)
 - [Developer tools](https://hirad990.github.io/BinerEx/devtools.html)
-- [All 200 modules](https://hirad990.github.io/BinerEx/modules.html)
-- [Examples and recipes](https://hirad990.github.io/BinerEx/examples.html)
+- [All 200 modules with individual descriptions and describe() metadata](https://hirad990.github.io/BinerEx/modules.html)
+- [Examples](https://hirad990.github.io/BinerEx/examples.html)
+- [AI-friendly guide](https://hirad990.github.io/BinerEx/ai-guide.html)
+- [Browser-based Python Try It playground](https://hirad990.github.io/BinerEx/playground.html)
 
-## Primary external resources
-- [PyPI] (https://pypi.org/project/binerex/)
-- [GitHub source] (https://github.com/hirad990/BinerEx)
-- [Issue tracker] (https://github.com/hirad990/BinerEx/issues)
+## Persian documentation
+- [خانه و مستندات فارسی](https://hirad990.github.io/BinerEx/fa/index.html)
+- [شروع سریع](https://hirad990.github.io/BinerEx/fa/getting-started.html)
+- [رابط هسته](https://hirad990.github.io/BinerEx/fa/core.html)
+- [فرانت‌اند](https://hirad990.github.io/BinerEx/fa/frontend.html)
+- [بک‌اند و WSGI](https://hirad990.github.io/BinerEx/fa/backend.html)
+- [ریاضیات](https://hirad990.github.io/BinerEx/fa/math.html)
+- [داده، امنیت و شبکه](https://hirad990.github.io/BinerEx/fa/data-security-networking.html)
+- [ابزارهای توسعه](https://hirad990.github.io/BinerEx/fa/devtools.html)
+- [فهرست کامل ۲۰۰ ماژول](https://hirad990.github.io/BinerEx/fa/modules.html)
+- [مثال‌ها](https://hirad990.github.io/BinerEx/fa/examples.html)
+- [راهنمای هوش مصنوعی](https://hirad990.github.io/BinerEx/fa/ai-guide.html)
+- [اجرای آنلاین](https://hirad990.github.io/BinerEx/fa/playground.html)
 
-For comprehensive context in plain text, see [llms-full.txt](https://hirad990.github.io/BinerEx/llms-full.txt).
+## Machine-readable resources
+- [Full plain-text guide](https://hirad990.github.io/BinerEx/llms-full.txt)
+- [Sitemap](https://hirad990.github.io/BinerEx/sitemap.xml)
+- [Robots policy](https://hirad990.github.io/BinerEx/robots.txt)
+
+## Primary project sources
+- [GitHub repository](https://github.com/hirad990/BinerEx)
+- [Module registry](https://github.com/hirad990/BinerEx/blob/master/BinerEx/module_registry.py)
+- [Package metadata](https://github.com/hirad990/BinerEx/blob/master/pyproject.toml)
+- [PyPI package](https://pypi.org/project/binerex/)
+- [Issue tracker](https://github.com/hirad990/BinerEx/issues)
