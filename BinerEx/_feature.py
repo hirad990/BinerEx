@@ -145,7 +145,9 @@ class FeatureTools:
             if name=="transforms": return {"radians":math.radians(x),"degrees":math.degrees(x)}
             return {"finite":math.isfinite(x),"integer":x.is_integer(),"sign":(x>0)-(x<0)}
         if self.category=="data":
-            if name in {"json","serialization"}: return json.dumps(value,ensure_ascii=False,allow_nan=False,**options)
+            if name in {"json","serialization"}:
+                options.setdefault("separators",(",",":"))
+                return json.dumps(value,ensure_ascii=False,allow_nan=False,**options)
             if name=="csv":
                 import csv,io
                 rows=list(value or [])
