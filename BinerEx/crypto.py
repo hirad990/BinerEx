@@ -35,7 +35,8 @@ def secure_token(nbytes: int = 32) -> str:
 def random_string(length: int = 24, *, alphabet: str | None = None) -> str:
     if length < 0:
         raise ValueError("length must be >= 0")
-    alphabet = alphabet or (string.ascii_letters + string.digits)
+    if alphabet is None:
+        alphabet = string.ascii_letters + string.digits
     if not alphabet:
         raise ValueError("alphabet cannot be empty")
     return "".join(secrets.choice(alphabet) for _ in range(length))
@@ -43,16 +44,17 @@ def random_string(length: int = 24, *, alphabet: str | None = None) -> str:
 def compare_digest(left: str | bytes, right: str | bytes) -> bool:
     if isinstance(left, str) != isinstance(right, str):
         return False
-    return hmac.compare_digest(left, right)
+    return hmac.compare_digest(left.encode("utf-8") if isinstance(left, str) else left,
+                                right.encode("utf-8") if isinstance(right, str) else right)
 
 def hash_password(password: str, *, n: int = 2**14, r: int = 8, p: int = 1,
                   salt_bytes: int = 16, dklen: int = 64) -> str:
     """Hash a password with scrypt and a random salt; returns a versioned string."""
     if not isinstance(password, str) or not password:
         raise ValueError("password must be a non-empty string")
-    if n < 2**12 or n > 2**18 or n & (n - 1):
-        raise ValueError("n must be a power of two between 2**12 and 2**18")
-    if not 1 <= r <= 16 or not 1 <= p <= 4:
+    if n < 2**12 or n > 2**16 or n & (n - 1):
+        raise ValueError("n must be a power of two between 2**12 and 2**16")
+    if not 1 <= r <= 8 or not 1 <= p <= 4:
         raise ValueError("r must be 1..16 and p must be 1..4")
     if not 16 <= salt_bytes <= 64 or not 16 <= dklen <= 128:
         raise ValueError("salt_bytes and dklen are outside the supported range")
@@ -68,9 +70,9 @@ def verify_password(password: str, encoded: str) -> bool:
             return False
         n, r, p = int(n_s), int(r_s), int(p_s)
         salt, expected = bytes.fromhex(salt_hex), bytes.fromhex(digest_hex)
-        if not (2**12 <= n <= 2**18 and n & (n - 1) == 0):
+        if not (2**12 <= n <= 2**16 and n & (n - 1) == 0):
             return False
-        if not (1 <= r <= 16 and 1 <= p <= 4 and 16 <= len(salt) <= 64 and 16 <= len(expected) <= 128):
+        if not (1 <= r <= 8 and 1 <= p <= 4 and 16 <= len(salt) <= 64 and 16 <= len(expected) <= 128):
             return False
         actual = hashlib.scrypt(str(password).encode("utf-8"), salt=salt, n=n, r=r, p=p, dklen=len(expected))
         return hmac.compare_digest(actual, expected)
