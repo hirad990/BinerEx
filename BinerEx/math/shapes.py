@@ -1,5 +1,17 @@
+"""Geometric shape primitives with input validation."""
+from __future__ import annotations
+
 import math
 from abc import ABC, abstractmethod
+
+
+def _positive(value: float, label: str) -> float:
+    if not isinstance(value, (int, float)) or isinstance(value, bool):
+        raise ValueError(f"{label} must be a positive finite number")
+    number = float(value)
+    if not math.isfinite(number) or number <= 0:
+        raise ValueError(f"{label} must be a positive finite number")
+    return number
 
 
 class Shape(ABC):
@@ -18,9 +30,7 @@ class Shape(ABC):
 
 class Circle(Shape):
     def __init__(self, r: float):
-        if r <= 0:
-            raise ValueError("Radius must be positive")
-        self.r = r
+        self.r = _positive(r, "radius")
 
     def perimeter(self):
         return 2 * math.pi * self.r
@@ -31,9 +41,8 @@ class Circle(Shape):
 
 class Ellipse(Shape):
     def __init__(self, a: float, b: float):
-        if a <= 0 or b <= 0:
-            raise ValueError("Semi-axes must be positive")
-        self.a, self.b = a, b
+        self.a = _positive(a, "semi-major axis")
+        self.b = _positive(b, "semi-minor axis")
 
     def perimeter(self):
         a, b = self.a, self.b
@@ -46,12 +55,10 @@ class Ellipse(Shape):
 
 class Polygon(Shape):
     def __init__(self, n: int, side: float):
-        if n < 3:
-            raise ValueError("Polygon must have at least 3 sides")
-        if side <= 0:
-            raise ValueError("Side length must be positive")
+        if not isinstance(n, int) or isinstance(n, bool) or n < 3:
+            raise ValueError("polygon must have at least 3 integer sides")
         self.n = n
-        self.side = side
+        self.side = _positive(side, "side length")
 
     def perimeter(self):
         return self.n * self.side
@@ -65,20 +72,29 @@ class Polygon(Shape):
     def interior_angle(self):
         return (self.n - 2) * 180 / self.n
 
+    def interior_angle_sum(self):
+        return (self.n - 2) * 180
+
     def __repr__(self):
         return (f"Polygon(n={self.n}, side={self.side}, "
-                f"perimeter={self.perimeter():.2f}, "
-                f"area={self.area():.2f})")
+                f"perimeter={self.perimeter():.2f}, area={self.area():.2f})")
 
 
 class Triangle(Polygon):
-    def __init__(self, a: float, b: float = None, c: float = None):
+    def __init__(self, a: float, b: float | None = None, c: float | None = None):
         if b is None and c is None:
-            super().__init__(3, a)
-            self.a = self.b = self.c = a
-        else:
-            self.a, self.b, self.c = a, b, c
-            self.n = 3
+            side = _positive(a, "side length")
+            super().__init__(3, side)
+            self.a = self.b = self.c = side
+            return
+        if b is None or c is None:
+            raise ValueError("provide either one equilateral side or all three sides")
+        self.a = _positive(a, "side a")
+        self.b = _positive(b, "side b")
+        self.c = _positive(c, "side c")
+        if self.a + self.b <= self.c or self.a + self.c <= self.b or self.b + self.c <= self.a:
+            raise ValueError("triangle side lengths must satisfy the triangle inequality")
+        self.n = 3
 
     def perimeter(self):
         if hasattr(self, "side"):
@@ -95,18 +111,12 @@ class Triangle(Polygon):
 class Square(Polygon):
     def __init__(self, side: float):
         super().__init__(4, side)
-        self.side = side
-
-    def perimeter(self):
-        return 4 * self.side
-
-    def area(self):
-        return self.side ** 2
 
 
 class Rectangle(Shape):
     def __init__(self, w: float, h: float):
-        self.w, self.h = w, h
+        self.w = _positive(w, "width")
+        self.h = _positive(h, "height")
 
     def perimeter(self):
         return 2 * (self.w + self.h)
