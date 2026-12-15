@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Backend and WSGI Guide | BinerEx 2.0 Documentation</title>
+<meta name="description" content="Build lightweight WSGI applications with BinerEx Application, Router, Request, Response, middleware, signed tokens, sessions, CSRF, CORS, rate limiting, and SQLite transactions.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://hirad990.github.io/BinerEx/backend.html">
+<link rel="stylesheet" href="./assets/styles.css">
+<meta name="theme-color" content="#090b14">
+<meta property="og:type" content="article"><meta property="og:site_name" content="BinerEx Documentation"><meta property="og:title" content="Backend and WSGI Guide | BinerEx"><meta property="og:description" content="Build lightweight WSGI applications with BinerEx Application, Router, Request, Response, middleware, signed tokens, sessions, CSRF, CORS, rate limiting, and SQLite transactions."><meta property="og:url" content="https://hirad990.github.io/BinerEx/backend.html">
+<meta name="twitter:card" content="summary"><meta name="twitter:title" content="Backend and WSGI Guide | BinerEx"><meta name="twitter:description" content="Build lightweight WSGI applications with BinerEx Application, Router, Request, Response, middleware, signed tokens, sessions, CSRF, CORS, rate limiting, and SQLite transactions.">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"Backend and WSGI Guide","description":"Build lightweight WSGI applications with BinerEx Application, Router, Request, Response, middleware, signed tokens, sessions, CSRF, CORS, rate limiting, and SQLite transactions.","url":"https://hirad990.github.io/BinerEx/backend.html","inLanguage":"en","about":{"@type":"SoftwareApplication","name":"BinerEx","softwareVersion":"2.0.0","applicationCategory":"DeveloperApplication","operatingSystem":"Cross-platform","url":"https://hirad990.github.io/BinerEx/"}}</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+<a class="brand" href="./index.html"><span class="brand-mark">B</span><span>BinerEx <small>DOCUMENTATION</small></span></a>
+<button class="nav-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+<nav class="primary-nav" aria-label="Primary navigation">
+<a href="./getting-started.html">Get started</a><a href="./core.html">Core API</a><a href="./frontend.html">Frontend</a><a href="./backend.html">Backend</a><a href="./math.html">Mathematics</a><a href="./data-security-networking.html">Data & security</a><a href="./devtools.html">Dev tools</a><a href="./modules.html">All 200 modules</a>
+</nav>
+<a class="github-link" href="https://github.com/hirad990/BinerEx" target="_blank" rel="noopener">GitHub ↗</a></header>
+<div class="page-frame">
+<aside class="sidebar" aria-label="Documentation sections"><div class="side-label">DOCUMENTATION</div>
+<a href="./getting-started.html">Getting started</a><a href="./core.html">Core utilities</a><a href="./frontend.html">Web frontend</a><a href="./backend.html">Web backend</a><a href="./math.html">Mathematics</a><a href="./data-security-networking.html">Data, security & network</a><a href="./devtools.html">Developer tools</a><a href="./modules.html">Module reference</a>
+<div class="side-label">PROJECT</div><a href="https://pypi.org/project/binerex/" target="_blank" rel="noopener">PyPI package ↗</a><a href="https://github.com/hirad990/BinerEx" target="_blank" rel="noopener">Source repository ↗</a>
+<div class="side-note"><strong>Version 2.0.0</strong><br>Python 3.10+<br>Standard-library runtime</div></aside>
+<main id="main" class="content">
+<div class="breadcrumbs"><a href="./index.html">Docs</a><span>/</span><span>Backend and WSGI Guide</span></div>
+
+<header class="page-title"><span class="eyebrow">WEB DEVELOPMENT · SERVER SIDE</span><h1>Backend and WSGI</h1><p>BinerEx includes a small WSGI application foundation, route matching, request and response types, middleware composition, and selected supporting helpers.</p></header>
+<section class="doc-section"><h2>Create a WSGI application</h2><p><code>BinerEx.web.backend.app.Application</code> supports route decorators for GET, POST, PUT, and DELETE handlers. A route handler receives a <code>Request</code> and any named path parameters.</p><div class="code-card"><div class="code-head"><span>Python</span><span>app.py</span></div><pre><code>from BinerEx.web.backend.app import Application
+from BinerEx.web.backend.responses import Response
+
+app = Application()
+
+@app.get("/hello/{name}")
+def hello(request, name):
+    return Response.json({"message": f"Hello, {name}!"})
+
+if __name__ == "__main__":
+    from wsgiref.simple_server import make_server
+    with make_server("127.0.0.1", 8000, app) as server:
+        server.serve_forever()</code></pre><button class="copy-button" data-copy='from BinerEx.web.backend.app import Application
+from BinerEx.web.backend.responses import Response
+
+app = Application()
+@app.get("/hello/{name}")
+def hello(request, name):
+    return Response.json({"message": f"Hello, {name}!"})
+
+if __name__ == "__main__":
+    from wsgiref.simple_server import make_server
+    with make_server("127.0.0.1", 8000, app) as server:
+        server.serve_forever()'>Copy code</button></div>
+<p>Run locally, then visit <code>http://127.0.0.1:8000/hello/BinerEx</code>. The built-in <code>wsgiref</code> server is for local development and basic demonstration, not production hosting.</p></section>
+<section class="doc-section"><h2>Application API</h2><table><thead><tr><th>Member</th><th>Purpose</th></tr></thead><tbody><tr><td><code>Application()</code></td><td>Create an app with a route registry and middleware list.</td></tr><tr><td><code>route(method, path)</code></td><td>Decorator factory to register a route handler.</td></tr><tr><td><code>get(path)</code>, <code>post(path)</code></td><td>Convenience decorators for GET and POST.</td></tr><tr><td><code>put(path)</code>, <code>delete(path)</code></td><td>Convenience decorators for PUT and DELETE.</td></tr><tr><td><code>add_middleware(middleware)</code></td><td>Add a callable middleware wrapper; middleware is applied around request dispatch.</td></tr><tr><td><code>dispatch(request)</code></td><td>Match the route and call the handler; unmatched paths return a JSON 404 response.</td></tr></tbody></table></section>
+<section class="doc-section"><h2>Request and response objects</h2><h3><code>Request</code></h3><p><code>Request.from_environ(environ)</code> converts a WSGI environment into a request. Available data includes <code>method</code>, <code>path</code>, <code>query</code>, <code>headers</code>, <code>body</code>, parsed <code>json</code>, and flattened <code>query_params</code>. The body is read using the declared content length.</p><h3><code>Response</code></h3><p><code>Response(body=b"", status=200, headers=None)</code> provides a basic response. Class methods <code>Response.json(value, status=200, headers=None)</code> and <code>Response.html(value, status=200, headers=None)</code> set suitable content types. <code>wsgi(start_response)</code> converts it into the WSGI response iterable.</p></section>
+<section class="doc-section"><h2>Routing and middleware</h2><p>The backend router supports methods GET, POST, PUT, and DELETE and named path parameters (for example <code>/users/{user_id}</code>). Its optional parameter pattern can be expressed inside braces when the regex pattern is valid. Middleware uses a callable shape that accepts a request and the next handler, then returns a response.</p></section>
+<section class="doc-section"><h2>Selected backend helpers</h2><ul><li><strong>HMAC tokens:</strong> <code>auth.sign(payload, secret)</code> serializes a dictionary into a signed compact token; <code>auth.verify(token, secret)</code> verifies the signature and checks an optional numeric <code>exp</code> field. It is not a JWT implementation and does not encrypt the payload.</li><li><strong>Sessions:</strong> <code>sessions.dumps(data, secret)</code> and <code>sessions.loads(token, secret)</code> serialize and verify signed dictionary data. They do not encrypt it.</li><li><strong>CSRF:</strong> <code>csrf.generate(secret)</code> and <code>csrf.verify(token, secret)</code> create and verify HMAC-protected values. Integrate with a complete CSRF policy and request lifecycle.</li><li><strong>CORS:</strong> <code>cors.headers(origin, allowed_origins=..., methods=..., headers_allowed=..., credentials=False)</code> returns headers only when the origin is allowed. Credentialed CORS rejects wildcard origins.</li><li><strong>Rate limiter:</strong> <code>RateLimiter(limit, window)</code> offers <code>allow(key)</code> and <code>remaining(key)</code> using an in-memory sliding window. It is process-local and not shared across multiple workers.</li><li><strong>SQLite:</strong> <code>database.connect(path=":memory:", **options)</code> and <code>database.transaction(connection)</code> provide connection and transaction context managers.</li></ul></section>
+<section class="doc-section"><h2>Production considerations</h2><div class="notice notice-warn"><strong>Do not treat the minimal WSGI layer as a complete production framework.</strong> Deploy behind a maintained production WSGI server; implement application-specific authentication, authorization, input validation, error handling, logging, observability, secret rotation, HTTPS, and operational safeguards. Review each helper's documented limits and test it in your environment.</div></section>
+<section class="doc-section"><h2>Backend module family</h2><p>The 50 registered backend modules cover API/app foundations, auth, caching, configuration, CORS, CSRF, database, dependency helpers, email, endpoints, errors, events, files, filters, health checks, headers, HTTP, localization, jobs, JSON-RPC, logging, middleware, migrations, models, monitoring, pagination, permissions, rate limiting, requests, responses, routing, schemas, serializers, sessions, settings, signals, sockets, static files, storage, tasks, templates, transactions, uploads, URLs, users, validation, webhooks, WebSockets, and workers.</p><a class="inline-cta" href="./modules.html#backend">View all 50 backend modules →</a></section>
+<footer class="site-footer"><p><strong>BinerEx 2.0.0</strong> · HERE'S THE FUTURE.</p><p>Documentation for the published Python package. <a href="https://github.com/hirad990/BinerEx">View source</a> · <a href="https://pypi.org/project/binerex/">Install from PyPI</a></p><p class="muted">© BinerEx · Built with semantic HTML, CSS and vanilla JavaScript.</p></footer>
+</main></div>
+<script src="./assets/app.js" defer></script>
+</body></html>

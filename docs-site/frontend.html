@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Frontend Utilities | BinerEx 2.0 Documentation</title>
+<meta name="description" content="BinerEx Python frontend helpers for HTML generation, escaping, CSS rules, form validation, escaped templates, route matching, and the 50-module frontend catalogue.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://hirad990.github.io/BinerEx/frontend.html">
+<link rel="stylesheet" href="./assets/styles.css">
+<meta name="theme-color" content="#090b14">
+<meta property="og:type" content="article"><meta property="og:site_name" content="BinerEx Documentation"><meta property="og:title" content="Frontend Utilities | BinerEx"><meta property="og:description" content="BinerEx Python frontend helpers for HTML generation, escaping, CSS rules, form validation, escaped templates, route matching, and the 50-module frontend catalogue."><meta property="og:url" content="https://hirad990.github.io/BinerEx/frontend.html">
+<meta name="twitter:card" content="summary"><meta name="twitter:title" content="Frontend Utilities | BinerEx"><meta name="twitter:description" content="BinerEx Python frontend helpers for HTML generation, escaping, CSS rules, form validation, escaped templates, route matching, and the 50-module frontend catalogue.">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"Frontend Utilities","description":"BinerEx Python frontend helpers for HTML generation, escaping, CSS rules, form validation, escaped templates, route matching, and the 50-module frontend catalogue.","url":"https://hirad990.github.io/BinerEx/frontend.html","inLanguage":"en","about":{"@type":"SoftwareApplication","name":"BinerEx","softwareVersion":"2.0.0","applicationCategory":"DeveloperApplication","operatingSystem":"Cross-platform","url":"https://hirad990.github.io/BinerEx/"}}</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+<a class="brand" href="./index.html"><span class="brand-mark">B</span><span>BinerEx <small>DOCUMENTATION</small></span></a>
+<button class="nav-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+<nav class="primary-nav" aria-label="Primary navigation">
+<a href="./getting-started.html">Get started</a><a href="./core.html">Core API</a><a href="./frontend.html">Frontend</a><a href="./backend.html">Backend</a><a href="./math.html">Mathematics</a><a href="./data-security-networking.html">Data & security</a><a href="./devtools.html">Dev tools</a><a href="./modules.html">All 200 modules</a>
+</nav>
+<a class="github-link" href="https://github.com/hirad990/BinerEx" target="_blank" rel="noopener">GitHub ↗</a></header>
+<div class="page-frame">
+<aside class="sidebar" aria-label="Documentation sections"><div class="side-label">DOCUMENTATION</div>
+<a href="./getting-started.html">Getting started</a><a href="./core.html">Core utilities</a><a href="./frontend.html">Web frontend</a><a href="./backend.html">Web backend</a><a href="./math.html">Mathematics</a><a href="./data-security-networking.html">Data, security & network</a><a href="./devtools.html">Developer tools</a><a href="./modules.html">Module reference</a>
+<div class="side-label">PROJECT</div><a href="https://pypi.org/project/binerex/" target="_blank" rel="noopener">PyPI package ↗</a><a href="https://github.com/hirad990/BinerEx" target="_blank" rel="noopener">Source repository ↗</a>
+<div class="side-note"><strong>Version 2.0.0</strong><br>Python 3.10+<br>Standard-library runtime</div></aside>
+<main id="main" class="content">
+<div class="breadcrumbs"><a href="./index.html">Docs</a><span>/</span><span>Frontend Utilities</span></div>
+
+<header class="page-title"><span class="eyebrow">WEB DEVELOPMENT · CLIENT SIDE</span><h1>Frontend utilities</h1><p>Generate HTML and CSS strings, validate form input, render escaped templates, and work with frontend-related module namespaces from Python.</p></header>
+<section class="doc-section"><h2>HTML generation and escaping</h2><p><code>BinerEx.web.frontend.html</code> exposes <code>escape(value)</code>, <code>element(tag, content="", *, attrs=None, **attributes)</code>, <code>text_element(tag, value="", **attrs)</code>, and <code>document(title, body, *, lang="en", head="")</code>.</p><ul><li><code>escape</code> HTML-escapes text and quotes.</li><li><code>text_element</code> escapes the supplied value before inserting it as an element's text.</li><li><code>element</code> accepts content as raw markup so nested elements can be composed. Treat that argument as trusted markup.</li><li>Event-handler attributes beginning with <code>on</code> are discarded; void elements are rendered without closing tags.</li></ul>
+<div class="code-card"><div class="code-head"><span>Python</span><span>html_page.py</span></div><pre><code>from BinerEx.web.frontend.html import document, element, text_element
+
+heading = text_element("h1", "Hello from BinerEx")
+main = element("main", heading, attrs={"class": "container"})
+page = document("Example page", main)
+
+print(page)</code></pre><button class="copy-button" data-copy='from BinerEx.web.frontend.html import document, element, text_element
+
+heading = text_element("h1", "Hello from BinerEx")
+main = element("main", heading, attrs={"class": "container"})
+page = document("Example page", main)
+print(page)'>Copy code</button></div>
+<div class="notice notice-warn"><strong>Trust boundary:</strong> <code>element</code>'s <code>content</code> parameter is intentionally raw HTML. Never pass untrusted user input there. Use <code>text_element</code> or <code>escape</code> for untrusted text.</div></section>
+<section class="doc-section"><h2>CSS helpers</h2><p><code>BinerEx.web.frontend.css</code> contains:</p><ul><li><code>declarations(values)</code> — converts a mapping of CSS properties to a semicolon-separated declaration string and maps underscores in property names to hyphens.</li><li><code>rule(selector, values)</code> — builds a selector rule and rejects empty selectors or selectors containing braces.</li><li><code>media_query(condition, css)</code> — wraps CSS in a media query.</li><li><code>minify(css)</code> — removes comments and compresses whitespace/punctuation.</li></ul><pre><code>from BinerEx.web.frontend.css import rule, media_query
+
+card = rule(".card", {"padding": "1rem", "border_radius": "12px"})
+responsive = media_query("(min-width: 48rem)", card)</code></pre></section>
+<section class="doc-section"><h2>Forms and validation</h2><p><code>BinerEx.web.frontend.forms</code> provides <code>validate_required(data, fields)</code>, <code>validate_email(value)</code>, <code>validate_length(value, minimum=0, maximum=None)</code>, and <code>form(fields, action="", method="post", submit="Submit")</code>. The required validator returns a mapping of missing field names to an error message. Email and length checks return booleans. The form helper generates a minimal HTML form with labeled input controls.</p><pre><code>from BinerEx.web.frontend.forms import validate_required, validate_email
+
+errors = validate_required({"email": ""}, ["email", "name"])
+is_valid_email = validate_email("dev@example.com")</code></pre></section>
+<section class="doc-section"><h2>Escaped templates</h2><p><code>BinerEx.web.frontend.templates.render(source, context=None, *, strict=True)</code> uses Python's string-template placeholders (<code>$name</code>) and HTML-escapes context values. With <code>strict=True</code>, unresolved placeholders raise a lookup error; with <code>strict=False</code>, unresolved placeholders remain untouched. <code>TemplateEngine(source)</code> is a small wrapper whose <code>render(**context)</code> method renders the source.</p><pre><code>from BinerEx.web.frontend.templates import render
+
+html = render("&lt;h1&gt;$title&lt;/h1&gt;", {"title": "BinerEx &amp; Python"})</code></pre></section>
+<section class="doc-section"><h2>Route matching</h2><p><code>BinerEx.web.frontend.routing</code> provides <code>normalize_path(path)</code> and <code>match(pattern, path)</code>. Route patterns can contain named parameters such as <code>/users/{user_id}</code>; a match returns a dictionary of captured path segments or <code>None</code>.</p><pre><code>from BinerEx.web.frontend.routing import match
+
+params = match("/users/{user_id}", "/users/42")
+# {"user_id": "42"}</code></pre></section>
+<section class="doc-section"><h2>Frontend module family</h2><p>The registry contains 50 frontend modules covering accessibility, animation, assets, attributes, breakpoints, bundling, browser caches, charts, colors, components, cookies, CSS, content security policies, data, dialogs, DOM, events, forms, HTML, icons, images, inputs, layouts, links, localization, Markdown, manifest, metadata, navigation, notifications, pagination, performance, prefetching, responsive behavior, routing, SEO, snippets, single-page-app patterns, state, storage, styles, SVG, tables, templates, themes, typography, URLs, validation, versioning, and widgets.</p><p>All registered feature modules expose the common interface documented in <a href="./modules.html#shared-contract">Module contract</a>. Their specialized behavior varies by module; consult source for implementation-specific details.</p><a class="inline-cta" href="./modules.html#frontend">View all 50 frontend modules →</a></section>
+<footer class="site-footer"><p><strong>BinerEx 2.0.0</strong> · HERE'S THE FUTURE.</p><p>Documentation for the published Python package. <a href="https://github.com/hirad990/BinerEx">View source</a> · <a href="https://pypi.org/project/binerex/">Install from PyPI</a></p><p class="muted">© BinerEx · Built with semantic HTML, CSS and vanilla JavaScript.</p></footer>
+</main></div>
+<script src="./assets/app.js" defer></script>
+</body></html>

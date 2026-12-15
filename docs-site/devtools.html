@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Developer Tools | BinerEx 2.0 Documentation</title>
+<meta name="description" content="BinerEx developer tools catalogue, built-in CLI, test commands, package checks, source layout, and contribution workflow.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://hirad990.github.io/BinerEx/devtools.html">
+<link rel="stylesheet" href="./assets/styles.css">
+<meta name="theme-color" content="#090b14">
+<meta property="og:type" content="article"><meta property="og:site_name" content="BinerEx Documentation"><meta property="og:title" content="Developer Tools | BinerEx"><meta property="og:description" content="BinerEx developer tools catalogue, built-in CLI, test commands, package checks, source layout, and contribution workflow."><meta property="og:url" content="https://hirad990.github.io/BinerEx/devtools.html">
+<meta name="twitter:card" content="summary"><meta name="twitter:title" content="Developer Tools | BinerEx"><meta name="twitter:description" content="BinerEx developer tools catalogue, built-in CLI, test commands, package checks, source layout, and contribution workflow.">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"Developer Tools","description":"BinerEx developer tools catalogue, built-in CLI, test commands, package checks, source layout, and contribution workflow.","url":"https://hirad990.github.io/BinerEx/devtools.html","inLanguage":"en","about":{"@type":"SoftwareApplication","name":"BinerEx","softwareVersion":"2.0.0","applicationCategory":"DeveloperApplication","operatingSystem":"Cross-platform","url":"https://hirad990.github.io/BinerEx/"}}</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+<a class="brand" href="./index.html"><span class="brand-mark">B</span><span>BinerEx <small>DOCUMENTATION</small></span></a>
+<button class="nav-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+<nav class="primary-nav" aria-label="Primary navigation">
+<a href="./getting-started.html">Get started</a><a href="./core.html">Core API</a><a href="./frontend.html">Frontend</a><a href="./backend.html">Backend</a><a href="./math.html">Mathematics</a><a href="./data-security-networking.html">Data & security</a><a href="./devtools.html">Dev tools</a><a href="./modules.html">All 200 modules</a>
+</nav>
+<a class="github-link" href="https://github.com/hirad990/BinerEx" target="_blank" rel="noopener">GitHub ↗</a></header>
+<div class="page-frame">
+<aside class="sidebar" aria-label="Documentation sections"><div class="side-label">DOCUMENTATION</div>
+<a href="./getting-started.html">Getting started</a><a href="./core.html">Core utilities</a><a href="./frontend.html">Web frontend</a><a href="./backend.html">Web backend</a><a href="./math.html">Mathematics</a><a href="./data-security-networking.html">Data, security & network</a><a href="./devtools.html">Developer tools</a><a href="./modules.html">Module reference</a>
+<div class="side-label">PROJECT</div><a href="https://pypi.org/project/binerex/" target="_blank" rel="noopener">PyPI package ↗</a><a href="https://github.com/hirad990/BinerEx" target="_blank" rel="noopener">Source repository ↗</a>
+<div class="side-note"><strong>Version 2.0.0</strong><br>Python 3.10+<br>Standard-library runtime</div></aside>
+<main id="main" class="content">
+<div class="breadcrumbs"><a href="./index.html">Docs</a><span>/</span><span>Developer Tools</span></div>
+
+<header class="page-title"><span class="eyebrow">WORKFLOW & MAINTENANCE</span><h1>Developer tools</h1><p>The developer-tool namespace groups small building blocks for inspecting, validating, profiling, documenting, and organizing Python projects.</p></header>
+<section class="doc-section"><h2>Registered module family (20)</h2><p>The 20 module names are <code>benchmarks</code>, <code>profiling</code>, <code>testing</code>, <code>fixtures</code>, <code>plugins</code>, <code>introspection</code>, <code>typing</code>, <code>metadata</code>, <code>packaging</code>, <code>versioning</code>, <code>logging</code>, <code>tracing</code>, <code>diagnostics</code>, <code>environment</code>, <code>subprocess</code>, <code>paths</code>, <code>project</code>, <code>cli</code>, <code>docs</code>, and <code>scaffold</code>.</p><p>The fully qualified imports use the <code>BinerEx.devtools.*</code> prefix. All these registered modules share the common feature interface; the exact scope of their specialized behavior is determined by the implementation in the corresponding source module.</p></section>
+<section class="doc-section"><h2>Built-in command line interface</h2><p>The package entry point exposes a CLI named <code>binerex</code>. Use:</p><pre><code>binerex --version
+binerex info
+binerex modules
+binerex check
+binerex slugify "A Beautiful Project"</code></pre><p><code>info</code> prints version, interpreter and platform data with module count. <code>modules</code> lists fully qualified module paths. <code>check</code> imports all registered modules and prints verification counts. <code>slugify</code> calls the text slug helper.</p></section>
+<section class="doc-section"><h2>Run the project's checks</h2><p>From a source checkout, install the optional development dependencies and execute the project checks:</p><pre><code>python -m pip install -e ".[dev]"
+python -m compileall -q BinerEx
+python -m pytest
+python -m build
+python -m twine check dist/*</code></pre><p>The repository's CI workflow also tests Python 3.10 through 3.13.</p></section>
+<section class="doc-section"><h2>Contributing</h2><ol><li>Fork or clone <a href="https://github.com/hirad990/BinerEx">the repository</a>.</li><li>Create a focused branch for your change.</li><li>Add or update tests to cover observable behavior.</li><li>Run the local checks before opening a pull request.</li><li>Document behavior, limitations, and compatibility requirements.</li></ol><p>Bug reports and feature requests can be opened through the <a href="https://github.com/hirad990/BinerEx/issues">GitHub issue tracker</a>.</p></section>
+<section class="doc-section"><h2>Source layout</h2><p>The repository contains the <code>BinerEx/</code> package, <code>tests/</code>, <code>examples/</code>, <code>docs/</code> design notes, <code>pyproject.toml</code>, changelog, and GitHub Actions workflows. The rendered public documentation is maintained in <code>docs-site/</code> and published through <code>.github/workflows/docs.yml</code>.</p></section>
+<footer class="site-footer"><p><strong>BinerEx 2.0.0</strong> · HERE'S THE FUTURE.</p><p>Documentation for the published Python package. <a href="https://github.com/hirad990/BinerEx">View source</a> · <a href="https://pypi.org/project/binerex/">Install from PyPI</a></p><p class="muted">© BinerEx · Built with semantic HTML, CSS and vanilla JavaScript.</p></footer>
+</main></div>
+<script src="./assets/app.js" defer></script>
+</body></html>

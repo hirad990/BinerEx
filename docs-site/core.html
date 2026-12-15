@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Core API Reference | BinerEx 2.0 Documentation</title>
+<meta name="description" content="Reference for BinerEx top-level helpers, text, collections, validators, cryptographic utilities, lazy imports, and original 1.x API compatibility.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://hirad990.github.io/BinerEx/core.html">
+<link rel="stylesheet" href="./assets/styles.css">
+<meta name="theme-color" content="#090b14">
+<meta property="og:type" content="article"><meta property="og:site_name" content="BinerEx Documentation"><meta property="og:title" content="Core API Reference | BinerEx"><meta property="og:description" content="Reference for BinerEx top-level helpers, text, collections, validators, cryptographic utilities, lazy imports, and original 1.x API compatibility."><meta property="og:url" content="https://hirad990.github.io/BinerEx/core.html">
+<meta name="twitter:card" content="summary"><meta name="twitter:title" content="Core API Reference | BinerEx"><meta name="twitter:description" content="Reference for BinerEx top-level helpers, text, collections, validators, cryptographic utilities, lazy imports, and original 1.x API compatibility.">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"Core API Reference","description":"Reference for BinerEx top-level helpers, text, collections, validators, cryptographic utilities, lazy imports, and original 1.x API compatibility.","url":"https://hirad990.github.io/BinerEx/core.html","inLanguage":"en","about":{"@type":"SoftwareApplication","name":"BinerEx","softwareVersion":"2.0.0","applicationCategory":"DeveloperApplication","operatingSystem":"Cross-platform","url":"https://hirad990.github.io/BinerEx/"}}</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+<a class="brand" href="./index.html"><span class="brand-mark">B</span><span>BinerEx <small>DOCUMENTATION</small></span></a>
+<button class="nav-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+<nav class="primary-nav" aria-label="Primary navigation">
+<a href="./getting-started.html">Get started</a><a href="./core.html">Core API</a><a href="./frontend.html">Frontend</a><a href="./backend.html">Backend</a><a href="./math.html">Mathematics</a><a href="./data-security-networking.html">Data & security</a><a href="./devtools.html">Dev tools</a><a href="./modules.html">All 200 modules</a>
+</nav>
+<a class="github-link" href="https://github.com/hirad990/BinerEx" target="_blank" rel="noopener">GitHub ↗</a></header>
+<div class="page-frame">
+<aside class="sidebar" aria-label="Documentation sections"><div class="side-label">DOCUMENTATION</div>
+<a href="./getting-started.html">Getting started</a><a href="./core.html">Core utilities</a><a href="./frontend.html">Web frontend</a><a href="./backend.html">Web backend</a><a href="./math.html">Mathematics</a><a href="./data-security-networking.html">Data, security & network</a><a href="./devtools.html">Developer tools</a><a href="./modules.html">Module reference</a>
+<div class="side-label">PROJECT</div><a href="https://pypi.org/project/binerex/" target="_blank" rel="noopener">PyPI package ↗</a><a href="https://github.com/hirad990/BinerEx" target="_blank" rel="noopener">Source repository ↗</a>
+<div class="side-note"><strong>Version 2.0.0</strong><br>Python 3.10+<br>Standard-library runtime</div></aside>
+<main id="main" class="content">
+<div class="breadcrumbs"><a href="./index.html">Docs</a><span>/</span><span>Core API Reference</span></div>
+
+<header class="page-title"><span class="eyebrow">REFERENCE · CORE</span><h1>Core utilities and original API</h1><p>BinerEx 2.0 retains the original utility surface while exposing the broader feature-module registry.</p></header>
+<section class="doc-section"><h2>Top-level helpers</h2><p>The package root provides small JavaScript-inspired helpers for iteration, mapping, object access, and dynamic class construction.</p><table><thead><tr><th>API</th><th>Behavior</th></tr></thead><tbody>
+<tr><td><code>parse(*args)</code></td><td>Print values separated by a single space, without appending a newline.</td></tr>
+<tr><td><code>foreach(iterable, callback)</code></td><td>Call the callback for each item; callbacks may accept <code>(item)</code> or <code>(item, index)</code>.</td></tr>
+<tr><td><code>do_while(body, condition)</code></td><td>Run <code>body()</code> at least once, then repeat while <code>condition()</code> is true.</td></tr>
+<tr><td><code>do_while_val(body, condition)</code></td><td>Like <code>do_while</code>, returning the last body result.</td></tr>
+<tr><td><code>map_(iterable, fn)</code> / <code>filter_(iterable, fn)</code></td><td>Return lists produced by mapping or filtering.</td></tr>
+<tr><td><code>reduce_(iterable, fn, initial=...)</code></td><td>Reduce items to one accumulator; supports an explicitly supplied <code>None</code> initial value.</td></tr>
+<tr><td><code>find_(iterable, fn, default=None)</code></td><td>Return the first matching item or the default.</td></tr>
+<tr><td><code>some_</code> / <code>every_</code> / <code>includes</code></td><td>Predicate checks and membership helper.</td></tr>
+<tr><td><code>keys</code> / <code>values</code> / <code>entries</code></td><td>Return mapping keys, values, or key/value pairs as lists.</td></tr>
+<tr><td><code>assign(target, *sources)</code></td><td>Shallow-merge mappings into the target object and return it.</td></tr>
+<tr><td><code>typeof(value)</code></td><td>Return a JavaScript-like label for common Python value types.</td></tr>
+<tr><td><code>is_nullish</code> / <code>coalesce</code> / <code>ternary</code> / <code>range_</code></td><td>Null checks, first non-None value, conditional selection, and a list-returning range helper.</td></tr>
+<tr><td><code>ClassMaker(...)</code></td><td>Build a lightweight Python class from fields, methods, class methods, static methods, properties, and optional base classes.</td></tr>
+</tbody></table>
+<div class="code-card"><div class="code-head"><span>Python</span></div><pre><code>from BinerEx import foreach, map_, reduce_, ClassMaker
+
+foreach(["a", "b"], lambda item, index: print(index, item))
+squares = map_([1, 2, 3], lambda n: n * n)
+total = reduce_([1, 2, 3, 4], lambda acc, n: acc + n, 0)
+
+Person = ClassMaker(
+    name="Person",
+    fields={"name": "", "age": 0},
+    methods={"greet": lambda self: f"Hello, {self.name}"},
+)
+person = Person(name="Hirad", age=14)
+print(person.greet(), person.to_dict())</code></pre><button class="copy-button" data-copy='from BinerEx import foreach, map_, reduce_, ClassMaker
+
+foreach(["a", "b"], lambda item, index: print(index, item))
+squares = map_([1, 2, 3], lambda n: n * n)
+total = reduce_([1, 2, 3, 4], lambda acc, n: acc + n, 0)
+
+Person = ClassMaker(name="Person", fields={"name": "", "age": 0}, methods={"greet": lambda self: f"Hello, {self.name}"})
+person = Person(name="Hirad", age=14)
+print(person.greet(), person.to_dict())'>Copy</button></div>
+</section>
+<section class="doc-section"><h2>Common utility modules</h2><h3><code>BinerEx.text</code></h3><p>Unicode-aware text helpers include <code>normalize_whitespace</code>, <code>words</code>, <code>word_count</code>, <code>truncate</code>, <code>snake_case</code>, <code>camel_case</code>, <code>pascal_case</code>, <code>kebab_case</code>, <code>slugify</code>, <code>remove_accents</code>, <code>reverse_words</code>, <code>is_palindrome</code>, <code>mask</code>, <code>strip_ansi</code>, <code>wrap</code>, and <code>contains_any</code>.</p><h3><code>BinerEx.collections</code></h3><p>Collection helpers include <code>chunk</code>, <code>flatten</code>, <code>unique</code>, <code>group_by</code>, <code>partition</code>, <code>pluck</code>, <code>compact</code>, <code>frequencies</code>, <code>pick</code>, <code>omit</code>, <code>deep_merge</code>, <code>first</code>, and <code>last</code>.</p><h3><code>BinerEx.validators</code></h3><p>Includes validation helpers for email addresses, URLs, IP addresses, UUIDs, JSON, slugs, hexadecimal colors, port numbers, and a simple local password-strength estimate. The strength estimate is not a breach check or a complete password-security assessment.</p>
+<h3><code>BinerEx.crypto</code></h3><p>Includes SHA-256/SHA-512 digests, file hashing, cryptographically secure token and random-string creation, constant-time digest comparison, and password hashing/verification with salted scrypt.</p>
+<div class="code-card"><div class="code-head"><span>Password hashing example</span></div><pre><code>from BinerEx import crypto
+
+encoded = crypto.hash_password("a unique passphrase")
+assert crypto.verify_password("a unique passphrase", encoded)</code></pre><button class="copy-button" data-copy='from BinerEx import crypto
+
+encoded = crypto.hash_password("a unique passphrase")
+assert crypto.verify_password("a unique passphrase", encoded)'>Copy</button></div>
+</section>
+<section class="doc-section"><h2>Other original namespaces</h2><p>The original toolkit also includes <code>color</code>, <code>db</code>, <code>font</code>, <code>graphic</code>, <code>system</code>, <code>timing</code>, <code>decorators</code>, <code>filesystem</code>, <code>console</code>, <code>config</code>, <code>math</code>, and <code>cli</code>. Their exact APIs are defined by the installed version's source files. See the <a href="https://github.com/hirad990/BinerEx/tree/master/BinerEx">package source tree</a>.</p><div class="notice notice-warn"><strong>Security:</strong> <code>BinerEx.system.run</code> executes operating-system commands. Only pass commands that your application intentionally trusts. The legacy <code>BinerEx.db.Database</code> XOR storage format is obfuscation, not encryption; do not use it to store secrets.</div></section>
+<section class="doc-section"><h2>Lazy loading</h2><p>Feature namespaces are loaded on first access through module-level lazy imports. This keeps optional desktop-related imports from being loaded simply because <code>import BinerEx</code> was executed. It does not guarantee every optional system dependency is installed; import only the subsystem you need.</p></section>
+<footer class="site-footer"><p><strong>BinerEx 2.0.0</strong> · HERE'S THE FUTURE.</p><p>Documentation for the published Python package. <a href="https://github.com/hirad990/BinerEx">View source</a> · <a href="https://pypi.org/project/binerex/">Install from PyPI</a></p><p class="muted">© BinerEx · Built with semantic HTML, CSS and vanilla JavaScript.</p></footer>
+</main></div>
+<script src="./assets/app.js" defer></script>
+</body></html>

@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mathematics Reference | BinerEx 2.0 Documentation</title>
+<meta name="description" content="BinerEx mathematics modules for algebra, finite-difference calculus, numerical integration, matrices, linear algebra, statistics, probability, finance, geometry, and more.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://hirad990.github.io/BinerEx/math.html">
+<link rel="stylesheet" href="./assets/styles.css">
+<meta name="theme-color" content="#090b14">
+<meta property="og:type" content="article"><meta property="og:site_name" content="BinerEx Documentation"><meta property="og:title" content="Mathematics Reference | BinerEx"><meta property="og:description" content="BinerEx mathematics modules for algebra, finite-difference calculus, numerical integration, matrices, linear algebra, statistics, probability, finance, geometry, and more."><meta property="og:url" content="https://hirad990.github.io/BinerEx/math.html">
+<meta name="twitter:card" content="summary"><meta name="twitter:title" content="Mathematics Reference | BinerEx"><meta name="twitter:description" content="BinerEx mathematics modules for algebra, finite-difference calculus, numerical integration, matrices, linear algebra, statistics, probability, finance, geometry, and more.">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"Mathematics Reference","description":"BinerEx mathematics modules for algebra, finite-difference calculus, numerical integration, matrices, linear algebra, statistics, probability, finance, geometry, and more.","url":"https://hirad990.github.io/BinerEx/math.html","inLanguage":"en","about":{"@type":"SoftwareApplication","name":"BinerEx","softwareVersion":"2.0.0","applicationCategory":"DeveloperApplication","operatingSystem":"Cross-platform","url":"https://hirad990.github.io/BinerEx/"}}</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+<a class="brand" href="./index.html"><span class="brand-mark">B</span><span>BinerEx <small>DOCUMENTATION</small></span></a>
+<button class="nav-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+<nav class="primary-nav" aria-label="Primary navigation">
+<a href="./getting-started.html">Get started</a><a href="./core.html">Core API</a><a href="./frontend.html">Frontend</a><a href="./backend.html">Backend</a><a href="./math.html">Mathematics</a><a href="./data-security-networking.html">Data & security</a><a href="./devtools.html">Dev tools</a><a href="./modules.html">All 200 modules</a>
+</nav>
+<a class="github-link" href="https://github.com/hirad990/BinerEx" target="_blank" rel="noopener">GitHub ↗</a></header>
+<div class="page-frame">
+<aside class="sidebar" aria-label="Documentation sections"><div class="side-label">DOCUMENTATION</div>
+<a href="./getting-started.html">Getting started</a><a href="./core.html">Core utilities</a><a href="./frontend.html">Web frontend</a><a href="./backend.html">Web backend</a><a href="./math.html">Mathematics</a><a href="./data-security-networking.html">Data, security & network</a><a href="./devtools.html">Developer tools</a><a href="./modules.html">Module reference</a>
+<div class="side-label">PROJECT</div><a href="https://pypi.org/project/binerex/" target="_blank" rel="noopener">PyPI package ↗</a><a href="https://github.com/hirad990/BinerEx" target="_blank" rel="noopener">Source repository ↗</a>
+<div class="side-note"><strong>Version 2.0.0</strong><br>Python 3.10+<br>Standard-library runtime</div></aside>
+<main id="main" class="content">
+<div class="breadcrumbs"><a href="./index.html">Docs</a><span>/</span><span>Mathematics Reference</span></div>
+
+<header class="page-title"><span class="eyebrow">NUMERICAL TOOLKIT</span><h1>Mathematics</h1><p>Thirty registered math feature modules cover algebra, calculus, numerical methods, matrices, statistics, probability, and related topics.</p></header>
+<section class="doc-section"><h2>Algebra and equations</h2><p><code>BinerEx.math.algebra</code> includes <code>solve_linear(a, b)</code>, <code>solve_quadratic(a, b, c)</code>, and <code>evaluate_polynomial(coefficients, x)</code>.</p><pre><code>from BinerEx.math.algebra import solve_quadratic, evaluate_polynomial
+
+roots = solve_quadratic(1, -3, 2)   # [1.0, 2.0]
+value = evaluate_polynomial([1, -3, 2], 4)  # 6</code></pre><p>For a quadratic equation with no real roots, <code>solve_quadratic</code> returns an empty list. When the leading coefficient is zero, it falls back to the linear solver.</p></section>
+<section class="doc-section"><h2>Calculus and integration</h2><p><code>BinerEx.math.calculus</code> provides numerical finite-difference derivatives and midpoint-rule integration.</p><pre><code>from BinerEx.math.calculus import derivative, second_derivative, integrate
+
+f = lambda x: x * x
+slope = derivative(f, 3)              # approximately 6
+curvature = second_derivative(f, 3)   # approximately 2
+area = integrate(f, 0, 1, steps=1000) # approximately 1/3</code></pre><p><code>derivative</code> and <code>second_derivative</code> use finite differences with a configurable step. <code>integrate</code> uses midpoint rectangles with a configurable number of steps; it is a numerical approximation, not symbolic integration.</p>
+<p><code>BinerEx.math.integration</code> offers <code>trapezoid(function, a, b, steps=1000)</code> and <code>simpson(function, a, b, steps=100)</code>. Simpson's method requires an even step count of at least two.</p></section>
+<section class="doc-section"><h2>Matrices and linear algebra</h2><p><code>BinerEx.math.matrix</code> provides <code>transpose(matrix)</code>, <code>multiply(a, b)</code>, <code>identity(size)</code>, and <code>determinant(matrix)</code>. Matrix multiplication validates rectangular dimensions; the determinant helper requires a square matrix and uses a recursive expansion method.</p><pre><code>from BinerEx.math.matrix import multiply, transpose, determinant
+
+product = multiply([[1, 2]], [[3], [4]])  # [[11]]
+transposed = transpose([[1, 2], [3, 4]])
+det = determinant([[1, 2], [3, 4]])      # -2</code></pre></section>
+<section class="doc-section"><h2>Statistics</h2><p><code>BinerEx.math.statistics.describe(values)</code> returns a dictionary with <code>count</code>, <code>mean</code>, <code>median</code>, <code>min</code>, <code>max</code>, and sample standard deviation <code>stdev</code> (zero for a one-item dataset). <code>percentile(values, percent)</code> uses linear interpolation between adjacent sorted values.</p><pre><code>from BinerEx.math.statistics import describe, percentile
+
+summary = describe([2, 4, 4, 8])
+p90 = percentile([2, 4, 4, 8], 90)</code></pre></section>
+<section class="doc-section"><h2>Mathematics module families</h2><p>The registered modules are arithmetic, algebra, calculus, combinatorics, complex numbers, constants, differentiation, distributions, equations, finance, fractions, geometry, integration, interpolation, linear algebra, matrices, number theory, numerical methods, optimization, probability, random values, regression, sequences, sets, statistics, trigonometry, units, vectors, transforms, and analysis.</p><p>Some catalogue modules expose a common feature interface and a lightweight domain-specific <code>build()</code> operation; they should not be assumed to provide a complete computer algebra system, symbolic solver, or arbitrary-precision numerical engine. Check the public functions available in the specific module before depending on an algorithm.</p><a class="inline-cta" href="./modules.html#math">Browse all 30 math modules →</a></section>
+<footer class="site-footer"><p><strong>BinerEx 2.0.0</strong> · HERE'S THE FUTURE.</p><p>Documentation for the published Python package. <a href="https://github.com/hirad990/BinerEx">View source</a> · <a href="https://pypi.org/project/binerex/">Install from PyPI</a></p><p class="muted">© BinerEx · Built with semantic HTML, CSS and vanilla JavaScript.</p></footer>
+</main></div>
+<script src="./assets/app.js" defer></script>
+</body></html>

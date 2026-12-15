@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Data, Security and Networking | BinerEx 2.0 Documentation</title>
+<meta name="description" content="Overview of BinerEx data processing, security, and networking feature modules, including password hashing, token signing, and safe integration boundaries.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://hirad990.github.io/BinerEx/data-security-networking.html">
+<link rel="stylesheet" href="./assets/styles.css">
+<meta name="theme-color" content="#090b14">
+<meta property="og:type" content="article"><meta property="og:site_name" content="BinerEx Documentation"><meta property="og:title" content="Data, Security and Networking | BinerEx"><meta property="og:description" content="Overview of BinerEx data processing, security, and networking feature modules, including password hashing, token signing, and safe integration boundaries."><meta property="og:url" content="https://hirad990.github.io/BinerEx/data-security-networking.html">
+<meta name="twitter:card" content="summary"><meta name="twitter:title" content="Data, Security and Networking | BinerEx"><meta name="twitter:description" content="Overview of BinerEx data processing, security, and networking feature modules, including password hashing, token signing, and safe integration boundaries.">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"Data, Security and Networking","description":"Overview of BinerEx data processing, security, and networking feature modules, including password hashing, token signing, and safe integration boundaries.","url":"https://hirad990.github.io/BinerEx/data-security-networking.html","inLanguage":"en","about":{"@type":"SoftwareApplication","name":"BinerEx","softwareVersion":"2.0.0","applicationCategory":"DeveloperApplication","operatingSystem":"Cross-platform","url":"https://hirad990.github.io/BinerEx/"}}</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+<a class="brand" href="./index.html"><span class="brand-mark">B</span><span>BinerEx <small>DOCUMENTATION</small></span></a>
+<button class="nav-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+<nav class="primary-nav" aria-label="Primary navigation">
+<a href="./getting-started.html">Get started</a><a href="./core.html">Core API</a><a href="./frontend.html">Frontend</a><a href="./backend.html">Backend</a><a href="./math.html">Mathematics</a><a href="./data-security-networking.html">Data & security</a><a href="./devtools.html">Dev tools</a><a href="./modules.html">All 200 modules</a>
+</nav>
+<a class="github-link" href="https://github.com/hirad990/BinerEx" target="_blank" rel="noopener">GitHub ↗</a></header>
+<div class="page-frame">
+<aside class="sidebar" aria-label="Documentation sections"><div class="side-label">DOCUMENTATION</div>
+<a href="./getting-started.html">Getting started</a><a href="./core.html">Core utilities</a><a href="./frontend.html">Web frontend</a><a href="./backend.html">Web backend</a><a href="./math.html">Mathematics</a><a href="./data-security-networking.html">Data, security & network</a><a href="./devtools.html">Developer tools</a><a href="./modules.html">Module reference</a>
+<div class="side-label">PROJECT</div><a href="https://pypi.org/project/binerex/" target="_blank" rel="noopener">PyPI package ↗</a><a href="https://github.com/hirad990/BinerEx" target="_blank" rel="noopener">Source repository ↗</a>
+<div class="side-note"><strong>Version 2.0.0</strong><br>Python 3.10+<br>Standard-library runtime</div></aside>
+<main id="main" class="content">
+<div class="breadcrumbs"><a href="./index.html">Docs</a><span>/</span><span>Data, Security and Networking</span></div>
+
+<header class="page-title"><span class="eyebrow">DATA & PLATFORM BUILDING BLOCKS</span><h1>Data, security and networking</h1><p>Explore the registered module families and understand which helpers are primitives rather than complete security or infrastructure systems.</p></header>
+<section class="doc-section"><h2>Data modules (20)</h2><p>The data namespace contains modules for JSON, CSV, XML, TOML, serialization, schemas, tables, dataframe-like structures, querying, pipelines, transformations, merging, diffing, trees, graphs, caches, compression, encoding, decoding, and validation.</p><p>Each module is importable through its full path, for example <code>BinerEx.data.json</code> or <code>BinerEx.data.csv</code>. Feature modules expose the shared contract described in the <a href="./modules.html#shared-contract">module reference</a>; do not assume that a module automatically offers the complete API of a specialist third-party library.</p></section>
+<section class="doc-section"><h2>Security modules (15)</h2><p>Registered security areas include auditing, certificates, encryption, hashing, headers, HMAC, password tooling, permissions, policies, redaction, sanitization, secrets, signing, tokens, and validation.</p><h3>Use the dedicated crypto utilities correctly</h3><p>The original <code>BinerEx.crypto</code> utility implements SHA digests, secure random tokens, constant-time comparison, and salted scrypt password hashes. For password storage, use the password hashing API and verify with the paired function:</p><pre><code>from BinerEx.crypto import hash_password, verify_password
+
+stored = hash_password("a unique passphrase")
+assert verify_password("a unique passphrase", stored)</code></pre><div class="notice notice-warn"><strong>Cryptography boundary:</strong> a digest is not encryption. A signed token provides integrity/authenticity but does not hide its payload. The presence of an <code>encryption</code> or <code>certificates</code> module in the registry does not mean the package is a full key-management system or a substitute for a reviewed cryptographic library. Review the exact implementation and threat model before production use.</div></section>
+<section class="doc-section"><h2>Networking modules (15)</h2><p>Networking paths cover clients, cookies, DNS, headers, HTTP, IP address helpers, multipart messages, retries, backoff, sockets, URLs, WebSockets, content types, proxies, and responses. These are organized as feature modules; the module catalogue provides the exact import paths.</p><p>Use timeouts, certificate validation, input bounds, and careful error handling when building networked services. Do not treat a helper name as a guarantee of production-grade protocol coverage.</p></section>
+<section class="doc-section"><h2>Security and reliability checklist</h2><ul><li>Keep application secrets outside source control and use high-entropy values.</li><li>Use HTTPS and enforce expiry, rotation, and revocation where your application requires them.</li><li>Validate and authorize every request; CORS is not an authorization mechanism.</li><li>Remember that the built-in rate limiter is process-local and in-memory.</li><li>Escape untrusted HTML and never treat user-provided values as trusted markup or script.</li><li>Test error paths and edge cases, and obtain a security review before a sensitive production deployment.</li></ul></section>
+<section class="doc-section"><h2>Open the complete catalogue</h2><p>Browse all 20 data modules, 15 security modules, and 15 networking modules in the <a href="./modules.html#data">module reference</a>.</p></section>
+<footer class="site-footer"><p><strong>BinerEx 2.0.0</strong> · HERE'S THE FUTURE.</p><p>Documentation for the published Python package. <a href="https://github.com/hirad990/BinerEx">View source</a> · <a href="https://pypi.org/project/binerex/">Install from PyPI</a></p><p class="muted">© BinerEx · Built with semantic HTML, CSS and vanilla JavaScript.</p></footer>
+</main></div>
+<script src="./assets/app.js" defer></script>
+</body></html>

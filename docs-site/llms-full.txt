@@ -1,0 +1,79 @@
+BINEREX 2.0.0 — FULL TEXT GUIDE
+================================
+
+IDENTITY
+BinerEx is a modular Python development package. The PyPI distribution is named "binerex"; the Python import package is "BinerEx". Version: 2.0.0. Minimum Python version: 3.10. The pyproject declares no mandatory runtime dependencies.
+
+INSTALLATION
+python -m pip install --upgrade binerex
+
+IMPORT AND VERIFY
+import BinerEx
+print(BinerEx.__version__)
+from BinerEx.module_registry import list_modules, load_module, verify_modules
+print(len(list_modules()))  # 200
+print(verify_modules())
+
+MODULE COUNTS
+50 BinerEx.web.frontend modules.
+50 BinerEx.web.backend modules.
+30 BinerEx.math modules.
+20 BinerEx.data modules.
+15 BinerEx.security modules.
+15 BinerEx.network modules.
+20 BinerEx.devtools modules.
+Total: 200 registered feature modules.
+
+SHARED FEATURE CONTRACT
+Each registered module exposes describe(), normalize(value), validate(value), and build(value=None, **options). describe returns category/module/qualified_name. normalize and validate use category-level behavior. build provides lightweight category- and module-specific construction. These common methods do not imply that every module has a complete specialist implementation. Some modules have dedicated functions and classes; refer to the HTML documentation and source code for the precise contract.
+
+CORE API
+Top-level helpers include parse, foreach, do_while, do_while_val, map_, filter_, reduce_, find_, some_, every_, includes, keys, values, entries, assign, typeof, is_nullish, coalesce, ternary, range_, and ClassMaker.
+BinerEx.text offers Unicode-aware normalization, word operations, case conversion, slugify, accent removal, masking, ANSI stripping and wrapping.
+BinerEx.collections offers chunk, flatten, unique, group_by, partition, pluck, compact, frequencies, pick, omit, deep_merge, first and last.
+BinerEx.validators offers email, URL, IP, UUID, JSON, slug, hex-color and port validation plus a basic local password-strength estimate.
+BinerEx.crypto offers SHA-256/SHA-512, file SHA-256, secure tokens, random strings, constant-time comparison and salted scrypt password hash/verify.
+
+FRONTEND
+BinerEx.web.frontend.html: escape(value), element(tag, content="", attrs=None, **attributes), text_element(tag, value="", **attrs), document(title, body, lang="en", head=""). element content is raw markup; escape untrusted text first.
+BinerEx.web.frontend.css: declarations, rule, media_query, minify.
+BinerEx.web.frontend.forms: validate_required, validate_email, validate_length, form.
+BinerEx.web.frontend.templates: render(source, context=None, strict=True), TemplateEngine.
+BinerEx.web.frontend.routing: normalize_path, match.
+Frontend catalogue: accessibility, animations, assets, attributes, breakpoints, bundler, cache, charts, colors, components, cookies, css, csp, data, dialogs, dom, events, forms, html, icons, images, inputs, layouts, links, localization, markdown, manifest, metadata, navigation, notifications, pagination, performance, prefetch, responsive, routing, seo, snippets, spa, state, storage, styles, svg, tables, templates, themes, typography, urls, validation, versioning, widgets.
+
+BACKEND
+BinerEx.web.backend.app.Application supports route(method,path), get, post, put, delete, add_middleware, dispatch and WSGI __call__.
+Router supports named route parameters. Request.from_environ parses WSGI environment, headers, query string and body. Response has json, html and wsgi helpers.
+Selected helpers: auth.sign/verify for HMAC signed payloads (not JWT, not encryption); sessions.dumps/loads for HMAC-signed JSON dictionary content (not encryption); csrf.generate/verify; cors.headers; RateLimiter (in-memory, per process); database.connect and transaction (SQLite context managers).
+The WSGI application is a minimal foundation and is not a complete production web framework.
+
+MATHEMATICS
+Algebra: solve_linear, solve_quadratic, evaluate_polynomial.
+Calculus: derivative and second_derivative use finite differences; integrate uses midpoint rectangles.
+Integration: trapezoid and simpson (Simpson requires an even step count >= 2).
+Matrix: transpose, multiply, identity, determinant (square matrix required; recursive expansion).
+Statistics: describe and percentile.
+The 30 registered math modules also include arithmetic, combinatorics, complex, constants, differentiation, distributions, equations, finance, fractions, geometry, interpolation, linear_algebra, number_theory, numerical, optimization, probability, random, regression, sequences, sets, trigonometry, units, vectors, transforms and analysis.
+
+DATA / SECURITY / NETWORKING / DEVELOPER TOOLS
+Data module names cover JSON, CSV, XML, TOML, serialization, schema, table, dataframe, query, pipeline, transform, merge, diff, tree, graph, cache, compression, encoding, decoding and validation.
+Security module names cover audit, certificates, encryption, hashing, headers, HMAC, passwords, permissions, policies, redaction, sanitization, secrets, signing, tokens and validation.
+Networking modules cover client, cookies, DNS, headers, HTTP, IP, multipart, retry, backoff, sockets, URL, WebSocket, content types, proxy and response.
+Developer tools modules cover benchmarks, profiling, testing, fixtures, plugins, introspection, typing, metadata, packaging, versioning, logging, tracing, diagnostics, environment, subprocess, paths, project, CLI, docs and scaffold.
+
+SECURITY NOTES
+HMAC signatures provide authenticity/integrity but not confidentiality. Keep high-entropy secrets outside source control and enforce application-specific expiry/rotation. A digest is not encryption. The legacy BinerEx.db.Database XOR storage is obfuscation, not encryption. BinerEx.system.run executes operating-system commands; only run commands the application intentionally trusts. CORS is not authorization. The memory-based rate limiter is not shared across worker processes. HTML element content may be raw markup. Use production-grade WSGI hosting and application-specific security controls.
+
+CLI
+binerex --version
+binerex info
+binerex modules
+binerex check
+binerex slugify "A Beautiful Project"
+
+OFFICIAL LINKS
+Documentation root: https://hirad990.github.io/BinerEx/
+Repository: https://github.com/hirad990/BinerEx
+PyPI: https://pypi.org/project/binerex/
+Issues: https://github.com/hirad990/BinerEx/issues

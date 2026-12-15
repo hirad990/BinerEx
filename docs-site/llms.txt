@@ -1,0 +1,31 @@
+# BinerEx Documentation
+
+> Official documentation for BinerEx 2.0.0, a modular Python package with 200 registered feature modules. Python 3.10+. Install with `python -m pip install binerex`; import with `import BinerEx`.
+
+## Key facts
+- PyPI distribution: binerex
+- Python import package: BinerEx
+- Current documented version: 2.0.0
+- Runtime dependencies: no mandatory third-party dependencies
+- Registry: 200 importable modules (50 frontend, 50 backend, 30 math, 20 data, 15 security, 15 networking, 20 developer tools)
+- Shared registered-module API: describe(), normalize(), validate(), build()
+- Some modules expose deeper specialized APIs; not all 200 are full independent frameworks.
+
+## Documentation pages
+- [Home](https://hirad990.github.io/BinerEx/)
+- [Getting started](https://hirad990.github.io/BinerEx/getting-started.html)
+- [Core API](https://hirad990.github.io/BinerEx/core.html)
+- [Frontend utilities](https://hirad990.github.io/BinerEx/frontend.html)
+- [Backend and WSGI](https://hirad990.github.io/BinerEx/backend.html)
+- [Mathematics](https://hirad990.github.io/BinerEx/math.html)
+- [Data, security and networking](https://hirad990.github.io/BinerEx/data-security-networking.html)
+- [Developer tools](https://hirad990.github.io/BinerEx/devtools.html)
+- [All 200 modules](https://hirad990.github.io/BinerEx/modules.html)
+- [Examples and recipes](https://hirad990.github.io/BinerEx/examples.html)
+
+## Primary external resources
+- [PyPI] (https://pypi.org/project/binerex/)
+- [GitHub source] (https://github.com/hirad990/BinerEx)
+- [Issue tracker] (https://github.com/hirad990/BinerEx/issues)
+
+For comprehensive context in plain text, see [llms-full.txt](https://hirad990.github.io/BinerEx/llms-full.txt).
