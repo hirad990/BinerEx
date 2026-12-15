@@ -4,17 +4,14 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "binerex"
-version = "1.0.0"
-description = "A modular Python toolkit for text, collections, validation, cryptography, files, terminal UI, math, and more."
+version = "2.0.0"
+description = "A modular Python development framework with 200 frontend, backend, math, data, security, network and developer-tool modules."
 readme = "README.md"
 requires-python = ">=3.10"
 authors = [{ name = "Hirad" }]
-keywords = [
-  "utilities", "toolkit", "text", "collections", "terminal",
-  "validation", "cryptography", "filesystem", "geometry"
-]
+keywords = ["framework", "modular", "web-development", "frontend", "backend", "math", "data", "security", "network", "developer-tools"]
 classifiers = [
-  "Development Status :: 5 - Production/Stable",
+  "Development Status :: 4 - Beta",
   "Environment :: Console",
   "Intended Audience :: Developers",
   "Operating System :: OS Independent",
@@ -25,7 +22,7 @@ classifiers = [
   "Programming Language :: Python :: 3.12",
   "Programming Language :: Python :: 3.13",
   "Topic :: Software Development :: Libraries :: Python Modules",
-  "Topic :: Utilities"
+  "Topic :: Internet :: WWW/HTTP :: WSGI :: Application"
 ]
 dependencies = []
 

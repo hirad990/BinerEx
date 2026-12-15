@@ -1,0 +1,71 @@
+from __future__ import annotations
+import io
+import pytest
+from BinerEx import __version__
+from BinerEx.module_registry import MODULES,WEB_FRONTEND_MODULES,WEB_BACKEND_MODULES,verify_modules
+from BinerEx.web.frontend.html import document,element,text_element
+from BinerEx.web.frontend.css import rule,minify
+from BinerEx.web.frontend.templates import render
+from BinerEx.web.backend.app import Application
+from BinerEx.web.backend.responses import Response
+from BinerEx.web.backend.rate_limit import RateLimiter
+from BinerEx.web.backend.csrf import generate,verify
+from BinerEx.web.backend.sessions import dumps,loads
+from BinerEx.math.algebra import solve_quadratic
+from BinerEx.math.calculus import derivative,integrate
+from BinerEx.math.matrix import multiply
+from BinerEx.math.statistics import describe
+
+def test_version_and_catalogue():
+    assert __version__=="2.0.0"
+    assert len(MODULES)==200
+    assert len(WEB_FRONTEND_MODULES)==50
+    assert len(WEB_BACKEND_MODULES)==50
+    assert verify_modules()=={"total":200,"frontend":50,"backend":50,"core":100,"loaded":200}
+
+def test_frontend_escapes_text_and_attributes():
+    assert text_element("p","<safe>")=="<p>&lt;safe&gt;</p>"
+    assert "onclick" not in element("div","ok",attrs={"onclick":"alert(1)"})
+    assert "BinerEx" in document("BinerEx","<main></main>")
+    assert rule(".card",{"padding":"1rem"})==".card{padding:1rem}"
+    assert minify(".x { color: red; }")==".x{color:red;}"
+    assert render("<h1>$title</h1>",{"title":"<x>"})=="<h1>&lt;x&gt;</h1>"
+
+def test_backend_wsgi_app():
+    app=Application()
+    @app.get("/users/{user_id}")
+    def user(request,user_id): return Response.json({"id":user_id})
+    captured={}
+    def start(status,headers): captured.update(status=status,headers=dict(headers))
+    body=b"".join(app({"REQUEST_METHOD":"GET","PATH_INFO":"/users/42","QUERY_STRING":"","CONTENT_LENGTH":"0","wsgi.input":io.BytesIO()},start))
+    assert captured["status"].startswith("200")
+    assert b'"id":"42"' in body
+
+def test_math_modules():
+    assert solve_quadratic(1,-3,2)==[1.0,2.0]
+    assert derivative(lambda x:x*x,3)==pytest.approx(6,abs=1e-4)
+    assert integrate(lambda x:x,0,1)==pytest.approx(.5,abs=1e-4)
+    assert multiply([[1,2]],[[3],[4]])==[[11]]
+    assert describe([1,2,3])["mean"]==2
+
+def test_security_and_backend_helpers():
+    token=generate("secret")
+    assert verify(token,"secret")
+    assert not verify(token,"wrong")
+    session=dumps({"user_id":7},"secret")
+    assert loads(session,"secret")=={"user_id":7}
+    assert loads(session,"wrong") is None
+    limiter=RateLimiter(2,10)
+    assert limiter.allow("u",now=0)
+    assert limiter.allow("u",now=1)
+    assert not limiter.allow("u",now=2)
+    assert limiter.allow("u",now=11)
+
+def test_feature_module_contracts():
+    from BinerEx.web.frontend.accessibility import describe as describe_a11y,validate as validate_a11y
+    from BinerEx.web.backend.jobs import build as build_job
+    from BinerEx.data.json import build as build_json
+    assert describe_a11y()["qualified_name"]=="web/frontend.accessibility"
+    assert validate_a11y({"aria-label":"Save"})
+    assert build_job({"task":"index"})["status"]=="queued"
+    assert build_json({"ok":True})=='{"ok":true}'

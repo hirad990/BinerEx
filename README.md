@@ -2,216 +2,171 @@
 
 <img src="image.png" width="180" alt="BinerEx logo">
 
-# ⚡ BinerEx
+# ⚡ BinerEx 2.0.0
 
 ### HERE'S THE FUTURE.
 
-**A modular Python toolkit. Built to make everyday development cleaner, faster, and more expressive.**
+**A modular Python development framework — 200 importable feature modules, one consistent toolkit.**
 
-[![PyPI version](https://img.shields.io/pypi/v/binerex?style=for-the-badge&color=805AD5)](https://pypi.org/project/binerex/)
+[![PyPI](https://img.shields.io/pypi/v/binerex?style=for-the-badge&color=805AD5)](https://pypi.org/project/binerex/)
 [![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
+[![Modules](https://img.shields.io/badge/modules-200-0EA5E9?style=for-the-badge)](https://github.com/hirad990/BinerEx)
 [![Tests](https://img.shields.io/github/actions/workflow/status/hirad990/BinerEx/test.yml?branch=master&style=for-the-badge&logo=github-actions&label=tests)](https://github.com/hirad990/BinerEx/actions)
-[![License](https://img.shields.io/badge/license-not--specified-lightgrey?style=for-the-badge)](https://github.com/hirad990/BinerEx)
 
-[Documentation](#-modules) · [Quick start](#-quick-start) · [Examples](#-examples) · [Report an issue](https://github.com/hirad990/BinerEx/issues)
+[Quick start](#quick-start) · [Web development](#web-development) · [Mathematics](#mathematics) · [Module catalogue](#module-catalogue)
 
 </div>
 
 ---
 
-## ✨ What is BinerEx?
+## What is BinerEx?
 
-BinerEx is a dependency-free Python utility toolkit that brings commonly needed helpers into one consistent package. It combines a compact functional core with dedicated modules for text processing, collections, validation, password hashing, filesystem operations, terminal output, configuration, timing, mathematics, geometry, and desktop interfaces.
+BinerEx is a dependency-free Python development framework. Version 2.0 expands the original utility toolkit into frontend and backend web development, mathematics, data processing, security, networking, and developer tooling while preserving the original 1.x helper APIs.
 
-- **Modular:** import only the tools your project needs.
-- **Lightweight:** no mandatory third-party runtime dependencies.
-- **Unicode-friendly:** practical text helpers work with non-ASCII text.
-- **Cross-platform:** designed for Windows, Linux, and macOS.
-- **Lazy imports:** desktop modules are not loaded when you only import the package core.
+- **200 new importable feature modules:** exactly 50 frontend, 50 backend, and 100 cross-discipline modules.
+- **Web foundation:** HTML/CSS helpers, templates, route matching, WSGI application, request/response primitives, middleware, HMAC-signed tokens, sessions, CSRF, CORS, SQLite transactions, and rate limiting.
+- **Expanded mathematics:** algebra, calculus, numerical integration, linear algebra, matrices, statistics, probability, finance, geometry, vectors, and more.
+- **No mandatory third-party runtime dependencies:** based on the Python standard library.
+- **Lazy imports:** optional desktop modules remain unloaded unless requested.
+- **Python 3.10+:** cross-platform package with typed-package marker.
 
-## 📦 Installation
+## Installation
 
-```bash
-python -m pip install binerex
-```
-
-Upgrade:
-
-```bash
+~~~bash
 python -m pip install --upgrade binerex
-```
+~~~
 
-BinerEx 1.0.0 requires **Python 3.10 or newer**.
+## Quick start
 
-## 🚀 Quick start
+~~~python
+from BinerEx import text, collections, crypto
+from BinerEx.module_registry import verify_modules
 
-```python
-from BinerEx import text, collections, validators, crypto
-
-# Unicode-friendly text tools
-print(text.slugify("Hello, BinerEx World!"))
-print(text.camel_case("hello_world"))
-print(text.word_count("Build something remarkable."))
-
-# Collection helpers
+print(text.slugify("Build the future with BinerEx"))
 print(collections.chunk([1, 2, 3, 4, 5], 2))
-print(collections.unique([1, 1, 2, 3, 3]))
 
-# Validate common input
-print(validators.is_email("developer@example.com"))
-print(validators.is_url("https://example.com"))
+stored = crypto.hash_password("a long unique passphrase")
+assert crypto.verify_password("a long unique passphrase", stored)
 
-# Hash and verify a password
-stored_hash = crypto.hash_password("correct horse battery staple")
-print(crypto.verify_password("correct horse battery staple", stored_hash))
-```
+print(verify_modules())
+~~~
 
-## 🧩 Modules
+## Web development
 
-| Module | What it provides |
-|---|---|
-| `BinerEx.text` | Unicode-aware word tools, case conversion, slugify, truncation, masking, wrapping, palindrome checks |
-| `BinerEx.collections` | Chunking, flattening, grouping, partitioning, unique values, deep merge, pick/omit |
-| `BinerEx.validators` | Email, URL, IP, UUID, JSON, slug, color and port validation |
-| `BinerEx.crypto` | SHA-256/SHA-512, file checksums, secure tokens, scrypt password hashing |
-| `BinerEx.timing` | Stopwatch, laps, duration formatting and callable timing |
-| `BinerEx.decorators` | Retry with backoff, memoization, deprecation warnings, call counting and timing |
-| `BinerEx.filesystem` | Atomic text/JSON writes, safe paths, file discovery, size formatting and checksums |
-| `BinerEx.console` | ANSI color, RGB and gradient text, boxes, progress bars and a small Console class |
-| `BinerEx.config` | Simple .env loading and typed environment-backed configuration |
-| `BinerEx.math` | Numeric helpers and geometric shapes |
-| `BinerEx.utils` | Convenience facade for frequently used text, collection and filesystem methods |
-| `BinerEx.color` | Legacy ANSI color constants |
-| `BinerEx.font` | Unicode font-style transformations |
-| `BinerEx.db` | Legacy JSON file database with a query-like API |
-| `BinerEx.system` | Platform, file, clipboard and event-bus helpers |
-| `BinerEx.graphic` | Tkinter-based desktop widgets and windows |
+### Backend: WSGI application
 
-The package core also retains the original helpers: `parse`, `foreach`, `do_while`, `map_`, `filter_`, `reduce_`, `find_`, `some_`, `every_`, `ClassMaker`, and more.
+~~~python
+from BinerEx.web.backend.app import Application
+from BinerEx.web.backend.responses import Response
 
-## 💡 Examples
+app = Application()
 
-### Text transformations
+@app.get("/hello/{name}")
+def hello(request, name):
+    return Response.json({"message": f"Hello, {name}!"})
+~~~
 
-```python
-from BinerEx import text
+Run it with a WSGI server:
 
-text.snake_case("BinerExPowerTools")  # "biner_ex_power_tools"
-text.kebab_case("A Beautiful Project") # "a-beautiful-project"
-text.truncate("A long description", 10) # "A long des…"
-text.mask("1234567890", visible_start=2, visible_end=2) # "12******90"
-text.is_palindrome("Never odd or even") # True
-```
+~~~python
+from wsgiref.simple_server import make_server
+from myapp import app
 
-### Password hashing
+with make_server("127.0.0.1", 8000, app) as server:
+    server.serve_forever()
+~~~
 
-```python
-from BinerEx.crypto import hash_password, verify_password
+The backend foundation includes named route parameters, WSGI request parsing, response helpers, middleware composition, signed session serialization, CSRF helpers, CORS headers, SQLite transaction helpers, and a sliding-window in-memory rate limiter. The included app is deliberately small: deploy behind a production-grade WSGI server and add app-specific authentication, authorization, logging, observability, and operational safeguards.
 
-encoded = hash_password("use-a-long-unique-password")
-assert verify_password("use-a-long-unique-password", encoded)
-assert not verify_password("another-password", encoded)
-```
+### Frontend: HTML, CSS and templates
 
-BinerEx uses Python's built-in **scrypt** password-hashing implementation. Password hashes are salted and should be stored as returned; do not replace them with a fast hash such as plain SHA-256.
+~~~python
+from BinerEx.web.frontend.html import document, element, text_element
+from BinerEx.web.frontend.css import rule
+from BinerEx.web.frontend.templates import render
 
-### Stopwatch
+page = document("Hello", element("main", text_element("h1", "BinerEx")))
+card_css = rule(".card", {"padding": "1rem", "border_radius": "12px"})
+html_page = render("<h1>$title</h1>", {"title": "Hello, web"})
+~~~
 
-```python
-from BinerEx.timing import Stopwatch, format_duration
+Text and template values are escaped. Raw HTML passed as an element's content is intentionally treated as markup to support nested elements; escape untrusted content with text_element or escape. Validate user-provided CSS selectors, URLs, and JavaScript according to your application's security policy.
 
-with Stopwatch() as watch:
-    result = sum(range(1_000_000))
+## Mathematics
 
-print(format_duration(watch.elapsed))
-```
+~~~python
+from BinerEx.math.algebra import solve_quadratic
+from BinerEx.math.calculus import derivative, integrate
+from BinerEx.math.matrix import multiply, transpose
+from BinerEx.math.statistics import describe
 
-### Environment configuration
+print(solve_quadratic(1, -3, 2))
+print(derivative(lambda x: x*x, 3))
+print(integrate(lambda x: x*x, 0, 1))
+print(multiply([[1, 2]], [[3], [4]]))
+print(describe([2, 4, 4, 8]))
+~~~
 
-```python
-from BinerEx.config import Config, load_env
+## Module catalogue
 
-load_env(".env")  # existing process variables are not overwritten by default
-settings = Config(prefix="APP_")
+| Area | Module families | Count |
+|---|---|---:|
+| Web frontend | accessibility, animations, assets, CSS, forms, HTML, routing, SEO, templates, state, SVG, themes, and more | 50 |
+| Web backend | WSGI app, API, auth, routing, requests, responses, middleware, database, sessions, CORS, CSRF, jobs, and more | 50 |
+| Mathematics | arithmetic, algebra, calculus, combinatorics, complex numbers, geometry, integration, matrices, probability, statistics, vectors, and more | 30 |
+| Data | JSON, CSV, XML, TOML, schemas, tables, queries, pipelines, graphs, compression, encoding, and more | 20 |
+| Security | audit, certificates, hashing, HMAC, password tooling, policies, sanitization, signatures, tokens, and more | 15 |
+| Networking | HTTP, URL, DNS, sockets, multipart, retries, proxies, WebSocket helpers, and more | 15 |
+| Developer tools | benchmarks, profiling, testing, fixtures, plugins, introspection, typing, metadata, packaging, diagnostics, scaffolding, and more | 20 |
 
-debug = settings.get_bool("DEBUG", default=False)
-port = settings.get_int("PORT", default=8000)
-secret = settings.require("SECRET_KEY")
-```
+Discover and load modules programmatically:
 
-### Safe path joining and atomic JSON writes
+~~~python
+from BinerEx.module_registry import list_modules, load_module, verify_modules
 
-```python
-from BinerEx.filesystem import safe_join, write_json, read_json
+print(len(list_modules()))  # 200
+html_tools = load_module("BinerEx.web.frontend.html")
+print(verify_modules())
+~~~
 
-destination = safe_join("data", "users", "settings.json")
-write_json(destination, {"theme": "dark", "language": "en"})
-settings = read_json(destination)
-```
+Every feature module exposes a common API (describe, normalize, validate, build). Modules with deeper domain behavior additionally expose focused APIs documented in their module source and examples. The catalogue can be imported and verified with binerex check.
 
-### Terminal output
+## CLI
 
-```python
-from BinerEx.console import Console, gradient, progress_bar
-
-print(gradient("BINEREX", enabled=True))
-print(progress_bar(7, 10))
-console = Console()
-console.success("Build completed")
-console.info("Ready for the next task")
-```
-
-### Geometry and math
-
-```python
-from BinerEx.math import Circle, Rectangle, Triangle, clamp, lerp
-
-print(Circle(5).area())
-print(Rectangle(8, 3).perimeter())
-print(Triangle(3, 4, 5).area())
-print(clamp(120, 0, 100))
-print(lerp(0, 100, 0.25))
-```
-
-## 🖥️ Command line
-
-After installation:
-
-```bash
+~~~bash
 binerex --version
 binerex info
+binerex modules
+binerex check
 binerex slugify "A Beautiful Project"
-```
+~~~
 
-You can also run the package with:
+## Security notes
 
-```bash
-python -m BinerEx --version
-```
+- BinerEx.crypto password hashing uses salted scrypt. Do not replace password hashing with a fast digest.
+- The web token and session helpers use HMAC signatures, not encryption. Keep high-entropy secrets outside source control and enforce your own expiry/rotation policy.
+- CSRF, CORS, rate limiting, and sanitization helpers are building blocks, not a complete security audit.
+- The legacy BinerEx.db.Database XOR storage format is obfuscation, not encryption. Never store secrets in it.
+- BinerEx.system.run executes operating-system commands; only run commands your application intentionally trusts.
+- The WSGI app and in-memory rate limiter are lightweight foundations, not substitutes for hardened production infrastructure.
 
-## 🔐 Security notes
+## Development
 
-- The new `BinerEx.crypto` password API uses salted scrypt hashes; it does **not** provide general-purpose file encryption.
-- The legacy `BinerEx.db.Database` storage format uses a repeating XOR operation with Base64 encoding. That is **obfuscation, not secure encryption**. Do not store passwords, API keys, personal records, or other sensitive data in it.
-- `BinerEx.system.run` executes operating-system commands. Only pass commands and arguments that your application intentionally trusts.
-- `BinerEx.filesystem.safe_join` helps constrain paths beneath a chosen root, but applications should still apply their own permissions and access-control rules.
-
-## 🧪 Development
-
-```bash
+~~~bash
 git clone https://github.com/hirad990/BinerEx.git
 cd BinerEx
-python -m pip install -e ".[test]"
+python -m pip install -e ".[dev]"
+python -m compileall -q BinerEx
 python -m pytest
-```
+python -m build
+python -m twine check dist/*
+~~~
 
-The GitHub Actions test workflow checks Python 3.10, 3.11, 3.12 and 3.13.
+## Project
 
-## 🧭 Project
-
-- **Repository:** https://github.com/hirad990/BinerEx
-- **Issues:** https://github.com/hirad990/BinerEx/issues
-- **Package:** https://pypi.org/project/binerex/
+- Repository: https://github.com/hirad990/BinerEx
+- PyPI: https://pypi.org/project/binerex/
+- Issues: https://github.com/hirad990/BinerEx/issues
 
 <div align="center">
 

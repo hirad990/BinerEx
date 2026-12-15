@@ -9,8 +9,8 @@ from copy import deepcopy
 from importlib import import_module
 from inspect import signature
 
-__version__ = "1.0.0"
-__version_info__ = (1, 0, 0)
+__version__ = "2.0.0"
+__version_info__ = (2, 0, 0)
 
 
 def parse(*args):
@@ -249,6 +249,7 @@ _MODULES = {
     "color", "db", "font", "graphic", "system",
     "text", "collections", "validators", "crypto", "timing",
     "decorators", "filesystem", "console", "config", "math", "cli",
+    "web", "data", "security", "network", "devtools", "module_registry",
 }
 
 

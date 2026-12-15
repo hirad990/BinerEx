@@ -11,8 +11,8 @@ from BinerEx.math import Circle, Rectangle, Triangle, clamp, fibonacci, is_prime
 
 
 def test_version_and_lazy_modules():
-    assert BinerEx.__version__ == "1.0.0"
-    assert BinerEx.__version_info__ == (1, 0, 0)
+    assert BinerEx.__version__ == "2.0.0"
+    assert BinerEx.__version_info__ == (2, 0, 0)
     assert text.slugify("BinerEx Is Great") == "binerex-is-great"
 
 
