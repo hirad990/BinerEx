@@ -25,7 +25,11 @@ def test_version_and_catalogue():
     assert len(MODULES) == 200
     assert len(WEB_FRONTEND_MODULES) == 50
     assert len(WEB_BACKEND_MODULES) == 50
-    assert verify_modules() == {"total": 200, "frontend": 50, "backend": 50, "core": 100, "loaded": 200}\n    report = module_report()\n    assert report["total"] == 200\n    assert report["generic_adapters"] > 0\n    assert report["module_specific"] + report["generic_adapters"] == 200
+    assert verify_modules() == {"total": 200, "frontend": 50, "backend": 50, "core": 100, "loaded": 200}
+    report = module_report()
+    assert report["total"] == 200
+    assert report["generic_adapters"] > 0
+    assert report["module_specific"] + report["generic_adapters"] == 200
 
 
 def test_frontend_escapes_text_and_attributes():
@@ -125,6 +129,7 @@ def test_optional_authenticated_encryption():
 def test_feature_module_contracts():
     from BinerEx.web.frontend.accessibility import describe as describe_a11y, validate as validate_a11y
     from BinerEx.web.backend.jobs import build as build_job
-    assert describe_a11y()["qualified_name"] == "web/frontend.accessibility"\n    assert describe_a11y()["implementation"] == "generic-adapter"
+    assert describe_a11y()["qualified_name"] == "web/frontend.accessibility"
+    assert describe_a11y()["implementation"] == "generic-adapter"
     assert validate_a11y({"aria-label": "Save"})
     assert build_job({"task": "index"})["status"] == "queued"
