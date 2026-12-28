@@ -53,7 +53,7 @@ def verify(token, secret, *, now=None):
             return None
         if "exp" in value:
             expiry = float(value["exp"])
-            if not expiry == expiry or expiry <= (time.time() if now is None else now):
+            if not math.isfinite(expiry) or expiry <= (time.time() if now is None else now):
                 return None
         return value
     except (ValueError, TypeError, UnicodeError, json.JSONDecodeError, OverflowError):
