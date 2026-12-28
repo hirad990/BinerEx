@@ -330,12 +330,23 @@ def module_report():
     for name in MODULES:
         module = load_module(name)
         describe = getattr(module, "describe", None)
-        metadata = describe() if callable(describe) else {}
-        entries.append({
+        metadata = {}
+        inspection_error = None
+        if callable(describe):
+            try:
+                candidate = describe()
+                if isinstance(candidate, dict):
+                    metadata = candidate
+            except Exception as exc:
+                inspection_error = type(exc).__name__
+        entry = {
             "name": name,
             "implementation": metadata.get("implementation", "module-specific"),
             "capabilities": metadata.get("capabilities", []),
-        })
+        }
+        if inspection_error:
+            entry["metadata_error"] = inspection_error
+        entries.append(entry)
     adapters = sum(item["implementation"] == "generic-adapter" for item in entries)
     return {
         "total": len(entries),
