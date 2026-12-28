@@ -1,61 +1,87 @@
-<div align="center">
+# BinerEx 2.1.0
 
-<img src="image.png" width="180" alt="BinerEx logo">
+A Python toolkit that combines the original utility API with a lightweight WSGI foundation, mathematics helpers, and a growing set of domain modules.
 
-# ⚡ BinerEx 2.0.0
+[![PyPI](https://img.shields.io/pypi/v/binerex)](https://pypi.org/project/binerex/)
+[![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB)](https://www.python.org/)
+[![Tests](https://github.com/hirad990/BinerEx/actions/workflows/test.yml/badge.svg?branch=master)](https://github.com/hirad990/BinerEx/actions)
 
-### HERE'S THE FUTURE.
+- Documentation: https://hirad990.github.io/BinerEx/
+- Repository: https://github.com/hirad990/BinerEx
+- PyPI: https://pypi.org/project/binerex/
 
-**A modular Python development framework — 200 importable feature modules, one consistent toolkit.**
+## Important scope note
 
-[![PyPI](https://img.shields.io/pypi/v/binerex?style=for-the-badge&color=805AD5)](https://pypi.org/project/binerex/)
-[![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
-[![Modules](https://img.shields.io/badge/modules-200-0EA5E9?style=for-the-badge)](https://github.com/hirad990/BinerEx)
-[![Tests](https://img.shields.io/github/actions/workflow/status/hirad990/BinerEx/test.yml?branch=master&style=for-the-badge&logo=github-actions&label=tests)](https://github.com/hirad990/BinerEx/actions)
+The package contains 200 importable module paths in its feature catalogue. **That number is a module count, not a claim that there are 200 independent, production-ready implementations.** Several catalogue entries still use shared generic adapters. Their presence and importability do not imply that they implement the full domain suggested by their names. The project is replacing those adapters with tested, purpose-built APIs over time. See the changelog and module source before relying on a module in production.
 
-[Documentation website](https://hirad990.github.io/BinerEx/) · [Try BinerEx online](https://hirad990.github.io/BinerEx/playground.html) · [AI-friendly guide](https://hirad990.github.io/BinerEx/ai-guide.html) · [مستندات فارسی](https://hirad990.github.io/BinerEx/fa/index.html) · [Quick start](#quick-start) · [Web development](#web-development) · [Mathematics](#mathematics) · [Module catalogue](#module-catalogue)
-
-</div>
-
----
-
-## What is BinerEx?
-
-BinerEx is a dependency-free Python development framework. Version 2.0 expands the original utility toolkit into frontend and backend web development, mathematics, data processing, security, networking, and developer tooling while preserving the original 1.x helper APIs.
-
-- **200 new importable feature modules:** exactly 50 frontend, 50 backend, and 100 cross-discipline modules.
-- **Web foundation:** HTML/CSS helpers, templates, route matching, WSGI application, request/response primitives, middleware, HMAC-signed tokens, sessions, CSRF, CORS, SQLite transactions, and rate limiting.
-- **Expanded mathematics:** algebra, calculus, numerical integration, linear algebra, matrices, statistics, probability, finance, geometry, vectors, and more.
-- **No mandatory third-party runtime dependencies:** based on the Python standard library.
-- **Lazy imports:** optional desktop modules remain unloaded unless requested.
-- **Python 3.10+:** cross-platform package with typed-package marker.
+The APIs explicitly implemented and tested in this release line include the legacy utility toolkit, HTML/CSS/template helpers, a small WSGI application and router, HMAC-signed payloads, sessions/CSRF/rate-limit helpers, selected mathematics functions, strict JSON helpers, bounded synchronous HTTP requests, and optional Fernet authenticated encryption.
 
 ## Installation
 
-~~~bash
+```bash
 python -m pip install --upgrade binerex
-~~~
+```
+
+For authenticated encryption support:
+
+```bash
+python -m pip install "binerex[crypto]"
+```
 
 ## Quick start
 
-~~~python
+```python
 from BinerEx import text, collections, crypto
-from BinerEx.module_registry import verify_modules
 
 print(text.slugify("Build the future with BinerEx"))
 print(collections.chunk([1, 2, 3, 4, 5], 2))
 
 stored = crypto.hash_password("a long unique passphrase")
 assert crypto.verify_password("a long unique passphrase", stored)
+```
 
-print(verify_modules())
-~~~
+## JSON
 
-## Web development
+```python
+from BinerEx.data.json import dumps, loads
 
-### Backend: WSGI application
+encoded = dumps({"name": "BinerEx", "active": True}, pretty=True)
+decoded = loads(encoded)
+```
 
-~~~python
+The parser rejects duplicate object keys by default. Serialization rejects non-standard NaN and Infinity values.
+
+## Authenticated encryption
+
+```python
+from BinerEx.security.encryption import generate_key, encrypt, decrypt
+
+key = generate_key()
+token = encrypt("confidential application data", key)
+plaintext = decrypt(token, key)
+```
+
+This API uses Fernet from the optional `cryptography` dependency. Keep keys outside source control, back them up securely, and plan key rotation. Losing the key means losing access to encrypted data. No custom or fallback cipher is used.
+
+## HTTP client
+
+```python
+from BinerEx.network.http import get
+
+response = get(
+    "https://example.com/",
+    timeout=5,
+    max_bytes=500_000,
+)
+print(response["status"])
+print(response["body"].decode("utf-8", errors="replace"))
+```
+
+The client uses Python's `urllib`, returns HTTP error responses as response objects, and enforces a response-size limit. Network and timeout failures raise exceptions. Do not send secrets to untrusted hosts.
+
+## WSGI application
+
+```python
 from BinerEx.web.backend.app import Application
 from BinerEx.web.backend.responses import Response
 
@@ -64,114 +90,70 @@ app = Application()
 @app.get("/hello/{name}")
 def hello(request, name):
     return Response.json({"message": f"Hello, {name}!"})
-~~~
+```
 
 Run it with a WSGI server:
 
-~~~python
+```python
 from wsgiref.simple_server import make_server
 from myapp import app
 
 with make_server("127.0.0.1", 8000, app) as server:
     server.serve_forever()
-~~~
+```
 
-The backend foundation includes named route parameters, WSGI request parsing, response helpers, middleware composition, signed session serialization, CSRF helpers, CORS headers, SQLite transaction helpers, and a sliding-window in-memory rate limiter. The included app is deliberately small: deploy behind a production-grade WSGI server and add app-specific authentication, authorization, logging, observability, and operational safeguards.
-
-### Frontend: HTML, CSS and templates
-
-~~~python
-from BinerEx.web.frontend.html import document, element, text_element
-from BinerEx.web.frontend.css import rule
-from BinerEx.web.frontend.templates import render
-
-page = document("Hello", element("main", text_element("h1", "BinerEx")))
-card_css = rule(".card", {"padding": "1rem", "border_radius": "12px"})
-html_page = render("<h1>$title</h1>", {"title": "Hello, web"})
-~~~
-
-Text and template values are escaped. Raw HTML passed as an element's content is intentionally treated as markup to support nested elements; escape untrusted content with text_element or escape. Validate user-provided CSS selectors, URLs, and JavaScript according to your application's security policy.
+This is a small WSGI foundation, not a complete production deployment stack. Add application-specific authorization, logging, observability, secure configuration, and operational safeguards.
 
 ## Mathematics
 
-~~~python
+```python
 from BinerEx.math.algebra import solve_quadratic
 from BinerEx.math.calculus import derivative, integrate
-from BinerEx.math.matrix import multiply, transpose
+from BinerEx.math.matrix import multiply
 from BinerEx.math.statistics import describe
 
 print(solve_quadratic(1, -3, 2))
-print(derivative(lambda x: x*x, 3))
-print(integrate(lambda x: x*x, 0, 1))
+print(derivative(lambda x: x * x, 3))
+print(integrate(lambda x: x * x, 0, 1))
 print(multiply([[1, 2]], [[3], [4]]))
 print(describe([2, 4, 4, 8]))
-~~~
+```
 
 ## Module catalogue
 
-| Area | Module families | Count |
-|---|---|---:|
-| Web frontend | accessibility, animations, assets, CSS, forms, HTML, routing, SEO, templates, state, SVG, themes, and more | 50 |
-| Web backend | WSGI app, API, auth, routing, requests, responses, middleware, database, sessions, CORS, CSRF, jobs, and more | 50 |
-| Mathematics | arithmetic, algebra, calculus, combinatorics, complex numbers, geometry, integration, matrices, probability, statistics, vectors, and more | 30 |
-| Data | JSON, CSV, XML, TOML, schemas, tables, queries, pipelines, graphs, compression, encoding, and more | 20 |
-| Security | audit, certificates, hashing, HMAC, password tooling, policies, sanitization, signatures, tokens, and more | 15 |
-| Networking | HTTP, URL, DNS, sockets, multipart, retries, proxies, WebSocket helpers, and more | 15 |
-| Developer tools | benchmarks, profiling, testing, fixtures, plugins, introspection, typing, metadata, packaging, diagnostics, scaffolding, and more | 20 |
+Use the registry to inspect and import catalogue entries:
 
-Discover and load modules programmatically:
-
-~~~python
+```python
 from BinerEx.module_registry import list_modules, load_module, verify_modules
 
-print(len(list_modules()))  # 200
-html_tools = load_module("BinerEx.web.frontend.html")
+print(len(list_modules()))
+module = load_module("BinerEx.web.frontend.html")
 print(verify_modules())
-~~~
+```
 
-Every feature module exposes a common API (describe, normalize, validate, build). Modules with deeper domain behavior additionally expose focused APIs documented in their module source and examples. The catalogue can be imported and verified with binerex check.
-
-## CLI
-
-~~~bash
-binerex --version
-binerex info
-binerex modules
-binerex check
-binerex slugify "A Beautiful Project"
-~~~
+The registry verifies importability only. It is not a feature-completeness or production-readiness audit.
 
 ## Security notes
 
-- BinerEx.crypto password hashing uses salted scrypt. Do not replace password hashing with a fast digest.
-- The web token and session helpers use HMAC signatures, not encryption. Keep high-entropy secrets outside source control and enforce your own expiry/rotation policy.
+- HMAC tokens and signed sessions provide integrity, not confidentiality. Do not put secrets in their payloads.
+- Fernet encryption is available only through the `crypto` extra. Protect and rotate keys appropriately.
+- The legacy `BinerEx.db.Database` XOR storage format is obfuscation, not encryption. Never store secrets in it.
 - CSRF, CORS, rate limiting, and sanitization helpers are building blocks, not a complete security audit.
-- The legacy BinerEx.db.Database XOR storage format is obfuscation, not encryption. Never store secrets in it.
-- BinerEx.system.run executes operating-system commands; only run commands your application intentionally trusts.
-- The WSGI app and in-memory rate limiter are lightweight foundations, not substitutes for hardened production infrastructure.
+- `BinerEx.system.run` executes operating-system commands. Only pass commands your application intentionally trusts.
+- Review each module's implementation and limitations before using it with untrusted input or in production.
 
 ## Development
 
-~~~bash
+```bash
 git clone https://github.com/hirad990/BinerEx.git
 cd BinerEx
-python -m pip install -e ".[dev]"
+python -m pip install -e ".[dev,test]"
 python -m compileall -q BinerEx
 python -m pytest
 python -m build
 python -m twine check dist/*
-~~~
+```
 
-## Project
+## License
 
-- Repository: https://github.com/hirad990/BinerEx
-- PyPI: https://pypi.org/project/binerex/
-- Issues: https://github.com/hirad990/BinerEx/issues
-
-<div align="center">
-
-**THE FUTURE ISN'T WAITING. WE'RE BUILDING IT.**
-
-© BINEREX — ENGINEERED FOR WHAT'S NEXT.
-
-</div>
+See the repository license file.
