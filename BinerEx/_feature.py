@@ -17,7 +17,7 @@ class FeatureTools:
         self.category, self.name = category, name
         self.info = ModuleInfo(category, name)
     def describe(self):
-        return {"category":self.category,"module":self.name,"qualified_name":self.info.qualified_name}
+        return {"category":self.category,"module":self.name,"qualified_name":self.info.qualified_name,"implementation":"generic-adapter","capabilities":["describe","normalize","validate","build"]}
     def normalize(self, value):
         if self.category=="web/frontend":
             if isinstance(value,str): return re.sub(r"\s+"," ",value).strip()
