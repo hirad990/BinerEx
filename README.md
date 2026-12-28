@@ -1,5 +1,11 @@
 # BinerEx 2.1.0
 
+> **Release status:** 2.1.0 is under review in a draft pull request and has not been published to PyPI. The current PyPI install may still provide 2.0.0. To test this branch before release, install it directly from GitHub:
+>
+> ```bash
+> python -m pip install "git+https://github.com/hirad990/BinerEx.git@refactor/engineering-quality#egg=binerex[crypto]"
+> ```
+
 A Python toolkit that combines the original utility API with a lightweight WSGI foundation, mathematics helpers, and a growing set of domain modules.
 
 [![PyPI](https://img.shields.io/pypi/v/binerex)](https://pypi.org/project/binerex/)
