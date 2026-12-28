@@ -1,16 +1,16 @@
 # BinerEx — official documentation
 
-> BinerEx 2.0.0 is a modular Python package with 200 registered feature modules. Documentation is published as static, crawlable HTML in English and Persian.
+> BinerEx 2.1.0 is a modular Python package with 200 registered feature modules. Documentation is published as static, crawlable HTML in English and Persian.
 
 ## Canonical project facts
 - PyPI distribution: binerex
 - Python import package: BinerEx (case-sensitive)
-- Documented version: 2.0.0
+- Documented version: 2.1.0
 - Minimum Python: 3.10
 - Mandatory third-party runtime dependencies: none declared
 - Registered modules: 200 (50 frontend, 50 backend, 30 mathematics, 20 data, 15 security, 15 networking, 20 developer tools)
 - Shared registered-module interface: describe(), normalize(value), validate(value), build(value, **options)
-- Some modules expose deeper specialized APIs. The 200-module count does not mean 200 complete independent frameworks.
+- Some modules expose deeper specialized APIs; many catalogue paths still use shared generic adapters. The 200-module count is an import-path count, not a claim of 200 complete independent features. Strict JSON, bounded urllib HTTP, HMAC token validation and optional Fernet encryption are documented as implemented APIs.
 
 ## English documentation
 - [Home](https://hirad990.github.io/BinerEx/)

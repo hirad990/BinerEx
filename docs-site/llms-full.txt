@@ -1,3 +1,5 @@
+BinerEx 2.1.0 scope notice: the 200 count is the number of registered/importable module paths, not 200 independently complete features. A number of catalogue entries are generic adapters. Inspect the source and verify the module-specific API before claiming or relying on a capability. Verified 2.1.0 work includes strict JSON parsing/serialization, bounded urllib HTTP requests, HMAC-signed payload validation, and optional Fernet authenticated encryption.
+
 BINEREX 2.0.0 — FULL TEXT REFERENCE
 ===================================
 
