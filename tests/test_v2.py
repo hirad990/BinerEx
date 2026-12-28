@@ -101,6 +101,8 @@ def test_json_helpers_reject_duplicate_keys_and_nonstandard_numbers():
         json_loads('{"role":"user","role":"admin"}')
     with pytest.raises(ValueError):
         json_dumps({"not_a_number": float("nan")})
+    with pytest.raises(ValueError, match="non-standard JSON constant"):
+        json_loads('{"value":NaN}')
 
 
 def test_network_http_url_validation():
@@ -110,12 +112,13 @@ def test_network_http_url_validation():
 
 
 def test_optional_authenticated_encryption():
-    cryptography = pytest.importorskip("cryptography")
+    pytest.importorskip("cryptography")
+    from cryptography.fernet import InvalidToken
     from BinerEx.security.encryption import decrypt, encrypt, generate_key
     key = generate_key()
     token = encrypt("BinerEx", key)
     assert decrypt(token, key) == "BinerEx"
-    with pytest.raises(Exception):
+    with pytest.raises(InvalidToken):
         decrypt(token, generate_key())
 
 
