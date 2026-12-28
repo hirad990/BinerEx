@@ -130,11 +130,15 @@ print(describe([2, 4, 4, 8]))
 Use the registry to inspect and import catalogue entries:
 
 ```python
-from BinerEx.module_registry import list_modules, load_module, verify_modules
+from BinerEx.module_registry import list_modules, load_module, verify_modules, module_report
 
 print(len(list_modules()))
 module = load_module("BinerEx.web.frontend.html")
 print(verify_modules())
+
+# See which catalogue entries are generic adapters.
+report = module_report()
+print(report["generic_adapters"], report["module_specific"])
 ```
 
 The registry verifies importability only. It is not a feature-completeness or production-readiness audit.
