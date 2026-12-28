@@ -50,7 +50,14 @@ def loads(value, *, reject_duplicate_keys=True):
             result[key] = item
         return result
 
-    return json.loads(value, object_pairs_hook=object_pairs)
+    def reject_constant(constant):
+        raise ValueError(f"non-standard JSON constant: {constant}")
+
+    return json.loads(
+        value,
+        object_pairs_hook=object_pairs,
+        parse_constant=reject_constant,
+    )
 
 
 def build(value=None, **options):
